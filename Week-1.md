@@ -150,4 +150,31 @@
 
 ## Deliverable 1:
 
+### -c 1 means ping one time
+### Select 8 to get a shell 
+### The screenshot below shows a successful ping from fw01 to champlain.edu.
 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ae07f48b-0474-46da-be6c-98d8ac6e06e7)
+
+
+## Deliverable 2: 
+### On wks01, figure out how to invoke powershell. 
+### commands:  whoami, hostname, ping -n 1 google.com and ipconfig
+### -n 1 means ping one time 
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d53acb85-a2ac-42ea-a508-840713ebf56f)
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1e600a35-7260-44c1-acae-6b7d75bdf965)
+
+
+## Deliverable 3:
+### Screenshot showing successful navigation from wks01 to champlain.edu using chrome.  Make sure to get the Virtual Machine Name banner
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/497b18a3-e405-475c-8db8-d5f933dd1604)
+
+
+## Deliverable 4:
+### On wks01, research how to use the tracert command against champlain.edu with a maximum of three hops.  This command should illustrate how packets are being routed from your private LAN to your WAN Provide a screenshot showing your tracert command and hops 1-3.
+### **USE -h to change the the maximum hops** 
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e96b5f6c-bd46-4942-a16b-1c9dd08ef5a4)
