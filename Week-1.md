@@ -1,7 +1,7 @@
 ## SYS255-Lab01
 ### Notes
 
-Note One:
+`**Note One:**`
 
 Figure out how to modify the settings of your fw01 VM, and make sure that the first network adapter is assigned to WAN and the second assigned to the LAN-yourname network as shown in the following figure. 
 
