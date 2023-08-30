@@ -136,6 +136,10 @@ Make sure you have the following network configuration items taken care of
 
 ### fw01 gui configuration
 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/63cd8db9-3388-4b75-984c-7c16233136b0)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5b662e8b-5c78-43d2-9c55-dd4a2113b8fc)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a90812e7-661c-43bb-8540-d6f061b63a1a)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/67c84d91-df16-401a-b7a6-a8a92df3d497)
 
 
 
