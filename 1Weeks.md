@@ -1,1 +1,1 @@
-## Week 1: Course Overview + Lab Prep
+## Week 1: [Course Overview + Lab Prep](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Week-1)
