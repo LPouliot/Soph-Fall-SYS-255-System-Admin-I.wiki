@@ -20,4 +20,15 @@ Essentially, you have “cabled” your firewall VM’s 2x network adapters
 
 The default username and password for pfsense is listed in Default Passwords on our Home Page. Use it when powering on the VM machine and then launching it. Your WAN and LAN are either missing network configuration information or contain default IP addresses.  PfSense also assumes that the first interface is wired to your LAN, which is incorrect.
 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/60f8e7b3-446e-414b-913d-5413b3635c46)
+
+
+To find the MAC Addresses 
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b0de25bd-7b34-4f7c-8b1e-db0727eae463)
+
+To check and make sure that the MAC Addresses Match
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f1d5b9b2-f972-4977-8e33-da9247c661aa)
+
 
