@@ -1,5 +1,4 @@
 # SYS255-Lab01
-
 ## `Notes and Instructions:`
 
 ## Step 1
