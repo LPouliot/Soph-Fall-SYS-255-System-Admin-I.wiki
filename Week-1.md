@@ -18,7 +18,9 @@
 
 
 
-### The default username and password for pfsense is listed in Default Passwords on our Home Page. Use it when powering on the VM machine and then launching it. Your WAN and LAN are either missing network configuration information or contain default IP addresses.  PfSense also assumes that the first interface is wired to your LAN, which is incorrect.
+### The default username and password for pfsense is listed in Default Passwords on our Home Page. 
+### Use it when powering on the VM machine and then launching it. 
+### Your WAN and LAN are either missing network configuration information or contain default IP addresses.  PfSense also assumes that the first interface is wired to your LAN, which is incorrect.
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/60f8e7b3-446e-414b-913d-5413b3635c46)
 
