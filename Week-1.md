@@ -1,7 +1,6 @@
 # SYS255-Lab01
-## Notes
 
-## `Note One:`
+## `Notes and Instructions:`
 
 ## Step 1
 
