@@ -15,7 +15,9 @@
 
 > Domain Name System: A method that allows humans to interact with computers via a name rather than an IP. 
 > 
-> FQDN 
+> FQDN: Fully qualified domain name  
+>
+> EX: The FQDN consists of two parts: the hostname and the domain name. For example, an FQDN for a hypothetical mail server might be mymail.somecollege.edu . The hostname is mymail , and the host is located within the domain somecollege.edu . In this example, .
 > 
 > Root servers begin the hierarchy, with the TLD’s (COM, ORG, NET, EDU, etc)  Of course there are now a bunch of options for other TLD’s ( info, auto, rocks etc..) 
 > 
@@ -25,4 +27,13 @@
 > 
 > http://www.tech-faq.com/understanding-dns-queries-and-lookups.html gives a great explination of DNS queries.
 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d66b7aab-582d-4cdd-821c-0d305487bbd6)
+
+>[DNS SIMPLE LOOKUP](https://simpledns.plus/lookup-dg)
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/12e77ee8-33f6-4ed8-b6bf-19b09e0c1eb8)
+
+> https://en.wikipedia.org/wiki/List_of_DNS_record_types provides a list of other DNS record types as well as older obsolete ones.
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b07dbc52-0311-473e-9fba-25ee23b5a2c8)
 
