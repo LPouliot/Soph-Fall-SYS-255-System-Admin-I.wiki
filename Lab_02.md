@@ -74,6 +74,41 @@
 ## Check Networking
 
 > ### Using a command or powershell prompt, double check that your hostname has been set and that you have external connectivity
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/dcc96458-3bc9-465f-bf64-e08cdb80a591)
+> ### Make sure WAN and LAN is configured correctly (1st Lab) just to make sure they are correct, especially when the firewall doesn't know where to go when pinging Ex: google 
+
+
+## Installing the ADDS Role
+
+> ### Open Server Manager.  From the Manage menu, Select Add Roles and Features
+> ### Select Active Directory Domain Services->Add Features.  Pick Active Directory Domain Services
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/38a2b97e-6165-46b7-905d-c0e5aa7f2346)
+
+> ### Choose the restart destination server option, and select yes on the confirmation dialog.  
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3198fecf-ec0d-41b9-8da7-b0c8685b08d8)
+
+
+## Promotion
+
+> ### After installation, we need to configure our server to be the primary domain controller for our domain (yourname.local).  Select the link to Promote this server to a domain controller.  Make absolutely sure you have set the hostname before moving forward with promoting this system.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/68237859-fa09-46ec-a915-388bfbe0d0a5)
+
+> ### We are going to create a new forest.  Name this forest yourname.local, where yourname is your first name.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/25dc63a8-059b-4851-8dba-561825891ff9)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2fa34ec5-ed86-4eec-a60e-7592d7fd776f)
+
+> ### Enter a DSRM password.  This password is used to recover the directory in case of error.  You would use it in production if things went terribly wrong. **PASSWORD: Gu!nea032204(ove** 
+
+## DNS Error
+
+> ### Because we gave our environment a .local top level domain(TLD), an error is indicated during installation.  Valid top level domains are domains like .com, .gov, .edu, .net.  Because this is an internal domain, we will leave it as is.
+
+> ### Installation will take a few minutes and a reboot.  When you log back in, you will be logging in as the Domain Administrator (with credentials in Active Directory) as opposed to the Local Administrator (credentials stored locally within Windows OS credentials & not in AD domain credentials).
+
+> ### Pro Tip: This frequently trips up newer admins, the difference between the 2 admin accounts since they both have “Administrator” as their account name. 
+
+> ### Please note this difference: Domain Admins have power over items within an AD domain, whereas Local Admins have power over items within the singular installed OS and not within AD. 
+
 
 
 
