@@ -6,3 +6,23 @@
 > * 100 users/machines sharing resources requires 10000 accounts ( 100 per machine) 
 >
 > AD allows for the simplification 1 account per user and 1 per computer.
+
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9c0ef0a7-7611-4b49-93c1-97b05daf60fc)
+
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/276b2628-5703-44de-bac4-7666425d5c04)
+
+> Domain Name System: A method that allows humans to interact with computers via a name rather than an IP. 
+> 
+> FQDN 
+> 
+> Root servers begin the hierarchy, with the TLD’s (COM, ORG, NET, EDU, etc)  Of course there are now a bunch of options for other TLD’s ( info, auto, rocks etc..) 
+> 
+> From the TLD Name Servers are known for the next level. In this diagram that would be the Microsoft DNS servers.  These DNS servers may then have referrals to subdomains such as mydomain.
+> 
+> There are three types of DNS queries (Iterative, recursive and Inversive)  
+> 
+> http://www.tech-faq.com/understanding-dns-queries-and-lookups.html gives a great explination of DNS queries.
+
+
