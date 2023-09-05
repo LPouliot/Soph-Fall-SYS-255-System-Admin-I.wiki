@@ -70,7 +70,7 @@
 
 > ### **Use your assigned IP address 10.0.17.112 here for the WAN address, not the instructor's** 
 
-> ## Windows 10 - wks01
+## Windows 10 - wks01
 
 > ### Use CTRL C to get out of a menu!
 
@@ -101,7 +101,7 @@
 > ### Here are [specific instructions](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?usp=sharing) on how to add a new local administrative user.
 
 
-> ## wks01 New Local Account
+## wks01 New Local Account
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/23a38b32-d8d8-41e7-aa56-0cdea40dcc17)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f06100d9-3a0c-4ddc-a1ee-a0f5d78b054d)
