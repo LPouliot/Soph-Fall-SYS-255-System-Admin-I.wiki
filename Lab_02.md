@@ -6,7 +6,7 @@
 
 ## Prerequisites:
 
-> ###You should have completed lab01, and WKS01 should be able to ping champlain.edu via the default gateway(fw01) at 10.0.5.2. If not, then best focus on this before moving forward.
+> ### You should have completed lab01, and WKS01 should be able to ping champlain.edu via the default gateway(fw01) at 10.0.5.2. If not, then best focus on this before moving forward.
 
 
 ## Server 2019
