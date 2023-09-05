@@ -18,7 +18,9 @@
 > Server 2019 has already been installed for you.  Start the VM and configure it as shown in the following instructions. Read -> Plan -> Do. 
 >
 > * Use default settings with the following exceptions
+>
 > * Product Key -> Do this later
+>
 > * Administrator Password
 
 
