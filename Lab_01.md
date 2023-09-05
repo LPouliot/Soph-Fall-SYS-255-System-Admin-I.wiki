@@ -1,6 +1,8 @@
 # SYS255-Lab01 / Environment Setup
 ## `Notes and Instructions:`
 
+## [Google Lab01](https://docs.google.com/document/d/1cx9G23xzxEFD_VSWJkg8MYpTBypGLy762NFcIRmNWRU/edit#heading=h.23gysb7e448l)
+
 ## Step 1
 
 > ### Figure out how to modify the settings of your fw01 VM, and make sure that the first network adapter is assigned to WAN and the second assigned to the LAN-yourname network as shown in the following figure. 
