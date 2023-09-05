@@ -109,6 +109,7 @@
 
 > ### Please note this difference: Domain Admins have power over items within an AD domain, whereas Local Admins have power over items within the singular installed OS and not within AD. 
 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5b43e339-2bee-4372-961a-920bd44e2446)
 
 
 
