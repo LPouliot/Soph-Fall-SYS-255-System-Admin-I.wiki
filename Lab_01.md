@@ -1,4 +1,4 @@
-# SYS255-Lab01
+# SYS255-Lab01 / Environment Setup
 ## `Notes and Instructions:`
 
 ## Step 1
