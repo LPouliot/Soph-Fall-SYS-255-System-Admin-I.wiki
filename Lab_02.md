@@ -108,8 +108,114 @@
 > ### Pro Tip: This frequently trips up newer admins, the difference between the 2 admin accounts since they both have “Administrator” as their account name. 
 
 > ### Please note this difference: Domain Admins have power over items within an AD domain, whereas Local Admins have power over items within the singular installed OS and not within AD. 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/512e591b-aa1d-4b7f-a8f1-1b4ad6d2606c)
 
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5b43e339-2bee-4372-961a-920bd44e2446)
+## DNS
+
+> ### After installation and a lengthy reboot, you will find that your ad01 server's network configuration has changed somewhat.  Your DNS server now points to 127.0.0.1 (which is the local loopback adapter for ad01, i.e. it’s pointing back to itself), and DNS queries not handled locally are forwarded to fw01 which will in turn forward to its DNS Server.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/71098e20-41a5-4d17-a543-a065dde9bc92)
+
+## Adding a DNS Record
+
+> ### The following commands run from ad01 show that we cannot access fw01 by name and only by IP address.  We are going to create a DNS record on our server such that anyone using ad01 as a DNS server (including itself) can resolve the domain name fw01.yourname.local to 10.0.5.2.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/0bc54ac4-dbe5-45f8-8826-339aa852f0a6)
+
+## DNS Manager
+
+> ### Find and invoke DNS Manager from the Server Manager/DNS/AD01 context menu
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d00f755e-39f8-4cb6-a3a2-8ec5c8138d97)
+
+## Forward Lookup Zone - yourname.local
+
+> ### Find and expand the forward lookup zone for your new domain
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ee0022c5-1884-4f36-a46a-8920906d5d47)
+
+> ### You should have an entry for ad01.yourname.  This allows you to ping ad01 by hostname and/or domain name.  We are going to add an entry for fw01
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/40d01e35-6406-40d0-9936-347304fb5567)
+
+> ### When your host is added, the capability to resolve a host by its hostname is enabled.  The reverse is not true.  We cannot get a hostname by IP address until we create a reverse lookup zone.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/42a70555-1153-425c-acce-5efce1486584)
+
+## Reverse DNS
+
+> ### Add a reverse primary lookup for all IP addresses in the 10.0.5.0/24 Network by selecting the New Zone options from the right-click context menu as shown below.  Use the defaults, and add a Network ID for 10.0.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/59739ab2-c153-40eb-9933-816eb3b39c5d)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/41076e30-386e-4039-b497-0f6c5e320182)
+
+> ### Create a new PTR record from the A record of fw01-yourname and ad01-yourname by unchecking, applying checking the update PTR record check box, and re-applying fw01's properties
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/545d2718-837b-4231-87d0-7d56767a2ea4)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a09c4306-08a7-49ea-860e-65c739b2d21a)
+
+> ### The reverse dns entry for fw01 and ad01 should now be in the 5.0.10 reverse lookup zone.  You may need to refresh the view:
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/347bb2bc-a234-4891-8194-6b14c8c9086a)
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4be29c77-e40d-403f-af63-d0fa889ea0b4)
+
+## Create Named Domain Users on ad01
+
+> ### It is very easy to become confused between local accounts on either WKS1 and AD01 and domain accounts that are available on every system in the domain.  We are going to create a named domain administrator account as well as a named non-privileged user account.  
+>
+> ### Shared accounts like "Administrator" defeat the principle of accountability, and should be avoided after installation and configuration at all cost! 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/02ef7fe4-5030-4615-bcff-b8415555d7ce)
+
+> ### On AD01, find the Active Directory Users and Computers option. Under the Domain's user folder, add a new User.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e7a4c9a2-440f-4466-9400-8706056b7a90)
+
+> ### This user (first.lastname-adm) will be a Domain Administrator and will have a distinct suffix (ADM) to show this.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/968f96d2-bdf9-4ab2-8aac-a37cd563ecb4)
+
+> ### Uncheck Username and Password  (Dots used were Gu!nea032204(love)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/49db9fd0-a7cf-475d-af9e-b06743dde58a)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/757cad4b-2cbe-4f6f-8bf6-1eaa57f7391f)
+
+> ### Add this user to the Domain Admins Group
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c3c2c4ae-e7cb-4a1e-bea0-a72f4305acac)
+
+> ### Create a non-privileged account (Skip the addition to Domain Admins) for user first.lastname
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/116f8e71-9260-491d-a80d-00818e80b058)
+
+> ### **From this point forward you will login using your AD first.lastname or first.lastname-adm accounts depending on the privileges you need, and not the local accounts.**
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/98e1b243-2356-41ee-ae45-c5f1dbe50b2f)
+
+
+## Preparing wks01 to join yourname.local
+
+> ### Set wks01's DNS to 10.0.5.5 (ad01's address), since our DNS has those 2 new A and PTR records created earlier
+
+> ### **This is important:** Anytime you have a new system that needs to join the domain, it needs to refer to the domain’s DNS server.  This concept may trip you up in follow on assessments if you neglect this...
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e12197ef-85c0-4236-9b6f-d1b11438da19)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/03117736-4690-4292-9dae-cc916a1eb4be)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5bd0f820-4474-4284-b292-1aa975257c44)
+
+> ### Now that you are using your new DNS server, we can attempt to ping by hostname.  The following screen shows that you should be able to do a reverse lookup to fw01's PTR record using nslookup.  You can also ping by fully qualified hostname.  You cannot ping by the unqualified "fw01" hostname because we are not a domain joined system yet nor do we have a DNS suffix configured for yourname.local on wks01.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/015ba9e9-f5e0-4579-957c-98f96f86a37e)
+
+> ### Let’s ping the domain itself.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1a788774-e031-4528-ae73-354554ffd774)
+
+## Joining WKS01 to your new domain
+
+> ### If you haven't changed the hostname from the random assigned hostname, do so now.  Call it wks01-yourname. 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d5b56f3b-1f84-4fd2-a488-7ae3f74de087)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6aa5850c-030e-475d-a59f-63239789834f)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6be10386-ead7-4176-8055-ba9dffc76a29)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
