@@ -3,11 +3,11 @@
 
 ## Step 1
 
-### Figure out how to modify the settings of your fw01 VM, and make sure that the first network adapter is assigned to WAN and the second assigned to the LAN-yourname network as shown in the following figure. 
-
-### Add a new network adapter (since you need two) in the Add New Device, click on the dot in order to add it
-
-### Essentially, you have “cabled” your firewall VM’s 2x network adapters
+> ### Figure out how to modify the settings of your fw01 VM, and make sure that the first network adapter is assigned to WAN and the second assigned to the LAN-yourname network as shown in the following figure. 
+>
+> ### Add a new network adapter (since you need two) in the Add New Device, click on the dot in order to add it
+>
+> ### Essentially, you have “cabled” your firewall VM’s 2x network adapters
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4faf5e0d-d9e3-4491-8a33-7051313b5795)
 
