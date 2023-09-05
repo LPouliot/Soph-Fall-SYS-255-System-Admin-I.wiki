@@ -9,6 +9,6 @@
 
 ***
 
-## [Weeks](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Weeks)
+## [Weeks](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/1Weeks)
 
 ## Google Notes during class:
