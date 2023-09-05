@@ -8,6 +8,6 @@
 
 ## Week 2: 
 
-> Notes[(Lecture 02)]
+> Notes[(Lecture 02)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-02)
 >
 > [Lab 02]
