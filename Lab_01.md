@@ -38,7 +38,7 @@
 
 > ### The first interface em0 will be assigned to an WAN address that is documented in the course Network Assignments in Canvas. This interface represents the outside of your network.  Make sure to use your assigned IP address instead of the instructor IP address shown
 
-`### **USING THE WAN IP GIVEN TO ME IN NETWORK ASSIGNMENTS IN THE CANVAS** `
+> ### **USING THE WAN IP GIVEN TO ME IN NETWORK ASSIGNMENTS IN THE CANVAS** 
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bfb0b6e1-a08d-42f3-966c-6630ee9f57f0)
 
@@ -68,66 +68,66 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/06de6258-47b3-442f-875c-ecab70d58077)
 
-`### **Use your assigned IP address 10.0.17.112 here for the WAN address, not the instructor's** `
+> ### **Use your assigned IP address 10.0.17.112 here for the WAN address, not the instructor's** 
 
-## Windows 10 - wks01
+> ## Windows 10 - wks01
 
-### Use CTRL C to get out of a menu!
+> ### Use CTRL C to get out of a menu!
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/43a4d59d-c242-497f-a44f-86af7ba4908b)
 
 
-### Your hostname/computer name should be set to wks01-yourfirstname. Which is right below the fw01-SYS one 
+> ### Your hostname/computer name should be set to wks01-yourfirstname. Which is right below the fw01-SYS one 
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/eb306b62-676e-43f0-a644-18ad0ea0fa58)
 
-### Open the VM and have it running 
+> ### Open the VM and have it running 
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/47cf5132-d08e-4c8e-9c44-dfc44b68ae11)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6a96ed14-8631-4ae9-ae6d-97042c0f0aa9)
 
-### Right-click on “This PC”
-### Click “Properties”
-### Click on “Change Settings”
-### Click “Change” next to “To rename this computer…”
-### Then type: wks01-yourfirstname
-### Check “firstname” to your real first name.
+> ### Right-click on “This PC”
+> ### Click “Properties”
+> ### Click on “Change Settings”
+> ### Click “Change” next to “To rename this computer…”
+> ### Then type: wks01-yourfirstname
+> ### Check “firstname” to your real first name.
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/de6f0514-f507-46e8-9494-a267d63b19e2)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2cdb315b-d800-42e5-82bb-77edb1e79486)
 
-### The Windows 10 desktop system (wks01) will display the champuser username which uses its default password (in Canvas). You will need to set up a new local administrator account, which you will use for the rest of the term.
+> ### The Windows 10 desktop system (wks01) will display the champuser username which uses its default password (in Canvas). You will need to set up a new local administrator account, which you will use for the rest of the term.
 
-### Here are [specific instructions](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?usp=sharing) on how to add a new local administrative user.
+> ### Here are [specific instructions](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?usp=sharing) on how to add a new local administrative user.
 
 
-## wks01 New Local Account
+> ## wks01 New Local Account
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/23a38b32-d8d8-41e7-aa56-0cdea40dcc17)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f06100d9-3a0c-4ddc-a1ee-a0f5d78b054d)
 
-### Add a new local user (note, added -loc), and don’t forget those password reminders
+> ### Add a new local user (note, added -loc), and don’t forget those password reminders
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f9b8eed3-0874-4917-899c-d57c4711c6fb)
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/7e463965-1615-417b-acfd-e4014743a7c8)
 
-### **Password: Lily**
-### Add your user to the local administrator's group.
+> ### **Password: Lily**
+> ### Add your user to the local administrator's group.
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3c8668e0-e014-4aa7-9816-95733a96b58e)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1387bd97-8f09-492e-9ccf-ac36f25a53cb)
 
-### Logout and Login again
+> ### Logout and Login again
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6928d6e7-0b2a-4cd8-842e-b010b65804b5)
 
-### This should show the new local admin account with the new hostname
+> ### This should show the new local admin account with the new hostname
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4d3334e0-6369-4e43-9647-fffdfb964e93)
 
 
-### Make sure you have the following network configuration items taken care of 
+> ### Make sure you have the following network configuration items taken care of 
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/865a97c4-6e1a-4819-9a39-993f4c292060)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/71854e3c-256f-4459-85eb-835ff54c32cd)
@@ -145,21 +145,21 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2bbad0b2-7ed6-4f93-9fa2-7bda77d1cf8d)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/67c84d91-df16-401a-b7a6-a8a92df3d497)
 
-### **ADMIN PASSWORD: Lily**
+> ### **ADMIN PASSWORD: Lily**
 
 ## Deliverable 1:
 
-### -c 1 means ping one time
-### Select 8 to get a shell 
-### The screenshot below shows a successful ping from fw01 to champlain.edu.
+> ### -c 1 means ping one time
+> ### Select 8 to get a shell 
+> ### The screenshot below shows a successful ping from fw01 to champlain.edu.
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ae07f48b-0474-46da-be6c-98d8ac6e06e7)
 
 
-## Deliverable 2: 
-### On wks01, figure out how to invoke powershell. 
-### commands:  whoami, hostname, ping -n 1 google.com and ipconfig
-### -n 1 means ping one time 
+> ## Deliverable 2: 
+> ### On wks01, figure out how to invoke powershell. 
+> ### commands:  whoami, hostname, ping -n 1 google.com and ipconfig
+> ### -n 1 means ping one time 
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d53acb85-a2ac-42ea-a508-840713ebf56f)
 
@@ -167,13 +167,13 @@
 
 
 ## Deliverable 3:
-### Screenshot showing successful navigation from wks01 to champlain.edu using chrome.  Make sure to get the Virtual Machine Name banner
+> ### Screenshot showing successful navigation from wks01 to champlain.edu using chrome.  Make sure to get the Virtual Machine Name banner
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/497b18a3-e405-475c-8db8-d5f933dd1604)
 
 
 ## Deliverable 4:
-### On wks01, research how to use the tracert command against champlain.edu with a maximum of three hops.  This command should illustrate how packets are being routed from your private LAN to your WAN Provide a screenshot showing your tracert command and hops 1-3.
-### **USE -h to change the the maximum hops** 
+> ### On wks01, research how to use the tracert command against champlain.edu with a maximum of three hops.  This command should illustrate how packets are being routed from your private LAN to your WAN Provide a screenshot showing your tracert command and hops 1-3.
+> ### **USE -h to change the the maximum hops** 
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e96b5f6c-bd46-4942-a16b-1c9dd08ef5a4)
