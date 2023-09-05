@@ -197,7 +197,6 @@
 
 > ### If you haven't changed the hostname from the random assigned hostname, do so now.  Call it wks01-yourname. 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d5b56f3b-1f84-4fd2-a488-7ae3f74de087)
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6aa5850c-030e-475d-a59f-63239789834f)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6be10386-ead7-4176-8055-ba9dffc76a29)
 
 
