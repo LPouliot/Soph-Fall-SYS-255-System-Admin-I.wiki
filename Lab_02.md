@@ -199,13 +199,8 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d5b56f3b-1f84-4fd2-a488-7ae3f74de087)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6be10386-ead7-4176-8055-ba9dffc76a29)
 
-
-
-
-
-
-
-
+> ### After the WKS01 has joined your Domain, we need to make sure we login to the system using our newly minted regular domain user credentials (and not the -adm account).  Make sure you are signing into your Domain and not the local workstation.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a3a96298-9426-4c0c-a632-a4b846080fd8)
 
 
 
