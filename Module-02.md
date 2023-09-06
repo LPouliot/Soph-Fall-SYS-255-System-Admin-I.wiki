@@ -32,6 +32,10 @@
 > ### What does flush DNS do? Flushing DNS will clear any IP addresses or other DNS records from your cache. This can help resolve security, internet connectivity, and other issues.
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8231c423-bd13-4a20-8a2c-3041aacd61ef)
 
+> ### 4) Begin a Capture in WIreshark on Ethernet0 / Hint: Look for the connection with network activity
+> * ### Use Case 1:  Ping a non-existent site **lily.abc.edu** (yourname_abc.edu)
+> * ### Use Case 2:  Ping an existing local host **fw01-lily** (fw01-yourname)
+> * ### Use Case 3:  Ping an existing remote site **chamapin.edu** (champlain.edu)
 
 
 
