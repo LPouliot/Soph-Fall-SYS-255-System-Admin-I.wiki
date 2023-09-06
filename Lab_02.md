@@ -199,22 +199,25 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d5b56f3b-1f84-4fd2-a488-7ae3f74de087)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6be10386-ead7-4176-8055-ba9dffc76a29)
 
-> ### After the WKS01 has joined your Domain, we need to make sure we login to the system using our newly minted regular domain user credentials (and not the -adm account).  Make sure you are signing into your Domain and not the local workstation.
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a3a96298-9426-4c0c-a632-a4b846080fd8)
-
-# Deliverables 
-
-
 ## Deliverable One: 
 > ### On AD01, find the Active Directory Users and Computers App, and provide a screenshot showing that WKS01 has been successfully added to the domain.
 > ### Though you may be tempted, do not add entries to "Computers" manually.  AD will add them automatically when a successful join has been made.
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f3a24457-d022-492f-bb30-92965993d460)
 
-
 ## Deliverable Two: 
 > ### On AD01, select the two new users you have added and provide a screenshot.
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4a74f93f-6821-44ec-b815-219fbea678e9)
 
+> ### After the WKS01 has joined your Domain, we need to make sure we login to the system using our newly minted regular domain user credentials (and not the -adm account).  Make sure you are signing into your Domain and not the local workstation.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a3a96298-9426-4c0c-a632-a4b846080fd8)
+
+> ### Deliverable 3.  From powershell or a command prompt on WKS01, provide the results of the following commands in one screenshot:
+> > * nslookup 10.0.5.2 (this will perform a reverse dns query)
+> > * nslookup fw01-yourname (this will query by host name)
+> > * nslookup yourname.local (this will find the domain's DNS server)
+> > * whoami (this will show that you are logged in as DOMAIN/User
+> > * Hostname (this will show the name of your workstation)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/325501b7-54c8-4c0e-910f-83e498d170d4)
 
 
 
