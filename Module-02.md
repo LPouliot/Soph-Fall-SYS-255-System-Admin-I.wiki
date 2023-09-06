@@ -37,5 +37,5 @@
 > * ### Use Case 2:  Ping an existing local host **fw01-lily** (fw01-yourname)
 > * ### Use Case 3:  Ping an existing remote site **chamapin.edu** (champlain.edu)
 
-
+> ### 5) Stop and save the Capture.
 
