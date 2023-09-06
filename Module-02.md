@@ -11,3 +11,27 @@
 > ### DNS problems are the root of many systems administration challenges.  You may have experienced this when trying to join WKS01 to the domain.
 >
 > ### If you've forgotten some of these techniques, some self-study will be required to get on track
+
+## Install Wireshark
+
+> ### Log off and login to wks01 again as a named domain admin user, and install Wireshark on WKS01.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9f143467-a881-40c5-a711-0b27af70443e)
+
+> ### Download Wireshark 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3decefb9-10b6-49e2-8f06-92c884bd2573)
+
+## Capture DNS Traffic
+## Step-by-step 
+
+> ### 1) Open Wireshark 
+
+> ### 2) Open an elevated command prompt on wks01 (right-click over Command Prompt or Powershell App)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/04d71c43-18ee-4559-a264-7eb8fa130b0f)
+
+> ### 3) Release any Cached DNS records
+> ### What does flush DNS do? Flushing DNS will clear any IP addresses or other DNS records from your cache. This can help resolve security, internet connectivity, and other issues.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8231c423-bd13-4a20-8a2c-3041aacd61ef)
+
+
+
+
