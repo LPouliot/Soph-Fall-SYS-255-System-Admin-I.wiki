@@ -202,7 +202,18 @@
 > ### After the WKS01 has joined your Domain, we need to make sure we login to the system using our newly minted regular domain user credentials (and not the -adm account).  Make sure you are signing into your Domain and not the local workstation.
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a3a96298-9426-4c0c-a632-a4b846080fd8)
 
+# Deliverables 
 
+
+## Deliverable One: 
+> ### On AD01, find the Active Directory Users and Computers App, and provide a screenshot showing that WKS01 has been successfully added to the domain.
+> ### Though you may be tempted, do not add entries to "Computers" manually.  AD will add them automatically when a successful join has been made.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f3a24457-d022-492f-bb30-92965993d460)
+
+
+## Deliverable Two: 
+> ### On AD01, select the two new users you have added and provide a screenshot.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4a74f93f-6821-44ec-b815-219fbea678e9)
 
 
 
