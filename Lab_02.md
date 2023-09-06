@@ -8,7 +8,7 @@
 
 > ### You should have completed lab01, and WKS01 should be able to ping champlain.edu via the default gateway(fw01) at 10.0.5.2. If not, then best focus on this before moving forward.
 >
-> Any sizable environment needs a Domain Name Server (DNS) so that you don't need to manually associate IP addresses with hostnames.  In Windows environments, you will often find that the DNS Server and a directory lookup service called active directory are combined on one platform.  We will configure such a system on a Windows Server 2019 virtual machine that provides domain name and active directory services for the 10.0.5.0/24 network.
+> ## Any sizable environment needs a Domain Name Server (DNS) so that you don't need to manually associate IP addresses with hostnames.  In Windows environments, you will often find that the DNS Server and a directory lookup service called active directory are combined on one platform.  We will configure such a system on a Windows Server 2019 virtual machine that provides domain name and active directory services for the 10.0.5.0/24 network.
 
 
 ## Server 2019
@@ -17,15 +17,15 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cc87e608-3225-476e-93d0-1f4b391058b9)
 
 
-> Find and edit the virtual machine properties for ad01 by adjusting the network adapter
+> ### Find and edit the virtual machine properties for ad01 by adjusting the network adapter
 > 
-> Server 2019 has already been installed for you. **Start the VM** and configure it as shown in the following instructions. Read -> Plan -> Do. 
+> ### Server 2019 has already been installed for you. **Start the VM** and configure it as shown in the following instructions. Read -> Plan -> Do. 
 >
-> * Use default settings with the following exceptions
+> * ### Use default settings with the following exceptions
 >
-> * Product Key -> Do this later
+> * ### Product Key -> Do this later
 >
-> * Administrator Password
+> * ### Administrator Password
 
 
 > ### **Make sure that the Administrator password you provide for ad01's local administrator is a strong password, and that you remember it, otherwise you will need to change it later or do a reinstallation.**  
