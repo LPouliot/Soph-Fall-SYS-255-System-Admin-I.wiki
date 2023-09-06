@@ -33,6 +33,8 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8231c423-bd13-4a20-8a2c-3041aacd61ef)
 
 > ### 4) Begin a Capture in WIreshark on Ethernet0 / Hint: Look for the connection with network activity
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c25db996-0e18-4abf-997d-f7bf139d42a3)
+
 > * ### Use Case 1:  Ping a non-existent site **lily.abc.edu** (yourname_abc.edu)
 > * ### Use Case 2:  Ping an existing local host **fw01-lily** (fw01-yourname)
 > * ### Use Case 3:  Ping an existing remote site **chamapin.edu** (champlain.edu)
