@@ -38,6 +38,7 @@
 > * ### Use Case 1:  Ping a non-existent site **lily.abc.edu** (yourname_abc.edu)
 > * ### Use Case 2:  Ping an existing local host **fw01-lily** (fw01-yourname)
 > * ### Use Case 3:  Ping an existing remote site **chamapin.edu** (champlain.edu)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ad6f81db-0575-4ce2-973a-03008117676c)
 
 > ### 5) Stop and save the Capture.
 
