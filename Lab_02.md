@@ -212,12 +212,12 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a3a96298-9426-4c0c-a632-a4b846080fd8)
 
 ## Deliverable 3.  
-> ###From powershell or a command prompt on WKS01, provide the results of the following commands in one screenshot:
-> > * ### nslookup 10.0.5.2 (this will perform a reverse dns query)
-> > * ### nslookup fw01-yourname (this will query by host name)
-> > * ### nslookup yourname.local (this will find the domain's DNS server)
-> > * ### whoami (this will show that you are logged in as DOMAIN/User
-> > * ### Hostname (this will show the name of your workstation)
+> ### From powershell or a command prompt on WKS01, provide the results of the following commands in one screenshot:
+> * * ### nslookup 10.0.5.2 (this will perform a reverse dns query)
+> * * ### nslookup fw01-yourname (this will query by host name)
+> * * ### nslookup yourname.local (this will find the domain's DNS server)
+> * * ### whoami (this will show that you are logged in as DOMAIN/User
+> * * ### Hostname (this will show the name of your workstation)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/325501b7-54c8-4c0e-910f-83e498d170d4)
 
 
