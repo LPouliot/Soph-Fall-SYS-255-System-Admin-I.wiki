@@ -55,7 +55,17 @@
 > A root name server is a name server for the root zone of the Domain Name System (DNS) of the Internet. It directly answers requests for records in the root zone and answers other requests by returning a list of the authoritative name servers for the appropriate top-level domain (TLD).
 
 
-
+> ### `Websites Used`
+>
+> * ### [Authoritative Name Server,](https://www.baeldung.com/cs/dns-authoritative-server-ip)  
+>
+> * ### [Authoritative servers](https://www.ibm.com/docs/en/zos/2.4.0?topic=servers-authoritative), 
+> 
+> * ### [authoritative and recursive DNS nameservers](https://umbrella.cisco.com/blog/what-is-the-difference-between-authoritative-and-recursive-dns-nameservers#:~:text=This%20type%20of%20DNS%20server,specific%20websites%20can%20be%20found.)
+> 
+> * ### [What is DNS](https://www.varonis.com/blog/what-is-dns#:~:text=DNS%20recursor%3A%20The%20DNS%20recursor,server%20for%20the%20root%20zone.),
+> 
+> * ### [What's The Difference?](https://ns1.com/resources/whats-the-difference-authoritative-and-recursive-dns-explained#:~:text=Recursive%20DNS%20exists%20primarily%20to,resources%20they%20most%20frequently%20use.)
 
 
 
