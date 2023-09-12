@@ -18,7 +18,7 @@
 
 ## Week 3:
 
-> Notes9[(Lecture 03)]
+> Notes[(Lecture 03)]
 >
 > [Lab 03]
 >
