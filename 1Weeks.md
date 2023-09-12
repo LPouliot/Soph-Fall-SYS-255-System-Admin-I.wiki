@@ -18,7 +18,7 @@
 
 ## Week 3:
 
-> Notes[(Lecture 03)]
+> Notes[(Lecture 03)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-03)
 >
 > [Lab 03]
 >
