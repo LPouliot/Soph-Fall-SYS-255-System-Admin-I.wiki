@@ -23,7 +23,7 @@
 ### Capture DNS Traffic
 ### Step-by-step 
 
-> ### 1) Open Wireshark 
+> 1) Open Wireshark 
 
 > 2) Open an elevated command prompt on wks01 (right-click over Command Prompt or Powershell App)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/04d71c43-18ee-4559-a264-7eb8fa130b0f)
