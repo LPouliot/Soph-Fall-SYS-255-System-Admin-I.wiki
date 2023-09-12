@@ -57,19 +57,19 @@
 
 > ### `Websites Used`
 >
-> * ### [Authoritative Name Server,](https://www.baeldung.com/cs/dns-authoritative-server-ip)  
+> * [Authoritative Name Server,](https://www.baeldung.com/cs/dns-authoritative-server-ip)  
 >
-> * ### [Authoritative servers](https://www.ibm.com/docs/en/zos/2.4.0?topic=servers-authoritative), 
+> * [Authoritative servers](https://www.ibm.com/docs/en/zos/2.4.0?topic=servers-authoritative), 
 > 
-> * ### [authoritative and recursive DNS nameservers](https://umbrella.cisco.com/blog/what-is-the-difference-between-authoritative-and-recursive-dns-nameservers#:~:text=This%20type%20of%20DNS%20server,specific%20websites%20can%20be%20found.)
+> * [authoritative and recursive DNS nameservers](https://umbrella.cisco.com/blog/what-is-the-difference-between-authoritative-and-recursive-dns-nameservers#:~:text=This%20type%20of%20DNS%20server,specific%20websites%20can%20be%20found.)
 > 
-> * ### [What is DNS](https://www.varonis.com/blog/what-is-dns#:~:text=DNS%20recursor%3A%20The%20DNS%20recursor,server%20for%20the%20root%20zone.),
+> * [What is DNS](https://www.varonis.com/blog/what-is-dns#:~:text=DNS%20recursor%3A%20The%20DNS%20recursor,server%20for%20the%20root%20zone.),
 > 
-> * ### [What's The Difference?](https://ns1.com/resources/whats-the-difference-authoritative-and-recursive-dns-explained#:~:text=Recursive%20DNS%20exists%20primarily%20to,resources%20they%20most%20frequently%20use.)
+> * [What's The Difference?](https://ns1.com/resources/whats-the-difference-authoritative-and-recursive-dns-explained#:~:text=Recursive%20DNS%20exists%20primarily%20to,resources%20they%20most%20frequently%20use.)
 >
-> * ### [DNS Record Types](https://www.site24x7.com/learn/dns-record-types.html), 
+> * [DNS Record Types](https://www.site24x7.com/learn/dns-record-types.html), 
 >
-> * ### [What are DNS Records?](https://constellix.com/news/dns-record-types-cheat-sheet)
+> * [What are DNS Records?](https://constellix.com/news/dns-record-types-cheat-sheet)
 
 
 
