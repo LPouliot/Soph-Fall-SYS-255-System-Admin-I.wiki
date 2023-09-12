@@ -44,7 +44,7 @@
 > he Local Server Manager is probably the easiest way to begin the configuration changes
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b9a47d95-4c7c-4e69-a621-9f831a197a86)
 
-> ### Another way to change Ethernet adapter options for IPv4 properties is via the network icon on the bottom-right in the task bar. 
+> Another way to change Ethernet adapter options for IPv4 properties is via the network icon on the bottom-right in the task bar. 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bdb4f7e3-c772-4fba-ba71-318c9b24896e)
 
 > Set the following:
@@ -180,7 +180,7 @@
 
 ### Preparing wks01 to join yourname.local
 
-> ### Set wks01's DNS to 10.0.5.5 (ad01's address), since our DNS has those 2 new A and PTR records created earlier
+> Set wks01's DNS to 10.0.5.5 (ad01's address), since our DNS has those 2 new A and PTR records created earlier
 
 > **This is important:** Anytime you have a new system that needs to join the domain, it needs to refer to the domain’s DNS server.  This concept may trip you up in follow on assessments if you neglect this...
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e12197ef-85c0-4236-9b6f-d1b11438da19)
