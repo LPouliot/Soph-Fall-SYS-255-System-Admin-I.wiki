@@ -2,6 +2,10 @@
 ## [To Google Slides](https://docs.google.com/presentation/d/1zqbklKmIdlrFBm6SceYJxk_getvmBTmk3tgmWwnrQHM/edit?pli=1#slide=id.p4)
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5686429a-284f-440c-8887-15698341ee39)
+
+* kernel: A core component of an operating system and serves as the main interface between the computer's physical hardware and the processes running on it
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e1b46fc4-20b2-4d21-a639-f1e889139567)
+ 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/945db67b-42c4-4021-ad00-557d5363ff0d)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/403a52d0-b7cf-4ff6-8570-e94abcc58687)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9c1769c8-8254-4b1a-ab1e-4c7da869b53d)
