@@ -177,9 +177,9 @@
 
 ### Deliverable 5.  This is a two-part question:
 > What security implications does this file represent?  List at least one pro and one con.  
-> * 
+> * Bash history is super useful as easy to recall the past commands used in the line instead of hitting the up arrow and remembering the order of every command used. However, due to bash history displaying all of the commands run from bash, someone logged into the machine can access and view all of the command history. 
 > What command is used to clear bash history?
-> * 
+> *  ~/.bash_history will get rid of the bash history file, but in order to get rid of it in RAM too, running the -c command history will get rid of the file completely. 
 
 
 
