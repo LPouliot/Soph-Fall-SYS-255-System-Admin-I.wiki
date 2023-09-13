@@ -95,6 +95,8 @@
 ### Deliverable 2
 > Using WKS01, Provide a screenshot showing the successful ping using dhcp01's hostname only (leave off yourname.local).
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f14bf614-f6c1-4c76-9ae6-8e7aab324204)
+
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/83c38bf9-1f73-488c-9540-3a8f04cbb955)
 
 ### Remote Access from ad01
