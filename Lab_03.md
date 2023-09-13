@@ -107,7 +107,8 @@
 ### Deliverable 3
 > Provide a screenshot that shows a successful ssh session as your named Linux user from wks01:
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/81351b5e-8a7e-4c23-81c8-225056d629ee)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c186190c-01b9-4751-a0da-305a08c097bc)
+
 
 
 ### Getting around and sudo
