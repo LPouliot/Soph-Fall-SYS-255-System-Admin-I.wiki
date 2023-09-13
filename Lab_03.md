@@ -171,6 +171,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/51f63eb3-b6cf-478f-8c72-20baf1dcd756)
 >
 >  View .bash_history (if it is missing, logout of ssh and log back in again).
+>
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1382d3b7-00c1-4fe3-bf79-a202120a9419)
 
 
