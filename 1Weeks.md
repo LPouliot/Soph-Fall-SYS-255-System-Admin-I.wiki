@@ -26,7 +26,7 @@
 
 ***
 
-### Week 4: 
+## Week 4: 
 
 > Notes[(Lecture 04)]()
 >
@@ -36,7 +36,7 @@
 
 *** 
 
-### Week 5: 
+## Week 5: 
 
 > Notes[(Lecture 05)]()
 >
@@ -46,7 +46,7 @@
 
 *** 
 
-### Week 6: 
+## Week 6: 
 
 > Notes[(Lecture 06)]()
 >
@@ -56,7 +56,7 @@
 
 *** 
 
-### Week 7: 
+## Week 7: 
 
 > Notes[(Lecture 07)]()
 >
@@ -66,7 +66,7 @@
 
 *** 
 
-### Week 8: 
+## Week 8: 
 
 > Notes[(Lecture 08)]()
 >
@@ -76,7 +76,7 @@
 
 *** 
 
-### Week 9: 
+## Week 9: 
 
 > Notes[(Lecture 09)]()
 >
@@ -86,7 +86,7 @@
 
 *** 
 
-### Week 10: 
+## Week 10: 
 
 > Notes[(Lecture 10)]()
 >
