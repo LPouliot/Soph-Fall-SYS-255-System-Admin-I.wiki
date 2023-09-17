@@ -115,7 +115,13 @@
 > [Website Used](https://www.geeksforgeeks.org/grep-command-in-unixlinux/)
 
 
-### **In your own words, please list out the process for setting a static IP address on CentOS Linux  (you did this in the lab and it is documented in the video and the wiki links)  Provide a link to your tech journal article: ** 
+### **In your own words, please list out the process for setting a static IP address on CentOS Linux  (you did this in the lab and it is documented in the video and the wiki links)  Provide a link to your tech journal article:** 
+>
+> 
+
+
+
+
 
 
 ### **What is a shell in Linux?:** 
