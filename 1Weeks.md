@@ -27,3 +27,71 @@
 ***
 
 ### Week 4: 
+
+> Notes[(Lecture 04)]()
+>
+> [Lab 04]()
+>
+> [Assignment 04]()
+
+*** 
+
+### Week 5: 
+
+> Notes[(Lecture 05)]()
+>
+> [Lab 05]()
+>
+> [Assignment 05]()
+
+*** 
+
+### Week 6: 
+
+> Notes[(Lecture 06)]()
+>
+> [Lab 06]()
+>
+> [Assignment 06]()
+
+*** 
+
+### Week 7: 
+
+> Notes[(Lecture 07)]()
+>
+> [Lab 07]()
+>
+> [Assignment 07]()
+
+*** 
+
+### Week 8: 
+
+> Notes[(Lecture 08)]()
+>
+> [Lab 08]()
+>
+> [Assignment 08]()
+
+*** 
+
+### Week 9: 
+
+> Notes[(Lecture 09)]()
+>
+> [Lab 09]()
+>
+> [Assignment 09]()
+
+*** 
+
+### Week 10: 
+
+> Notes[(Lecture 10)]()
+>
+> [Lab 10]()
+>
+> [Assignment 10]()
+
+*** 
