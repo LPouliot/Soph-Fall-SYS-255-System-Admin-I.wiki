@@ -27,7 +27,7 @@
 > [Website Used](https://www.geeksforgeeks.org/linux-directory-structure/) 
 
 
-> ### Which command would you use to change directories to /etc/sysconfig/network-scripts/?  Provide a screenshot of the command and a listing of the contents of that directory: 
+> ### `Which command would you use to change directories to /etc/sysconfig/network-scripts/?  Provide a screenshot of the command and a listing of the contents of that directory: `
 >
 > The command and cd were used to enter the correct root directory while ls was used right afterward to list out the contents.
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/40953003-e231-4394-8b12-6ac1c36372ea)
@@ -35,7 +35,7 @@
 > [Website Used](https://www.geeksforgeeks.org/ls-command-in-linux/) 
 
 
-> ### Figure out how to create a directory called "assignment" within your /home/yourname/sys255 directory.  What command would you use to copy the /etc/hosts file to your new directory?  Provide a screenshot of the tree command executed from your home directory: 
+> ### `Figure out how to create a directory called "assignment" within your /home/yourname/sys255 directory.  What command would you use to copy the /etc/hosts file to your new directory?  Provide a screenshot of the tree command executed from your home directory:` 
 >
 > The cd command was used in order to reach the right directory (The sys255 one) and then the mkdir command was used in order to create a directory called assignment. 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1addb63e-a5af-4057-bf9e-8c0dc5bc9bb7)
@@ -44,26 +44,75 @@
 > The pwd command is to see where I am currently in the directory. The cp command copied the host file into the assignment directory, then the cd command was used once again to enter the directory. I then checked using the ls command to see where I was in the host file that was copied.  
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4c7627e7-6595-482f-80d7-b207d9146d2a)
 >
+>
+> The tree command, which was downloaded earlier in the labs, was able to show the directories and where the assignment was, which is right in between sys255 and hosts
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9afbc778-e0a1-4acc-84f2-a5e2f99b59f2)
+>
 > [Website Used](https://www.geeksforgeeks.org/mkdir-command-in-linux-with-examples/)
 >
 > [Website Used](https://www.geeksforgeeks.org/pwd-command-in-linux-with-examples/)
 > 
 > [Website Used](https://www.geeksforgeeks.org/cp-command-linux-examples/) 
+>
+> [Website Used](https://www.geeksforgeeks.org/tree-command-unixlinux/)
 
 
-> ### What are the two major text editors used in Linux?  Provide a screenshot of ~/sys255/assignment/hosts in each of these editors (two screenshots):
+> ### `What are the two major text editors used in Linux?  Provide a screenshot of ~/sys255/assignment/hosts in each of these editors (two screenshots):`
+>
+> The two major text editors used in Linxux are Vim and Nano. One of these tools can be used, but they both are used to write scripts, configuration files, and create a virtual host. 
+>
+> Vim comes from the successor Vi, and is now called Vi improved. A lot of people who are experienced with Linux use Vim as it can be challenging to learn. Vim is used to, write, and save documents through the command line through commands or inserts. Nano is a bit newer than Vim, but this text editor is simpler and easier to use. 
+>
+> **Using Vim:**
+>
+> This command is to open the host file in Vim editor 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ca1f7392-170c-4744-91e0-683e6b285f54)
+>
+> This is the Vim editing open, and using :q! is to get out, along with some other commands Vim uses
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b0dedb86-87a6-467f-8bd3-ee00d1cee01a)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/326f2b43-42bd-44fc-80a1-0675542bddbc)
 >
 > 
+> **Using Nano:**
+>
+> typed nano into the command line to reach this file, along with a Nano cheat sheet. using ctrl X helps get out of Nano.  
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/7f798192-abb5-4989-b35b-531965d4b7eb)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8e69af42-f545-45ae-afe5-e745393ee17e)
+>
+> [Website Used](https://docs.rackspace.com/docs/command-line-text-editors-in-linux#:~:text=There%20are%20two%20command%2Dline,a%20quick%20note%20for%20yourself.)
 
 
+> ### `Which file contains a list of user accounts in Linux?  Use the cat command to provide a screenshot of the contents of this file:` 
+>
+> Using cd and /etc to enter the correct directory as etc holds all of the directory files. the cat command displays all data from the file for the user. 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b724b456-78c7-4ea2-84a8-90722063296e)
+>
+> [Website Used](https://www.geeksforgeeks.org/cat-command-in-linux-with-examples/)
+>
+> [Website Used](https://unix.stackexchange.com/questions/272715/what-does-the-cd-etc-command-do#:~:text=This%20command%20cd%20%2Fetc%20changes,the%20user%20to%20the%20root.) 
 
-Which file contains a list of user accounts in Linux?  Use the cat command to provide a screenshot of the contents of this file: 
+> ### `Which command would you use to create a user account named champlain and set its password:`
+>
+> The command useradd allows me to create a new champlain account. Including sudo in the command overrides any admin problems so I can use commands without any roadblocks.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/714a6452-67b0-48a9-9572-a31c37c9868d)
+>
+> First, sudo su needed to be added in order to enter champlain, since it kept denying entry. The command passwd allows me to include a password for the new user, which will also be called lily360.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/337d7ee8-2f9a-4dae-8125-84a55fd9af47)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a0049d82-0f75-467c-842c-215b4b7aa8d1)
+>
+> [Website Used](https://www.geeksforgeeks.org/useradd-command-in-linux-with-examples/)
+>
+> [Website Used](https://www.geeksforgeeks.org/passwd-command-in-linux-with-examples/)
+>
+> [Website Used](https://www.atatus.com/blog/essential-guide-to-sudo-and-su-in-linux/#:~:text=su%20command%20in%20linux%20prompts,privileges%20for%20a%20specific%20command.)
 
 
-Which command would you use to create a user account named champlain and set its password: 
-
-
-Which command is used to search for words or files as a pipe ("|") after a command (example: command : ______ search).  Provide a screenshot where you search the concatenated (cat) output of the file from #5 for your username: 
+> ### `Which command is used to search for words or files as a pipe ("|") after a command (example: command : ______ search).  Provide a screenshot where you search the concatenated (cat) output of the file from #5 for your username:` 
+>
+> To search for words or files as a pipe, grep will be used. It helps find text-matching in single or grouped files. ex: ( cat passwd | grep login )
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/94600712-9451-4d77-84d1-f410f337b49d)
+>
+> [Website Used](https://www.geeksforgeeks.org/grep-command-in-unixlinux/)
 
 
 In your own words, please list out the process for setting a static IP address on CentOS Linux  (you did this in the lab and it is documented in the video and the wiki links)  Provide a link to your tech journal article:  
