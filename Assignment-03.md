@@ -5,7 +5,7 @@
 ### [Google Module03](https://docs.google.com/document/d/1vYW1Aee8WXW0N4EXmXUFy194yinQUggp9__lIt81HVE/edit)
 
 
-> ### List five common Linux directories and briefly state their purpose: 
+> ### `List five common Linux directories and briefly state their purpose:` 
 >
 > What is a directory in Linux?: 
 > * In Linux, most of the operations are performed on files, for example, text files or images. Directories (folders) are used to help you organize your files. Think of directories like folders in a file cabinet. They have names, just like files, but their function is to contain other files, and other directories. 
@@ -29,22 +29,20 @@
 
 > ### Which command would you use to change directories to /etc/sysconfig/network-scripts/?  Provide a screenshot of the command and a listing of the contents of that directory: 
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/40953003-e231-4394-8b12-6ac1c36372ea)
->
 > The command and cd were used to enter the correct root directory while ls was used right afterward to list out the contents.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/40953003-e231-4394-8b12-6ac1c36372ea)
 > 
 > [Website Used](https://www.geeksforgeeks.org/ls-command-in-linux/) 
 
 
 > ### Figure out how to create a directory called "assignment" within your /home/yourname/sys255 directory.  What command would you use to copy the /etc/hosts file to your new directory?  Provide a screenshot of the tree command executed from your home directory: 
 >
+> The cd command was used in order to reach the right directory (The sys255 one) and then the mkdir command was used in order to create a directory called assignment. 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1addb63e-a5af-4057-bf9e-8c0dc5bc9bb7)
 >
-> The cd command was used in order to reach the right directory (The sys255 one) and then the mkdir command was used in order to create a directory called assignment. 
->
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4c7627e7-6595-482f-80d7-b207d9146d2a)
 >
 > The pwd command is to see where I am currently in the directory. The cp command copied the host file into the assignment directory, then the cd command was used once again to enter the directory. I then checked using the ls command to see where I was in the host file that was copied.  
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4c7627e7-6595-482f-80d7-b207d9146d2a)
 >
 > [Website Used](https://www.geeksforgeeks.org/mkdir-command-in-linux-with-examples/)
 >
