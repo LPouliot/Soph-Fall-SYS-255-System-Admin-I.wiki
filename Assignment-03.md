@@ -5,7 +5,7 @@
 ### [Google Module03](https://docs.google.com/document/d/1vYW1Aee8WXW0N4EXmXUFy194yinQUggp9__lIt81HVE/edit)
 
 
-### **List five common Linux directories and briefly state their purpose:**
+## **List five common Linux directories and briefly state their purpose:**
 >
 > What is a directory in Linux?: 
 > * In Linux, most of the operations are performed on files, for example, text files or images. Directories (folders) are used to help you organize your files. Think of directories like folders in a file cabinet. They have names, just like files, but their function is to contain other files, and other directories. 
@@ -27,7 +27,7 @@
 > [Website Used](https://www.geeksforgeeks.org/linux-directory-structure/) 
 
 
-### **Which command would you use to change directories to /etc/sysconfig/network-scripts/?  Provide a screenshot of the command and a listing of the contents of that directory:**
+## **Which command would you use to change directories to /etc/sysconfig/network-scripts/?  Provide a screenshot of the command and a listing of the contents of that directory:**
 >
 > The command and cd were used to enter the correct root directory while ls was used right afterward to list out the contents.
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/40953003-e231-4394-8b12-6ac1c36372ea)
@@ -35,7 +35,7 @@
 > [Website Used](https://www.geeksforgeeks.org/ls-command-in-linux/) 
 
 
-### **Figure out how to create a directory called "assignment" within your /home/yourname/sys255 directory.  What command would you use to copy the /etc/hosts file to your new directory?  Provide a screenshot of the tree command executed from your home directory:**
+## **Figure out how to create a directory called "assignment" within your /home/yourname/sys255 directory.  What command would you use to copy the /etc/hosts file to your new directory?  Provide a screenshot of the tree command executed from your home directory:**
 >
 > The cd command was used in order to reach the right directory (The sys255 one) and then the mkdir command was used in order to create a directory called assignment. 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1addb63e-a5af-4057-bf9e-8c0dc5bc9bb7)
@@ -57,7 +57,7 @@
 > [Website Used](https://www.geeksforgeeks.org/tree-command-unixlinux/)
 
 
-### **What are the two major text editors used in Linux?  Provide a screenshot of ~/sys255/assignment/hosts in each of these editors (two screenshots):**
+## **What are the two major text editors used in Linux?  Provide a screenshot of ~/sys255/assignment/hosts in each of these editors (two screenshots):**
 >
 > The two major text editors used in Linxux are Vim and Nano. One of these tools can be used, but they both are used to write scripts, configuration files, and create a virtual host. 
 >
@@ -82,7 +82,7 @@
 > [Website Used](https://docs.rackspace.com/docs/command-line-text-editors-in-linux#:~:text=There%20are%20two%20command%2Dline,a%20quick%20note%20for%20yourself.)
 
 
-### **Which file contains a list of user accounts in Linux?  Use the cat command to provide a screenshot of the contents of this file:**
+## **Which file contains a list of user accounts in Linux?  Use the cat command to provide a screenshot of the contents of this file:**
 >
 > Using cd and /etc to enter the correct directory as etc holds all of the directory files. the cat command displays all data from the file for the user. 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b724b456-78c7-4ea2-84a8-90722063296e)
@@ -91,7 +91,7 @@
 >
 > [Website Used](https://unix.stackexchange.com/questions/272715/what-does-the-cd-etc-command-do#:~:text=This%20command%20cd%20%2Fetc%20changes,the%20user%20to%20the%20root.) 
 
-### **Which command would you use to create a user account named champlain and set its password:**
+## **Which command would you use to create a user account named champlain and set its password:**
 >
 > The command useradd allows me to create a new champlain account. Including sudo in the command overrides any admin problems so I can use commands without any roadblocks.
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/714a6452-67b0-48a9-9572-a31c37c9868d)
@@ -107,7 +107,7 @@
 > [Website Used](https://www.atatus.com/blog/essential-guide-to-sudo-and-su-in-linux/#:~:text=su%20command%20in%20linux%20prompts,privileges%20for%20a%20specific%20command.)
 
 
-### **Which command is used to search for words or files as a pipe ("|") after a command (example: command : ______ search).  Provide a screenshot where you search the concatenated (cat) output of the file from #5 for your username:**
+## **Which command is used to search for words or files as a pipe ("|") after a command (example: command : ______ search).  Provide a screenshot where you search the concatenated (cat) output of the file from #5 for your username:**
 >
 > To search for words or files as a pipe, grep will be used. It helps find text-matching in single or grouped files. ex: ( cat passwd | grep login )
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/94600712-9451-4d77-84d1-f410f337b49d)
@@ -115,7 +115,7 @@
 > [Website Used](https://www.geeksforgeeks.org/grep-command-in-unixlinux/)
 
 
-### **In your own words, please list out the process for setting a static IP address on CentOS Linux  (you did this in the lab and it is documented in the video and the wiki links)  Provide a link to your tech journal article:** 
+## **In your own words, please list out the process for setting a static IP address on CentOS Linux  (you did this in the lab and it is documented in the video and the wiki links)  Provide a link to your tech journal article:** 
 >
 > [Link to the Linux Lab](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_03)
 >
@@ -129,20 +129,20 @@
 > * Exit and restart the system
 > * Use the ifconfig command to check if everything was configured 
 
-### **What is a shell in Linux?:** 
+## **What is a shell in Linux?:** 
 >
 > A shell in Linux is a user program. It provides an interface for the user to use an operating system service. It is like a translator/interpreter, where it converts human-readable comments to something the kernel, (the computer's operating system) will understand. The two types of shell are the Command Line Shell and the Graphical Line Shell.  
 >
 > [Website Used](https://www.geeksforgeeks.org/introduction-linux-shell-shell-scripting/)
 
 
-### **What is the difference between su and sudo -i: **
+## **What is the difference between su and sudo -i:**
 >
 > Sudo gives a user permission to execute commands with administrative rights, adding su allows commands with the rights of another user. When it comes to adding -i with sudo, then the user is asking for a session, which runs more than one command as root. 
 >
 > [Websites Used](https://www.atatus.com/blog/essential-guide-to-sudo-and-su-in-linux/#:~:text=su%20command%20in%20linux%20allows,the%20privileges%20of%20another%20user.) 
 
-### **You know parts of the command you want to use to accomplish something, yet need to know more about the command and what options there are first. Where can you look in Linux to find additional information about a specific command?.  Provide a screenshot where you find more information about the "tree" command:** 
+## **You know parts of the command you want to use to accomplish something, yet need to know more about the command and what options there are first. Where can you look in Linux to find additional information about a specific command?.  Provide a screenshot where you find more information about the "tree" command:** 
 > 
 > By applying the command **man** along with the command that wants to be looked up, (for this question it would be tree), this will allow the user to know more about the command and what options are there. 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d922dece-3197-4157-8738-c859cd707cc3)
@@ -151,7 +151,7 @@
 >
 > [Website Used](https://www.geeksforgeeks.org/man-command-in-linux-with-examples/)
 
-### **What command would you use (be specific) to find out who is logged into the computer right now.  Provide a screenshot.:** 
+## **What command would you use (be specific) to find out who is logged into the computer right now.  Provide a screenshot.:** 
 >
 > The command **who** lets the user see who is logged into the computer right now
 >
