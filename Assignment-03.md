@@ -117,21 +117,47 @@
 
 ### **In your own words, please list out the process for setting a static IP address on CentOS Linux  (you did this in the lab and it is documented in the video and the wiki links)  Provide a link to your tech journal article:** 
 >
-> 
-
-
-
-
-
+> [Link to the Linux Lab](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_03)
+>
+> **Steps:**
+> * Type nmtui, this allows the user into the Network Manager TUI
+> * Press enter on Edit a connection 
+> * Press enter again to select the right ethernet (the 192 one) 
+> * The IPv4 address needs to be switched to manual
+> * Manually add the address, DNS server, gateway, and search domains
+> * Change the hostname to dhcp01-(name) 
+> * Exit and restart the system
+> * Use the ifconfig command to check if everything was configured 
 
 ### **What is a shell in Linux?:** 
+>
+> A shell in Linux is a user program. It provides an interface for the user to use an operating system service. It is like a translator/interpreter, where it converts human-readable comments to something the kernel, (the computer's operating system) will understand. The two types of shell are the Command Line Shell and the Graphical Line Shell.  
+>
+> [Website Used](https://www.geeksforgeeks.org/introduction-linux-shell-shell-scripting/)
 
 
 ### **What is the difference between su and sudo -i: **
-
+>
+> Sudo gives a user permission to execute commands with administrative rights, adding su allows commands with the rights of another user. When it comes to adding -i with sudo, then the user is asking for a session, which runs more than one command as root. 
+>
+> [Websites Used](https://www.atatus.com/blog/essential-guide-to-sudo-and-su-in-linux/#:~:text=su%20command%20in%20linux%20allows,the%20privileges%20of%20another%20user.) 
 
 ### **You know parts of the command you want to use to accomplish something, yet need to know more about the command and what options there are first. Where can you look in Linux to find additional information about a specific command?.  Provide a screenshot where you find more information about the "tree" command:** 
-
+> 
+> By applying the command **man** along with the command that wants to be looked up, (for this question it would be tree), this will allow the user to know more about the command and what options are there. 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d922dece-3197-4157-8738-c859cd707cc3)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b97e14a5-cad6-4a53-bffb-b929aa2a237a)
+>
+> [Website Used](https://www.geeksforgeeks.org/man-command-in-linux-with-examples/)
 
 ### **What command would you use (be specific) to find out who is logged into the computer right now.  Provide a screenshot.:** 
+>
+> The command **who** lets the user see who is logged into the computer right now
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c6428473-d194-40c1-91f1-cf4d401f4adb)
+> 
+> [Website Used](https://www.geeksforgeeks.org/who-command-in-linux/)
+
+
 
