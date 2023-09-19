@@ -1,1 +1,16 @@
-# 
+# DHCP + SSH + Linux Permissions
+
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/260f9662-39da-4add-93f8-d34d41ec77d2)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/255b1676-0525-4c4f-9202-58e042c42f3f)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/43623e08-ed27-4095-ac59-44a4a84f30aa)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fda39c5a-c12b-4248-9126-a5c7375f6047)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c446a241-8c3a-4f3f-af3c-736f4dd1fadc)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b8c2a600-11aa-4ec6-a0c6-9bfe066e2ac2)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/7710a98d-9cd0-49cf-bbef-1401a3f30c4f)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b17ec8f2-13c9-46f6-83c7-e58eda6b8da4)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e57147f6-ac13-4cec-b748-201e7f97fcb9)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/579598be-1624-4a4c-a94b-14437bb5db32)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cb01c227-9081-4120-bcb0-23f28baeb2e6)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/82db48b9-58fe-423c-ba0b-359d70e5d241)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f8265568-a7f2-4cf6-849c-6f10d3d26103)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/51a00f50-3756-4822-aa01-c739acbc2eb0)
