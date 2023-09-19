@@ -28,7 +28,7 @@
 
 ## Week 4: 
 
-> Notes[(Lecture 04)]()
+> Notes[(Lecture 04)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-04)
 >
 > [Lab 04]()
 >
