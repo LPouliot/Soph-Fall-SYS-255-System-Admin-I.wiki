@@ -32,7 +32,9 @@
 >
 > [Lab 04](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/lab_04)
 >
-> [Assignment 04](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-04)
+> [Assignment 04.1](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-04)
+>
+> [Assignment 04.2]()
 
 *** 
 
