@@ -16,7 +16,7 @@
 
 ***
 
-## Week 3:
+## Week 3: Linux
 
 > Notes[(Lecture 03)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_03)
 >
