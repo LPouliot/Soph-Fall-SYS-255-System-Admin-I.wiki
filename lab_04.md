@@ -48,7 +48,9 @@
 >
 >
 > When you think you are done, write [changes](https://www.computerhope.com/unix/uvi.htm) to save and quit vi. 
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e3ba848f-0b2c-43e5-8733-b89aff6accd1)
+> ** PRESS EESC AND WRITE :W TO SAVE AND QUIT**
+> **Then do :q to quit**
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f3673c7c-d810-47ea-b750-4e073e7fdbe0)
 >
 > ### Starting DHCP Services
 > Whenever you change or create a service configuration file, you generally need to start or restart the service involved.  This fact trips up many Linux administrators! 
@@ -64,6 +66,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/499c1eb5-48f4-42ff-b6e4-a45b751f3682)
 >
 > Config file is messed up so this is how to fix it:
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/93e2a128-8a05-41d2-adf6-361df04b069b)
 
 
 
