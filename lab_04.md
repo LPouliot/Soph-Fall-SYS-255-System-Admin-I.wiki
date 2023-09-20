@@ -44,7 +44,6 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/89585425-e8f3-42f8-9026-493371f38022)
 >
 > Typing very carefully, enter the following into your new file below the comments (# denotes a comment).  Change the domain-name to yourname.local.
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/069649f6-1d49-4905-aaa1-e3cc7aa2a3db)
 >
 >
 > When you think you are done, write [changes](https://www.computerhope.com/unix/uvi.htm) to save and quit vi. 
