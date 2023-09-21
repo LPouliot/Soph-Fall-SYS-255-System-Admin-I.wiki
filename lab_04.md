@@ -2,7 +2,7 @@
 
 ## `Notes and Instructions:`
 
-## [Google Lab04]()
+## [Google Lab04](https://docs.google.com/document/d/1sa6SPNnnRyo67gfTsXDvxFX7JVqkoyXkxj4Dw8T4vXs/edit#heading=h.hnx53mdtezxg)
 
 > Have you ever had to manually configure an IP address when connecting to a wifi or cellular network?  Of course not! Behind the scenes, DHCP has been taking care of you. This lab will illustrate how DHCP works and why it is a core service in any network with clients.
 
