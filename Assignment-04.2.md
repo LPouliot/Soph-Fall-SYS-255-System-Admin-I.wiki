@@ -160,7 +160,7 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1708ad19-a3a7-4752-b438-80720b808d16)
 
-> ### Take away all other used permissions ( with chmod o-rwx /marketing )
+> ### Change the permissions so that the group is able to write in the marketing ( with chmod o-rwx /marketing )
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/583d55d0-55a4-46dc-9dd5-1d8c4ced592b)
 >
