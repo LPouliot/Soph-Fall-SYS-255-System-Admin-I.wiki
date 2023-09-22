@@ -167,11 +167,13 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c815265e-5bad-4564-b015-e24258b83293)
 >
 > Deliverable:
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/edb3383a-93d2-4f31-8ea5-b08a5a4ad65f)
+>
+!
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e7d9703d-0f91-49e8-a1da-05d791a7c194)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/52abc61f-0e5c-417d-93c2-b683ad7bbcd7)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3657c974-a916-4086-bc52-b4154d774369)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/407fa333-ef06-42cd-a59f-6f69cde6e711)
 
 > ### Deliverable 5. 
 > Tech Journal Entry - Explore 3 other items related to DHCP, and dig into their related Wireshark captured packets.
