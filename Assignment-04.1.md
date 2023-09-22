@@ -38,9 +38,9 @@
 > Figure out how to determine what root’s uid (user id) is.  What is it and based on the logs, what logic is used to prevent root's login?
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c4d194b5-431a-46bd-81c7-e7327a7306eb)
-
-
-
+>
+> I have a theory that the root login being prevented means that users with a UID (User ID) of zero will be blocked from logging in, since it was be returned as false. 
+ 
 
 > ### Deliverable 3:
 > Provide a link to a tech-journal entry on how you secured SSH from remote root access on Centos.
