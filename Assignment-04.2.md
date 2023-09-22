@@ -34,9 +34,19 @@
 
 > ### Giving Bob a password 
 > 
-> command passwd (bob as the passwd) 
+> command passwd (bob as the password) 
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fc830d61-7a5b-4279-97dd-b202c37a4d16)
+>
+> Giving alive a passwd (alice is the password)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1d4f2f95-5034-4b4f-a84f-8ebf825b7415)
+>
+> Giving fred a passwd (fred is the password)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9be58dab-50ac-440c-8aaf-2284d6f36840)
+
+
 
 > # Using ls 
 >
@@ -59,15 +69,16 @@
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/edd124b1-fc58-4889-a03f-d53e5c69a683)
 >
-> D: indicates the type of file in this case it is a directory >
+> **D:** indicates the type of file in this case it is a directory >
 >
-> rws: the permissions for the owner of the file (which are read, write and execute)
+> **rws:** the permissions for the owner of the file (which are read, write and execute)
 >
-> first ---: Indicate the permissions for the group
+> **first ---:** Indicate the permissions for the group
 >
-> last ---:  Indicate the permissions for "other". People who are not in the group and not the owner of the file. People don't set their other permissions correctly and people can easily gain access to things that should not be able to. 
+> **last ---:**  Indicate the permissions for "other". People who are not in the group and not the owner of the file. People don't set their other permissions correctly and people can easily gain access to things that should not be able to. 
 >
 > Good link used to [understand the permissions](https://www.pluralsight.com/blog/it-ops/linux-file permissions#:~:text=Change%20Linux%20file%20permissions%20with,also%20presents%20potential%20security%20risks.) (Thanks to Hanne who gave the link!) 
+
 
 > ### Making the Groups and adding the new users 
 >
@@ -91,7 +102,88 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e6fadf96-afaf-4406-92cf-ef7052113d23)
 >
-> 
+> Using ls -1 / to check the directories in the root were made
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6dbb35fd-1a00-4b75-98b6-c234cc4ef999)
+
+
+> ### Using Alice 
+>
+> Use su to reach alice, use cd ~ to get out of root and pwd to check your location
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/de21686a-c755-4e1f-aeec-a52b6a429ad0)
+>
+> Create an alice.txt file within the alice directory. do ls -l and not ls -1, I made that mistake before I corrected it 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/740ee4d1-86a8-4f9f-9a6d-fc9f40e3c13b)
+
+> ## Check to see if user to bob can access the alice file. The access should be denied!
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/77ecb1cc-2462-4570-938c-b2eabcb093dc)
+
+
+> ### Checking permissions in the Marketing group
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d7fe1de3-0b25-4029-b123-3d69aa8c2a62)
+>
+> Make a file in accounting and then to see if alice has access to the file 
+>
+> Alice has access to the file, which is not what is wanted and it needs to be fixed.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a8d1d130-5688-47ea-b772-bdcee695774a)
+
+
+> ### Change Ownership of the Marketing Directory
+>
+> changing it so that the group is marketing and not root
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/88c54d57-7159-401a-8264-ab2ec66d5004)
+>
+> Use chgrp to change the group, the goal is to apply the marketing group to the marketing directory
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fd5cf0c5-2d11-4808-9353-06222ebef14d)
+>
+> Checking that the group has changed to marketing, the owner should still be root.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/351de4a5-6eba-40c8-8330-d998570f41c4)
+>
+> Checking to see if alice is able to write a file, alice should not be able to 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bd0981bd-d41b-4484-a9e4-4a4f8e5e417d)
+
+
+> ### Change the permissions so that the group is able to write in the marketing
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/71d8eb5d-4993-4b80-9cc5-7586da626034)
+>
+> Since fred is in the marketing group, he should be able to write a file to the directory
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1708ad19-a3a7-4752-b438-80720b808d16)
+
+> ### Take away all other used permissions ( with chmod o-rwx /marketing )
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/583d55d0-55a4-46dc-9dd5-1d8c4ced592b)
+>
+> Alice should not be able to access these files now
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/05c41a80-e77f-4cbf-8716-2e9bc6768a0f)
+
+
+> ### Only the marketing group should have access to a file called /marketing/newproducts.txt
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9f914dd5-1d58-4715-9042-ced78a775721)
+>
+> Alice should not have permission to see this file as she doesn't have permission to see the file in marketing
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1e92be39-2efc-448f-8ea7-573b2f431301)
+
+
+> ### Bob and Fred should be able to see newproducts.txt, but only Fred should be able to modify the file
+>
+
+
+
+
 
 
 
