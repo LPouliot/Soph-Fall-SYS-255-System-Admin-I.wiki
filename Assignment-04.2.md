@@ -173,13 +173,7 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4445b86f-cb79-4f69-a2bf-40f4335aa3ff)
 >
-> Alice should not have permission to see this file as she doesn't have permission to see the file in marketing
->
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1e92be39-2efc-448f-8ea7-573b2f431301)
 
-
-> ### Bob and Fred should be able to see newproducts.txt, but only Fred should be able to modify the file
->
 
 
 
