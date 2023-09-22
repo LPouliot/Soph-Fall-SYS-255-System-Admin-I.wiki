@@ -171,7 +171,7 @@
 
 > ### Only the marketing group should have access to a file called /marketing/newproducts.txt
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9f914dd5-1d58-4715-9042-ced78a775721)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4445b86f-cb79-4f69-a2bf-40f4335aa3ff)
 >
 > Alice should not have permission to see this file as she doesn't have permission to see the file in marketing
 >
