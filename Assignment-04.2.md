@@ -24,6 +24,9 @@
 > * 2) Bob and Fred should be able to see newproducts.txt, but only Fred should be able to modify the file (chown)
 > * 3) Alice is the manager.  The new file, /management/bobreview.txt should only be accessible to Alice and the management group
 
+***
+
+> SSH to DHCP on wks01 
 
 
 
