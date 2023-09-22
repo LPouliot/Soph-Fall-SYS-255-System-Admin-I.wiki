@@ -133,7 +133,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a8d1d130-5688-47ea-b772-bdcee695774a)
 
 
-> ### Change Ownership of the Marketing Directory
+> ### Change Ownership of the Marketing Directory, so only fed and bob can access it
 >
 > changing it so that the group is marketing and not root
 >
