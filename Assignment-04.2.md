@@ -171,8 +171,15 @@
 
 > ### Only the marketing group should have access to a file called /marketing/newproducts.txt
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4445b86f-cb79-4f69-a2bf-40f4335aa3ff)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5af9f908-9b06-41ee-ad98-3d817f044d41)
 >
+> Alice cannot access these files since she is not in marketing
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/006020d1-50d3-4498-9465-c5f1ec3459b3)
+>
+> Bob should be able to see the file because he is in the marketing group
+>
+
 
 
 
