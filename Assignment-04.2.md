@@ -159,14 +159,16 @@
 > Since fred is in the marketing group, he should be able to write a file to the directory
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1708ad19-a3a7-4752-b438-80720b808d16)
-
-> ### Change the permissions so that the group is able to write in the marketing ( with chmod o-rwx /marketing )
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/583d55d0-55a4-46dc-9dd5-1d8c4ced592b)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cd1f2284-cef2-450b-b16c-cfcaa5df70ee)
 >
-> Alice should not be able to access these files now
+> Take away all other used permissions ( chmod o-rwx /marketing )
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/05c41a80-e77f-4cbf-8716-2e9bc6768a0f)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1d4f9574-2fdc-49f9-b59b-2641f0d0ba31)
+>
+> Use id to see where you are in the groups 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/759827d1-f2dd-46a5-93c7-22ef109819e9)
 
 
 > ### Only the marketing group should have access to a file called /marketing/newproducts.txt
