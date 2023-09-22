@@ -1,4 +1,4 @@
-# SYS255-Module 04 / Linux File Permissions  
+# SYS255-Module 04 / Securing SSH  
 
 ## `Notes and Instructions:`
 
