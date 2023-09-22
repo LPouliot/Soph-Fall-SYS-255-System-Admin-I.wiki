@@ -102,9 +102,9 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e6fadf96-afaf-4406-92cf-ef7052113d23)
 >
-> Using ls -1 / to check the directories in the root were made
+> Using ls -l / to check the directories in the root were made
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6dbb35fd-1a00-4b75-98b6-c234cc4ef999)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/63a9b1be-58f5-4094-82ae-53885f2aa03d)
 
 
 > ### Using Alice 
