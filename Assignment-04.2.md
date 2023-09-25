@@ -181,6 +181,49 @@
 >
 > Bob should be able to see the file because he is in the marketing group
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/da93bd11-5a1c-4d17-bcc2-91b0e59d4491)
+>
+> Fred should be able to use the cat command as well
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2aa1ca4b-588f-4cd6-8481-3b2155c568f4)
+
+
+> ### Changing it so the marketing group can read, write, and execute the file, while others have no permissions. 
+>
+> Add permissions for the group 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/40025670-7f4b-4250-bdc9-620204b0910d)
+>
+> Denying access to other users
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/99fdb9bd-73dc-4b58-a53d-493f95cc599e)
+
+
+> ### Adding something to the file so it is easy to read!
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9c8a9e32-7dc8-445b-a31b-382cc1d9375a)
+>
+> Bob and Fred should be able to see this, but not Alice
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/133c6eba-a687-4c66-bd7b-7e026e0238d8)
+
+
+> ### Bob and Fred should be able to new newproducts.txt but Fred can only modify 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3310319f-8442-4886-a569-4cef054b5bdf)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/47206bda-7670-49c4-afb3-74c0362edbfe)
+
+
+> ### Alice is manager, so she has to view the new file called /management/bobreview.txt. Only Alice and the management group can access 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/eadc61ff-4833-44cf-8fe6-9a3467667855)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1bb35953-8a4f-4f30-b434-c01a2da30fcc)
+
+
+
+
+
 
 
 
