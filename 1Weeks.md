@@ -40,7 +40,7 @@
 
 ## Week 5: 
 
-> Notes[(Lecture 05)]()
+> Notes[(Lecture 05)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-05)
 >
 > [Lab 05](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_05)
 >
