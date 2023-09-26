@@ -26,7 +26,7 @@
 
 ***
 
-## Week 4: 
+## Week 4: DHCP
 
 > Notes[(Lecture 04)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-04)
 >
