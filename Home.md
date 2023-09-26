@@ -1,14 +1,16 @@
 # Welcome to the Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services- wiki!
-> # And more from the Fall Semester 
+## [Weeks](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/1Weeks)
 
-## [ViewPortal](https://elearning.champlain.edu/kb/virtual-desktop-infrastructure-vdi/)
+###
 
-## [Cyber Terms](https://drive.google.com/file/d/1P5L57yGy0cSfCDL2RPZNkKyRg8yt7-u3/view?ts=64f1f288)
+## And more from the Fall Semester 
 
-## [Cyber Guide](https://cybersecurityguide.org/)
+### [ViewPortal](https://elearning.champlain.edu/kb/virtual-desktop-infrastructure-vdi/)
+
+### [Cyber Terms](https://drive.google.com/file/d/1P5L57yGy0cSfCDL2RPZNkKyRg8yt7-u3/view?ts=64f1f288)
+
+### [Cyber Guide](https://cybersecurityguide.org/)
 
 ***
-
-## [Weeks](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/1Weeks)
 
 ## Google Notes during class:
