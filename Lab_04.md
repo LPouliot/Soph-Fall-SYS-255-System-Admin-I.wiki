@@ -1,4 +1,4 @@
-# SYS255-Lab04 / 
+# SYS255-Lab04 / DHCP
 
 ## `Notes and Instructions:`
 
