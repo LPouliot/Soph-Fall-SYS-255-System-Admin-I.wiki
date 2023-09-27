@@ -6,8 +6,11 @@
 
 
 Objectives:
-Create an organizational unit (OU) in our domain.
-Create a group policy that enforces various options.
-Apply settings to the groups and computers in the newly created OU.
+
+> * Create an organizational unit (OU) in our domain.
+> * Create a group policy that enforces various options.
+> * Apply settings to the groups and computers in the newly created OU.
+
 Pre-requisites:
-Lab 4 is complete and is in a happy place.
+
+> * Lab 4 is complete and is in a happy place.
