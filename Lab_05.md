@@ -58,15 +58,85 @@ Although the default installation of ADDS provides a structure for Users and Com
 >
 > Within the SYS255\Accounts OU, create users Alice, Bob and Charlie
 >
-> When creating accounts for other users, it is wise to allow them to create a new password at first login.  For purposes of the lab, you can clear this check mark.
+> When creating accounts for other users, it is wise to allow them to create a new password at first login.  For purposes of the lab, you can clear this check mark. ALL THE PASSWORDS ARE J@adeGu!nea22&
 >
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e41ab01c-bcfe-4a42-8b40-2448c289edb8)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e7319dad-1d0b-4b20-b102-8a95dc7a747d)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cd631ed0-f035-436f-a0f7-a429236101b1)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d93fcd43-4fe1-4778-aac6-8ec0e7f92b9d)
+>
+>
+> Drag WKS01 from the yourname.local\Computers Folder to the SYS255\Computers OU.  This will allow us to treat SYS255 OU Computers differently than others.
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4368f9e1-70ee-4424-a152-c093b3b44774)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c4826453-3ffa-4d84-8474-b65c1cc03fdf)
+>
+>
+> Within the SYS255\Groups OU, add a global security group called custom-desktop with users Alice and Bob (not Charlie) as members. HIT APPLY AND THEN OK
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/61502fdd-79fa-49c7-bd52-515a7ccd0a94)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1175565a-df0b-4960-a2eb-5541e7fbff1f)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8ea4ab16-ceac-45bf-afa4-0ed507497781)
+>
+>
+> BEST PRACTICE FOR GROUPS: Many times, organizations will have a number of groups defined in their AD domain. For this reason, it is a best practice to have a naming convention that purposefully describes what the groups do.
+>
+> A lot of times, groups allow or disallow users permission to folders and resources on the network. For this reason, a commonly found group membership is in the form of something like this:
+>
+> * DepartmentName_RW_ACL or GP_WindowsIESettings_ACL. 
+>
+> This gives administrators an idea of what the group is for, and who may need to be a member.
 
 
+### Group Policy - User
+>
+> Now, let’s create a group policy that defines some User level settings:
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fe61f4bc-474a-473d-8843-2b2fe1d9b376)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cd0dc283-70ef-4f0e-aece-2bb0946bb698)
+>
+>
+> The following screenshot illustrates the relationship between the OU's created in Active Directory and the Policy hierarchy shown in the Group Policy Management window.  The big takeaway is that the group policy window does not show the contents of an OU like accounts and computers, but allows you to apply policy to them.
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c8264444-aa2b-4936-b399-6350233d3743)
+>
+>
+> Notice how there is already a **Default Domain Policy.** This is what controls that pesky default password expiration and complexity requirements. 
+>
+>
+> Weak Administrator credentials are the root cause for many security breaches!  While the default password complexity rules are good, one should only increase security of credentials.
 
+
+### Creating a User Policy
+>
+> Select the SYS255 OU and create a new group policy object (GPO) called sys255-desktop. Once created, right-click on the object and select Edit.
+>
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e9c2828b-52fa-448e-bcef-14893281c533)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a9cf7681-d0d8-4af6-9105-7c38a84e418b)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9233f975-58c8-45e1-a3a3-2b3da8c0fb71)
+>
+>
+> Now, this SYS255-desktop Group Policy should only apply to those users in this OU who are members of the custom-desktop security group.  You set this using the security filters section of the group policy.  By default, All Authenticated Users have access to apply and read group policy, we will restrict this through the following steps.
+>
+>
+> Step 1. Add the custom-desktop group created earlier to the Security Filter
+>
+>
 
 
 
