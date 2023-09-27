@@ -134,12 +134,12 @@ Although the default installation of ADDS provides a structure for Users and Com
 > Now, this SYS255-desktop Group Policy should only apply to those users in this OU who are members of the custom-desktop security group.  You set this using the security filters section of the group policy.  By default, All Authenticated Users have access to apply and read group policy, we will restrict this through the following steps.
 >
 >
-> Step 1. Add the custom-desktop group created earlier to the Security Filter
+> **Step 1.** Add the custom-desktop group created earlier to the Security Filter
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f8b81f3d-103a-4a0f-9db1-5b531669dfd2)
 >
 >
-> Step 2. Remove Authenticated Users from the Security Filter
+> **Step 2.** Remove Authenticated Users from the Security Filter
 >
 > For more information on this error message which was a source of consternation among Windows Admins back in 2016, see https://go.microsoft.com/fwlink?linkid=843010
 >
@@ -148,14 +148,17 @@ Although the default installation of ADDS provides a structure for Users and Com
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b2d0d219-7b91-433c-9b71-470b9d2ce00e)
 >
 >
-> Step 3. Add Domain Computers
+> **Step 3.** Add Domain Computers
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/34113ffa-5118-42a7-8ad2-389aacca7aed)
 >
 >
-> Step 4.  Delegation tab -> Advanced (Uncheck Apply Group Policy, Select Deny)
+> **Step 4.**  Delegation tab -> Advanced (Uncheck Apply Group Policy, Select Deny)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/900ba03b-9c0a-46ba-a93a-1969507d4de9)
+>
+>
+> **STEP 5:** Add Domain Computers again because it gets deleted for some reason before exiting
 >
 >
 > Once we have defined who this policy applies to, we are now ready to author what the group policy does.
@@ -193,11 +196,50 @@ Although the default installation of ADDS provides a structure for Users and Com
 > Login to WKS01 as Alice, and your desktop should not include the Recycle Bin.  Provide a screenshot showing both your VM name, the lack of Recycle Bin, and the results of gpresult /r (using Alice's account)
 >
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/91526519-50c4-4c65-94d9-8f909f5d7703)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f36b7297-d5d3-4d05-884c-53ac1f290427)
 
 
 
+### Creating a Computer Policy
+>
+> Unlike User policies that are associated with the logged on user, Computer policies are applied before login and affect the entire system and thus any logged in users.
 
 
+### Disable Last Login
+>
+> The default display of previously logged on users is widely considered a security vulnerability, particularly in shared systems.  The next policy will turn off the default display of previously logged in users:
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1a655050-9f01-40fb-9959-0af9c5531081)
+>
+>
+> Create and Link a new GPO within the SYS255\Computers OU called DisableLastLogin.
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bda5c605-59c2-40ec-8655-bfaa26c840e6)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cea00381-df7a-4814-99a0-84f1f48141b3)
+>
+>
+> The Security Filter on this policy should be applied to Domain Computers (not Authenticated Users) similar to earlier.  Then edit the policy so that the "Do not display last user name" is enabled.
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/94a04cf8-94b8-4547-8871-d09499cfda84)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d07421c1-1da3-44f3-9ec3-2bdce1742a56)
+>
+> Hit Apply and OK
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ec61e970-d0d9-49b4-b90b-f9f89eb02d61)
+
+
+### Deliverable 2:  On WKS01, from an elevated domain administrative command prompt, issue the following commands:
+> * gpupdate /force
+> * gpresult /scope computer /r  
+> Provide a screenshot showing the DisableLastLogin Policy was applied.
+>
 
 
 
