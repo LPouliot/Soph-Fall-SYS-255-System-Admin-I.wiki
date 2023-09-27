@@ -128,7 +128,7 @@ Although the default installation of ADDS provides a structure for Users and Com
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a9cf7681-d0d8-4af6-9105-7c38a84e418b)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9233f975-58c8-45e1-a3a3-2b3da8c0fb71)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/987aeca5-a901-4836-9cb6-b48d1cf9384a)
 >
 >
 > Now, this SYS255-desktop Group Policy should only apply to those users in this OU who are members of the custom-desktop security group.  You set this using the security filters section of the group policy.  By default, All Authenticated Users have access to apply and read group policy, we will restrict this through the following steps.
@@ -136,7 +136,65 @@ Although the default installation of ADDS provides a structure for Users and Com
 >
 > Step 1. Add the custom-desktop group created earlier to the Security Filter
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f8b81f3d-103a-4a0f-9db1-5b531669dfd2)
 >
+>
+> Step 2. Remove Authenticated Users from the Security Filter
+>
+> For more information on this error message which was a source of consternation among Windows Admins back in 2016, see https://go.microsoft.com/fwlink?linkid=843010
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3ee2d76e-9877-4654-b851-0abd3373ed91)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b2d0d219-7b91-433c-9b71-470b9d2ce00e)
+>
+>
+> Step 3. Add Domain Computers
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/34113ffa-5118-42a7-8ad2-389aacca7aed)
+>
+>
+> Step 4.  Delegation tab -> Advanced (Uncheck Apply Group Policy, Select Deny)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/900ba03b-9c0a-46ba-a93a-1969507d4de9)
+>
+>
+> Once we have defined who this policy applies to, we are now ready to author what the group policy does.
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/7bdb4ed3-6c02-4132-862a-c18e51886af4)
+>
+>
+> This is the bulk of the group policy editor on a Windows server where we can define computer and user settings. Remember: COMPUTER settings are applied when workstations turn on, where USER settings apply after users login. 
+>
+> There are a handful of settings here that we can define and really control the experience of the workstation in this domain. This is commonly used to control things such as, but not limited to: desktop backgrounds, browser settings, password policies, network shares, printers, redirected folders, Microsoft Bitlocker, application allowed list policies, logon scripts, etc.
+
+
+
+## Nuking the Recycle Bin
+>
+> Your users are revolting against the Recycle Bin, so let’s remove it. 
+>
+> Open up the Wks01 workstation, but we are not using it yet
+>
+> Find the Remove Recycle Bin icon setting under User Configuration, and click Edit Policy Setting in the group policy editor.
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/770e2076-5c83-4c1a-9282-2d5fb7cd7e9a)
+>
+>
+> Enable the Remove Recycle Bin Icon from Desktop setting. Note: Frequently in AD GPO settings, its wording can be tricky, where you enable/allow the removal of a feature/function. Click Apply. Ok, and close the Group Policy editor.
+>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8c1716d9-e32a-411b-b1b6-1ec3d7fca045)
+
+
+### Deliverable 1.  
+>
+> Login to WKS01 as Alice, and your desktop should not include the Recycle Bin.  Provide a screenshot showing both your VM name, the lack of Recycle Bin, and the results of gpresult /r (using Alice's account)
+>
+>
+
+
 
 
 
