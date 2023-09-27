@@ -240,6 +240,11 @@ Although the default installation of ADDS provides a structure for Users and Com
 > * gpresult /scope computer /r  
 > Provide a screenshot showing the DisableLastLogin Policy was applied.
 >
+> Even though you may be logged into WKS01 as the -adm AD power account, you still need to elevate your command prompt or powershell session to “Run as Administrator”.  Try right-clicking over the shortcut for command or powershell.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e73fa7ac-1582-4a74-a660-b480b90d38a5)
+>
+>
 
 
 
