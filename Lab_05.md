@@ -158,7 +158,7 @@ Although the default installation of ADDS provides a structure for Users and Com
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/900ba03b-9c0a-46ba-a93a-1969507d4de9)
 >
 >
-> **STEP 5:** Add Domain Computers again because it gets deleted for some reason before exiting
+> **STEP 5:** Add Domain Computers again because it gets deleted for some reason before exiting. **UPDATE:** You need to hit Deny on the other list right beside allow and then you won't have to get it open again since it will not be deleted.
 >
 >
 > Once we have defined who this policy applies to, we are now ready to author what the group policy does.
