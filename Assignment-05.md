@@ -29,7 +29,7 @@ Links used:
 
 Links Used:
 > * [Group Policy Object Processing Order](https://itconnect.uw.edu/tools-services-support/it-systems-infrastructure/msinf/other-help/windows-domain-setup/group-policy-object-processing-order/#:~:text=GPOs%20can%20contain%20both%20computer,is%20applied%20at%20user%20login.)
-> * [Group Policy Object (GPO)](https://www.techtarget.com/searchwindowsserver/definition/Group-Policy-Object#:~:text=Microsoft's%20Group%20Policy%20Object%20(GPO,Policy%20Management%20Console%20(GPMC).)
+> * [Group Policy Object (GPO)](https://www.techtarget.com/searchwindowsserver/definition/Group-Policy-Object#:~:text=Microsoft's%20Group%20Policy%20Object%20(GPO,Policy%20Management%20Console%20(GPMC))
 
 
 ### **3.** 
