@@ -34,8 +34,18 @@ Links Used:
 
 ### **3.** 
 ### `Within a Windows Domain, why is it important that Domain Controllers replicate Active Directory information?`
+>
+> When using Active Directory, replication is used to keep data consistent between domain controllers. When anything is created, deleted, or modified in the domain controller, the change is replicated to the others. Without this change, the other domain controllers will be out of sync and it will cause problems for the users. 
+>
+> KCC is a built-in process that runs on all domain controllers and creates replication topology, (hub-and-spoke design, where branch domain controllers in multiple sites replicate with a small number of bridgehead servers in a hub site), for the Active Directory. The KCC adjusts the topology for the addition of new domain controllers, the removal of existing domain controllers, the movement of domain controllers to and from sites, changing costs and schedules, and domain controllers that are temporarily unavailable or in an error state. 
 
- 
+
+Links Used:
+> * [Active Directory replication troubleshooting tips and tools](https://www.techtarget.com/searchwindowsserver/tip/Active-Directory-replication-troubleshooting-tips-and-tools#:~:text=Active%20Directory%20uses%20replication%20to,domain%20controllers%20in%20the%20domain.)
+> * [Active Directory Replication Concepts](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/replication/active-directory-replication-concepts)
+
+
+
 
 ### **4.** 
 ### `What is the purpose of an Organizational Unit?`
