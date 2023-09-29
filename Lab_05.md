@@ -267,7 +267,9 @@ Although the default installation of ADDS provides a structure for Users and Com
 > For your Tech Journal Entry - Create a detailed plan of how to prepare for next week’s assessment. This plan should include a Current Network Diagram (example tool: https://app.diagrams.net) containing at least devices, hostnames, IPs, services, and “cabling”.
 >
 >
-> Every step should be recorded in the lab, what I could do is take every lab and create one massive document so I don't have to switch between lab after lab. (This will also include any extra steps I took or any problems I took care of during the lab). I can also make a separate document that holds all passwords, users, IPs, and other important things that will be used throughout the lab. 
+> Every step should be recorded in the lab, what I could do is take every lab and create one massive document so I don't have to switch between lab after lab. (This will also include any extra steps I took or any problems I took care of during the lab). I can also make a separate document that holds all passwords, users, IPs, and other important things that will be used throughout the lab.
+>
+> The (Full Plan)[]
 
 
 
