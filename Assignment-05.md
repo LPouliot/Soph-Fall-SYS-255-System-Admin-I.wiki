@@ -45,12 +45,33 @@ Links Used:
 > * [Active Directory Replication Concepts](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/replication/active-directory-replication-concepts)
 
 
-
-
 ### **4.** 
 ### `What is the purpose of an Organizational Unit?`
+>
+> An Organization Unit (OU0, is a construct used to represent an organization when those resources are separate from other resources from other, similar organizations. The main purpose for OUs is to control access to resources and create/ensure data splits/segreations. There are two types of OUs. The Business OU represents a financial institution or a branch of a department in a financial institution. ex: The queue into which an application puts messages to be processed by a particular service. A System OU is used to integrate resources that are needed only once regardless of how many OUs use the services. Ex: The configuration objects used to operate and administer services or the database table in which services store common processing data.  
+> 
+> There are benefits of using an OU to store similar objects to make it easy to access or administer them. OUs will always be contained within a single domain and can place sub-OUs within an OU to create a ranked structure. 
 
- 
+
+Links Used:
+> * [Organizational unit](https://www.ibm.com/docs/en/ftmswsfz300?topic=concepts-organizational-unit)
+> * [The structures and benefits of organizational units](https://www.windows-active-directory.com/the-structures-and-benefits-of-organizational-units.html#:~:text=You%20use%20an%20OU%20to,to%20create%20a%20hierarchical%20structure.)
+
 
 ### **5.** 
 ### `You have a group policy setup and want to test it on a particular account or computer before making changes everywhere? How could you accomplish this?`
+>
+> When testing a group policy setup, it is best to use a Test Environment and to have the permissions to access the test OU. Here are the steps:
+> * GPO checked out for editing, go into the **Group Policy Management Console** and click **Group Policy Objects** in the domain in which the GPO is being managed. 
+> * Click the checked-out copy of the GPO to be tested, the name will have **[AGPM]** beside it, if not then click **Action** and **Refresh**. Sort the names alphabetically and the [AGPM] GPO will show up at the top
+> * Drag and drop GPO to test the OU
+> * Click **OK** in the dialog box when it asks to create a link to the GPO in the test OU. 
+> * When the test is complete, checking in the GPO automatically deletes the link to the checked-out copy of the GPO. 
+
+
+Link Used:
+> * [Test a GPO in a Separate Organizational Unit](https://learn.microsoft.com/en-us/microsoft-desktop-optimization-pack/agpm/test-a-gpo-in-a-separate-organizational-unit-agpm40)
+
+
+
+
