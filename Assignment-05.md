@@ -7,9 +7,10 @@
 ***
 
 ## **1.** 
-###`In dealing with Group Policy, what are two commands and their use for verifying and troubleshooting group policies applied by a Domain Controller?`
+### `In dealing with Group Policy, what are two commands and their use for verifying and troubleshooting group policies applied by a Domain Controller?`
 
  
+
 
 ## **2.** 
 ### `When are COMPUTER group policy settings applied, and when are USER group policy settings applied.`
