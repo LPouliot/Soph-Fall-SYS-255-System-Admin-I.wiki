@@ -13,7 +13,9 @@
 >
 > When trying to troubleshoot group policies, they can refresh local and Administrator group policy settings by using gpupdate/force command. The full command is gupdate/force/target:computer or /target:user when the user wants to troubleshoot a certain user or computer setting. 
 
-Links used: [How To Use GPResult Command To Check Group Policy](https://www.softwaretestinghelp.com/gpresult-command/#:~:text=By%20executing%20the%20command%20gpresult,the%20command%3A%20%E2%80%9Cgpresult%20%2F%3F%E2%80%9D) [Applying Group Policy troubleshooting guidance](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)
+Links used: 
+> * [How To Use GPResult Command To Check Group Policy](https://www.softwaretestinghelp.com/gpresult-command/#:~:text=By%20executing%20the%20command%20gpresult,the%20command%3A%20%E2%80%9Cgpresult%20%2F%3F%E2%80%9D) 
+> * [Applying Group Policy troubleshooting guidance](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)
 
 
 
