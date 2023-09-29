@@ -18,12 +18,19 @@ Links used:
 > * [Applying Group Policy troubleshooting guidance](https://learn.microsoft.com/en-us/troubleshoot/windows-server/group-policy/applying-group-policy-troubleshooting-guidance)
 
 
-
-
 ### **2.** 
 ### `When are COMPUTER group policy settings applied, and when are USER group policy settings applied.`
+>
+> GPO, Group Policy Object, the collection of settings for what a system will look like and behave for groups of users, applies group policy and user policy differently.
+>
+> A GROUP policy of a GPO is applied during boot. 
+>
+> A USER policy of a GPO is applied at user login. 
 
- 
+Links Used:
+> * [Group Policy Object Processing Order](https://itconnect.uw.edu/tools-services-support/it-systems-infrastructure/msinf/other-help/windows-domain-setup/group-policy-object-processing-order/#:~:text=GPOs%20can%20contain%20both%20computer,is%20applied%20at%20user%20login.)
+> * [Group Policy Object (GPO)](https://www.techtarget.com/searchwindowsserver/definition/Group-Policy-Object#:~:text=Microsoft's%20Group%20Policy%20Object%20(GPO,Policy%20Management%20Console%20(GPMC).)
+
 
 ### **3.** 
 ### `Within a Windows Domain, why is it important that Domain Controllers replicate Active Directory information?`
