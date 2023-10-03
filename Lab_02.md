@@ -82,7 +82,9 @@
 
 > Open Server Manager.  From the Manage menu, Select Add Roles and Features
 > Select Active Directory Domain Services->Add Features.  Pick Active Directory Domain Services
+
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/38a2b97e-6165-46b7-905d-c0e5aa7f2346)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cc3cbe72-09ce-44a8-a1b3-4502b5b5240b)
 
 > Choose the restart destination server option, and select yes on the confirmation dialog.  
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3198fecf-ec0d-41b9-8da7-b0c8685b08d8)
