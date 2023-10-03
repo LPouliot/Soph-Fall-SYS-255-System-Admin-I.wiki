@@ -143,6 +143,18 @@
 
 
 ### fw01 gui configuration
+> The following are screens where you need to change the default.
+>
+> * Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN
+> * System Wizard: General Information
+> * Hostname: fw1-yourfirstname
+> * Domain: yourfirstname.local
+> * Primary DNS: 8.8.8.8
+> * System Wizard:  Configure WAN Interface
+> * RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+> * System / User Manager:  Set Root Password
+> * Up to you. If you set it, then you need to remember it!
+
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/63cd8db9-3388-4b75-984c-7c16233136b0)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5b662e8b-5c78-43d2-9c55-dd4a2113b8fc)
