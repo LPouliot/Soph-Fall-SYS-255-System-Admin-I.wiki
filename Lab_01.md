@@ -116,6 +116,8 @@
 
 > **Password: Lily**
 > Add your user to the local administrator's group.
+>
+> IT IS \ NOT / FOR SOME REASON
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3c8668e0-e014-4aa7-9816-95733a96b58e)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1387bd97-8f09-492e-9ccf-ac36f25a53cb)
