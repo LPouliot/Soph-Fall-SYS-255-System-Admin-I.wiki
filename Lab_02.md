@@ -48,10 +48,10 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bdb4f7e3-c772-4fba-ba71-318c9b24896e)
 
 > Set the following:
-> IP Address:  10.0.5.5
-> Netmask: 255.255.255.0
-> Gateway 10.0.5.2 (Make sure fw01 is running).
-> DNS 10.0.5.2
+> * IP Address:  10.0.5.6
+> * Netmask: 255.255.255.0
+> * Gateway 10.0.5.2 (Make sure fw01 is running).
+> * DNS 10.0.5.2
 
 > Steps: 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/7ab4125c-28b8-45ad-b761-41a96fbe08d4)
