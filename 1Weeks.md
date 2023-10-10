@@ -50,8 +50,6 @@
 
 ## Week 6: DOOM DAY
 
-> Notes[(Lecture 06)]()
->
 > [Assignment 06](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-06)
 
 *** 
