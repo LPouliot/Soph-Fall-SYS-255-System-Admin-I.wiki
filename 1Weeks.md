@@ -52,8 +52,6 @@
 
 > Notes[(Lecture 06)]()
 >
-> [Lab 06]()
->
 > [Assignment 06]()
 
 *** 
