@@ -48,7 +48,7 @@
 
 *** 
 
-## Week 6: 
+## Week 6: DOOM DAY
 
 > Notes[(Lecture 06)]()
 >
