@@ -70,6 +70,10 @@
 >
 > After changing the server name, reboot the server and then join your Active Directory Domain using sconfig's Domain/Workgroup option (it might sit there for a couple minutes)
 >
+> Domain was not working, so I went with Workgroup Instead
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/586ab39b-29f0-4439-a311-b96976ebcce1)
+>
 
 
 
