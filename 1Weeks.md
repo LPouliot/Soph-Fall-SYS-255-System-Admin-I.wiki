@@ -54,7 +54,7 @@
 
 *** 
 
-## Week 7: 
+## Week 7: Server Core and File Services
 
 > Notes[(Lecture 07)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-07)
 >
