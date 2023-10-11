@@ -70,7 +70,9 @@
 >
 > After changing the server name, reboot the server and then join your Active Directory Domain using sconfig's Domain/Workgroup option (it might sit there for a couple minutes)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c7bcc25f-2f3a-4f14-b265-a00f599fc8ae)
+
+
+
 
 
 
