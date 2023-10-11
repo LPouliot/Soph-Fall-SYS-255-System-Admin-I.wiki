@@ -22,6 +22,48 @@
 >
 > * It is very important that _**all**_ your Windows systems are on the same timezone and have accurate time with respect to one another.  Windows authentication is _**sensitive to differences in time**_. Your assigned VMs have this set, but this is not always the case.  Redmond, WA (home of Microsoft) is in the Pacific Standard Time zone.
 
+### FS01 Requirements
+>
+> * hostname = FS01-firstname
+> * Domain = yourdomain.local ([FQDN](https://en.wikipedia.org/wiki/Fully_qualified_domain_name) = fs01-firstname.yourdomain.local)
+> * IP = 10.0.5.8
+> * Gateway & DNS IP’s
+> * Join the server to your AD domain, after new OS is configured as previous OS’s
+> * Connect to new server from ad02 using RSAT and add the File Services Role
+> * Create a security group
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/0b5e788a-ba66-4ca0-a6a5-a0e6825b082b)
+>
+> You will be prompted to setup a username and password. This is the Local Administrator for this server (and not the AD Domain Admin, since it is not joined to your AD Domain yet). Note: be sure to document the userid and password you create.
+>
+> **Password:** Gu!nea032204(ove
+>
+>Set the IP address settings and the Server name using the command line: sconfig.  The following screenshot shows what your network configuration and sconfig status should look like.
+>
+> _( You may notice that your file server receives a DHCP IP address initially (if your Assessment went well). Remember DHCP services are typically for client systems like workstations, laptops and mobile devices.  Well-known services on servers need a static IP address (one that does not change). )_
+>
+> Using **sconfig** 
+>
+> This is before I made any changes to the Server Configuration. I pressed TWO to change the computer's name.
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/33fcd051-7fe3-41f0-b42d-35a1d4a35a30)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f19b218d-7ba7-42e9-b59c-2c0e63ab797b)
+>
+> Now that it is restarted and changed:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/286f479c-60c2-481f-ba52-1f25562d8597)
+>
+> After changing the server name, reboot the server and then join your Active Directory Domain using sconfig's Domain/Workgroup option (it might sit there for a couple minutes)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c7bcc25f-2f3a-4f14-b265-a00f599fc8ae)
+
+
+
+
+
+
+
 
 
 
