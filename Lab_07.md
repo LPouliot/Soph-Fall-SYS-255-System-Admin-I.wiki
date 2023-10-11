@@ -42,6 +42,20 @@
 >
 > _( You may notice that your file server receives a DHCP IP address initially (if your Assessment went well). Remember DHCP services are typically for client systems like workstations, laptops and mobile devices.  Well-known services on servers need a static IP address (one that does not change). )_
 >
+> Selecting 8 (Network Settings) out of the **sconfig** options and then 1
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6e03b982-123a-4f6e-a4ff-71e56ae084c9)
+>
+> Setting Network Address to 10.0.5.8
+> Subnet Mask: 255.255.255.0
+> Default Gateway (Firewall): 10.0.5.2
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f4178e7a-74fe-4e40-b197-c741d28756b3)
+>
+> DNS IP (AD01): 10.0.5.6 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c04cf9d9-0460-4d6a-9c5d-39fae840c86a)
+>
 > Using **sconfig** 
 >
 > This is before I made any changes to the Server Configuration. I pressed TWO to change the computer's name.
