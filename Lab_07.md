@@ -24,6 +24,10 @@
 
 ### FS01 Requirements
 >
+> FIRST THING: Actions > Edit savings 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/38103bbf-eb84-402e-98b3-ea83590d3313)
+>
 > * hostname = FS01-firstname
 > * Domain = yourdomain.local ([FQDN](https://en.wikipedia.org/wiki/Fully_qualified_domain_name) = fs01-firstname.yourdomain.local)
 > * IP = 10.0.5.8
@@ -70,7 +74,8 @@
 >
 > After changing the server name, reboot the server and then join your Active Directory Domain using sconfig's Domain/Workgroup option (it might sit there for a couple minutes)
 >
-> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/607c4f5a-74ce-4ca3-b302-999b055adeff)
+
 
 
 
