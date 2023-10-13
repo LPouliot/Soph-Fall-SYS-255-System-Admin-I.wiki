@@ -244,7 +244,42 @@ Provide:
 > **Del Later** : [Mir-GIT](https://github.com/mirpag/Tech_Journal/wiki/Lab-07---Server-Core-&-Remote-Administrator-Tools#create-a-group-policy-to-map-the-s-drive-to-the-fs01sales-share-for-all-users-in-the-the-sales-users-group)
 >
 > First step: 
-> * Head to Group Policy Management Console, Go to ARPO Users,  Click on it to get the options, then click on Create a GPO in this domain, and Link it here. 
+> * Head to Group Policy Management Console 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/97327da3-334f-47df-b378-76d811888dbb)
+>
+> Go to SYS-255 Users,  Click on it to get the options, then click on Create a GPO in this domain, and Link it here. 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/31007df1-d8ff-43da-a2d7-8cd7ee9d2733)
+>
+> Name the new GPO. **Name:** Map S Drive
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bae12bc1-cbb1-4037-ac0f-fb5e17e71495)
+>
+> To Configure the settings, On the GPO right click and select edit
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/37553683-9fff-4d26-959a-63653ea2541c)
+>
+> Navigate to User Configuration -> Preferences -> Windows Settings -> Drive Mappings
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/233e2908-e597-4e09-a825-87aa1c813c24)
+>
+> Right Click Drive Mappings, Select New – > Mapped Drive
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a1e1ac83-581c-4b1d-9a00-94f13e19531f)
+>
+> Configure Drive Mapping Properties 
+> * General Tab Settings
+> * * In location put the path to the share/folder you want to map a drive to.
+> * * Select a drive letter
+> * * Choose Update for action
+> * * Label as: This is optional but may be beneficial for users.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b6c369e9-983f-4dbc-8c6d-e360ed1f3037)
+
+
+
+
 
 
 
