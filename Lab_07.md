@@ -288,22 +288,40 @@ Provide:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d2002a83-cae7-4346-9be5-f7be128d5aac)
 >
-> Select New Item AND Select Organization Unit then select the OU you want to target
+> Select New Item AND Select **Security Group** then select the OU you want to target
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1cfee3c8-9551-45fe-8e5a-b3296465a23e)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/283b0ccb-6f66-48e1-bbb5-8c90116c78cb)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e0beaf56-68ff-48b6-a5eb-ca4eb2121ec3)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/66ea3254-41e5-473e-ba16-86189a2a3d15)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cd496342-de1b-4e0f-a760-184bd9eebe9a)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/80d1a75f-2ade-4d06-b480-2f95b107effa)
 >
-> * Click OK, Apply, Click OK again to close the new drive properties
-> * This completes the GPO settings
+> Hit okay and Apply and Ok again
 >
-> reboot the users PC or run gpupdate /force
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/391195e8-0185-4ec6-892b-cccff6ba8d41)
 >
-> Once rebooting the computer, log in with an account that is in the HR organizational unit.
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/556a932e-faf8-42d8-8a6f-96b4a1b4bb19)
 >
-> Then go to file explorer and check for the mapped drive.
+>  Select New Item AND Select **Computer Name** then select then select Wks 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e4a16fbd-45b9-4c01-a808-ca7c6d827db3)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/80cdb4a8-78c6-437e-bd15-3ed00357fe9f)
+>
+> Hit OK, Apply, then OK again
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/84f3d4f8-898c-47d0-a227-ba28fcae51bf)
+>
+> Run gpupdate/force on command prompt 
+>
+> Restart the entire Workstation VM 
+>
+> Run gpupdate/force on command prompt 
+>
+> Then go to folder and check to see if the S Drive is there
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/41f5a7c0-492a-4d0e-96f1-76d43b8b3492)
+
 
 
 
