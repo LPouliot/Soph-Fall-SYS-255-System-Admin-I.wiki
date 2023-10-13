@@ -255,6 +255,7 @@ Provide:
 >
 > Name the new GPO. **Name:**  Sales Drive
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/962c3814-4966-479c-8d7d-4138a74354c1)
 >
 > To Configure the settings, On the GPO right click and select edit
 >
@@ -274,15 +275,18 @@ Provide:
 > * * Select a drive letter
 > * * Choose Update for action
 > * * Label as: This is optional but may be beneficial for users.
+> * * Click Reconnect Drive
+> * * Add Show This Drive
+> * * Hit Apply
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b6c369e9-983f-4dbc-8c6d-e360ed1f3037)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/22e754df-9b8f-4b88-8531-813e3aa2b21a)
 >
 > In Common Tab Settings:
 > * Select “Run in logged on users’s security context
 > * Select Item-level Targeting
 > * Click the Targeting Button
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a60e5457-2fcb-400a-92ff-7b4c5db968a2)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d2002a83-cae7-4346-9be5-f7be128d5aac)
 >
 > Select New Item AND Select Organization Unit then select the OU you want to target
 >
