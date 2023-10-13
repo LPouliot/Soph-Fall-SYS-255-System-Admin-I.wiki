@@ -231,6 +231,14 @@
 
 ### Bob Cannot Read nor Write:
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/696100f6-1982-4d6e-80d9-cdc95b5305ee)
+
+
+## Deliverable 5.  Research and Create a Group Policy to Map the S:\ drive to the \\FS01\Sales share for all users in the the Sales-Users group, and then document this process in your tech-journal.  
+Provide:
+* Screenshot showing your successful gpresults
+* Screenshot of the mapped drive
+* Link to your tech-journal article exploring some of this lab’s topics further
 
 
 
