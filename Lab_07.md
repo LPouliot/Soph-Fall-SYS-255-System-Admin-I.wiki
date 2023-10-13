@@ -249,17 +249,16 @@ Provide:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/97327da3-334f-47df-b378-76d811888dbb)
 >
-> Go to SYS-255 Users,  Click on it to get the options, then click on Create a GPO in this domain, and Link it here. 
+> Go to SYS-255 Users, Go to USERS,  Click on it to get the options, then click on Create a GPO in this domain, and Link it here. 
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/31007df1-d8ff-43da-a2d7-8cd7ee9d2733)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/38994911-c608-4054-ba75-6280af559166)
 >
-> Name the new GPO. **Name:** Map S Drive
+> Name the new GPO. **Name:**  Sales Drive
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bae12bc1-cbb1-4037-ac0f-fb5e17e71495)
 >
 > To Configure the settings, On the GPO right click and select edit
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/37553683-9fff-4d26-959a-63653ea2541c)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a19a6924-9457-4f9b-afe2-355a095cbe7f)
 >
 > Navigate to User Configuration -> Preferences -> Windows Settings -> Drive Mappings
 >
@@ -289,14 +288,16 @@ Provide:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1cfee3c8-9551-45fe-8e5a-b3296465a23e)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8169a5d1-b26c-4417-a864-94312722581c)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e0beaf56-68ff-48b6-a5eb-ca4eb2121ec3)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cd496342-de1b-4e0f-a760-184bd9eebe9a)
 >
 > * Click OK, Apply, Click OK again to close the new drive properties
 > * This completes the GPO settings
 >
-> Reboot Computers to Process GPO, Resetting the Workstation 
+> reboot the users PC or run gpupdate /force
+>
+> Once rebooting the computer, log in with an account that is in the HR organizational unit.
 >
 > Then go to file explorer and check for the mapped drive.
 
