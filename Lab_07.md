@@ -234,7 +234,8 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/696100f6-1982-4d6e-80d9-cdc95b5305ee)
 
 
-## Deliverable 5.  Research and Create a Group Policy to Map the S:\ drive to the \\FS01\Sales share for all users in the Sales-Users group, and then document this process in your tech-journal.  
+## Deliverable 5.  Research and Create a Group Policy to Map the S:\ drive to the 
+ \\FS01\Sales share for all users in the Sales-Users group, and then document this process in your tech-journal.  
 Provide:
 * Screenshot showing your successful gpresults
 * Screenshot of the mapped drive
@@ -276,6 +277,24 @@ Provide:
 > * * Label as: This is optional but may be beneficial for users.
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b6c369e9-983f-4dbc-8c6d-e360ed1f3037)
+>
+> In Common Tab Settings:
+> * Select “Run in logged on users’s security context
+> * Select Item-level Targeting
+> * Click the Targeting Button
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a60e5457-2fcb-400a-92ff-7b4c5db968a2)
+>
+> Select New Item AND Select Organization Unit then select the OU you want to target
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1cfee3c8-9551-45fe-8e5a-b3296465a23e)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/24953cc5-c25a-45e5-bfe5-73715cf28e7e)
+>
+> * Click OK, Click OK again to close the new drive properties
+> * This completes the GPO settings
+>
+
 
 
 
