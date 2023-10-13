@@ -289,12 +289,16 @@ Provide:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1cfee3c8-9551-45fe-8e5a-b3296465a23e)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/24953cc5-c25a-45e5-bfe5-73715cf28e7e)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8169a5d1-b26c-4417-a864-94312722581c)
 >
-> * Click OK, Click OK again to close the new drive properties
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cd496342-de1b-4e0f-a760-184bd9eebe9a)
+>
+> * Click OK, Apply, Click OK again to close the new drive properties
 > * This completes the GPO settings
 >
-
+> Reboot Computers to Process GPO, Resetting the Workstation 
+>
+> Then go to file explorer and check for the mapped drive.
 
 
 
