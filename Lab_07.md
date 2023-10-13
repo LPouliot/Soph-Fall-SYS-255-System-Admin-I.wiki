@@ -241,7 +241,7 @@ Provide:
 >
 > Complete Guide: [Here](https://activedirectorypro.com/map-network-drives-with-group-policy/) 
 >
-> **Del Later** : {Mir-GIT](https://github.com/mirpag/Tech_Journal/wiki/Lab-07---Server-Core-&-Remote-Administrator-Tools#create-a-group-policy-to-map-the-s-drive-to-the-fs01sales-share-for-all-users-in-the-the-sales-users-group)
+> **Del Later** : [Mir-GIT](https://github.com/mirpag/Tech_Journal/wiki/Lab-07---Server-Core-&-Remote-Administrator-Tools#create-a-group-policy-to-map-the-s-drive-to-the-fs01sales-share-for-all-users-in-the-the-sales-users-group)
 >
 > First step: 
 > * Head to Group Policy Management Console, Go to ARPO Users,  Click on it to get the options, then click on Create a GPO in this domain, and Link it here. 
