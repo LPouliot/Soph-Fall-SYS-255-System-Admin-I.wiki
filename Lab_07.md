@@ -238,9 +238,8 @@
 Provide:
 * Screenshot showing your successful gpresults
 * Screenshot of the mapped drive
-* Link to your tech-journal article exploring some of this lab’s topics further
-
-
+>
+> 
 
 
 
