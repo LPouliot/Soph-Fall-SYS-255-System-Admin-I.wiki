@@ -321,6 +321,12 @@ Provide:
 > Then go to folder and check to see if the S Drive is there
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/41f5a7c0-492a-4d0e-96f1-76d43b8b3492)
+>
+> Use gpresult /r to check the results of the updates
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/90945d6a-d727-4158-846e-bcd5a6c031f6)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f8412892-60cc-47a8-8a09-a3465bad3ffd)
 
 
 
