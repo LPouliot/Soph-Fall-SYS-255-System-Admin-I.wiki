@@ -1,4 +1,4 @@
-# SYS255-Lab07 / 
+# SYS255-Lab07 / Server Core / Remote Administrator Tools
 
 ## `Notes and Instructions:`
 
