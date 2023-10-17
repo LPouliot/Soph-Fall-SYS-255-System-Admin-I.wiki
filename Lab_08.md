@@ -6,3 +6,30 @@
 
 
 ### Objectives:
+* Setup web01
+* Install httpd
+* Configure httpd
+* Join web01 to AD domain
+
+### web01 requirements:
+* IP: 10.0.5.4
+* Hostname: web01-yourname
+* Named sudo user
+* You know the rest
+
+### SSH Security>
+>
+> CentOS and other Redhat-based Linux servers ship with SSH turned on.  This combined with a known "root" user who is able to attempt login remotely presents a security flaw that must be addressed by the systems administrator before the system is accessible over the internet.  The typical solution involves explicitly preventing root from logging in via the sshd_config file.
+
+
+
+
+
+
+
+
+
+
+
+
+
