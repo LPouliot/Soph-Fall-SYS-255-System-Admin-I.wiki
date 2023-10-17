@@ -16,6 +16,9 @@
 * Hostname: web01-yourname
 * Named sudo user
 * You know the rest
+> What I added that I think we also need:
+* Gateway & DNS IP’s
+* Join the server to your AD domain, after new OS is configured as previous OS’s
 
 ### SSH Security>
 >
