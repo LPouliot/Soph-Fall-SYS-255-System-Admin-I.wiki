@@ -68,7 +68,7 @@
 >
 > [Lab 08]()
 >
-> [Assignment 08]()
+> [Assignment 08](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-07)
 
 *** 
 
