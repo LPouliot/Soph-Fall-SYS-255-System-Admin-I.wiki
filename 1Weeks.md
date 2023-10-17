@@ -62,9 +62,9 @@
 
 *** 
 
-## Week 8: 
+## Week 8: Apache
 
-> Notes[(Lecture 08)]()
+> Notes[(Lecture 08)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-08)
 >
 > [Lab 08]()
 >
