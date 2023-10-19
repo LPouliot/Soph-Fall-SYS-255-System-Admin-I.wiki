@@ -192,9 +192,11 @@
 
 ### Scroll down and take a look at the message to Administrators.
 >
+> I had a bit of trouble looking for the exact commands so I checked Miranda's GitHub for some guidance 
+>
 > Go ahead and remove the welcome.conf file referenced in the message, and add a new file to /var/www/html/ called index.html. Add a welcome message including your hostname.
 >
-> Use the command: cd /var/www/html
+> Use the command: cd /var/www/html 
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3baaf2fe-fa36-4dcd-9d69-9241e1e2c0de)
 >
@@ -233,7 +235,7 @@
 >
 > Checking it using the command: cat /var/www/html/index.html
 > 
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1cd39976-0661-4e5c-b70c-2831eb301407)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/28f130f9-9859-4574-a0ab-676b9c0a93ca)
 >
 > Refresh the web page
 
@@ -249,8 +251,21 @@
 >
 > Static content is useful, but today's web applications are powered by dynamic data and rendered via scripting languages such as [PHP](https://en.wikipedia.org/wiki/PHP).  You will need to restart httpd after installing PHP.
 >
+> Use the command: yum install -y php
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d0ed4710-a368-4072-b5c2-5e0e0e95c6a3)
 >
- 
+> Restart the httpd
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/54757106-19f3-4e4d-b5a4-69682402aa4f)
+
+
+### Deliverable 5.  
+>
+> You can either use & modify the script shown below, or develop your own.  Provide a screenshot showing both the PHP code and how it is rendered similar to the screenshot below.  Make sure you access this site by hostname.
+>
+> 
+
 
 
 
