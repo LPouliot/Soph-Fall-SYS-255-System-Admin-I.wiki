@@ -162,15 +162,21 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bd7dccb3-7734-41da-877b-5fbcb58c9362)
 >
-> example: iptables -I INPUT -p tcp -m state --state NEW -m tcp --dport 80 -j ACCEPT
+> Adding ports: firewall-cmd --add-port=80/tcp --permanent
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/62ad9579-1768-4109-b6b6-33cc769d913f)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/975bdfd7-6f15-46e2-adc3-a7973ac6f4cc)
+>
+> Reaload firewall using the command: firewall-cmd --reload
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fa391eda-9266-4ff6-9862-53bcad521403)
+
 
 ### Deliverable 2.  
 >
 > Provide the output of firewall-cmd --list-all
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/43d596ec-b0a8-40ba-a492-88d7ece620f3)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5ff1faf1-c611-4600-a103-40d7a1b1fd2b)
+
 
 ### Use systemctl to enable and start httpd.
 >
