@@ -192,14 +192,65 @@
 
 ### Scroll down and take a look at the message to Administrators.
 >
-> Go ahead and remove the welcome.conf file referenced in the message, and add a new file to /var/www/html/ called index.html. Add a welcome message including your hostname. [Instructions](https://askubuntu.com/questions/749697/how-do-i-give-myself-access-to-var-www-to-create-and-edit-files-and-folders-in)  
+> Go ahead and remove the welcome.conf file referenced in the message, and add a new file to /var/www/html/ called index.html. Add a welcome message including your hostname.
 >
+> Use the command: cd /var/www/html
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3baaf2fe-fa36-4dcd-9d69-9241e1e2c0de)
+>
+> Then the command: vi /var/www/html/index.html
+>
+> This allows you to access the file where you will input the HTML to add the new description for the website. PRESS I FOR INSERT
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/95ec79de-4dd1-48ef-ac8c-5248d492659a)
+>
+> HTML FORMAT:
+`<HTML>`
+
+`<HEAD>`
+
+`<TITLE>`
+
+`This is a title`
+
+`</TITLE>`
+
+`</HEAD>`
+
+`<BODY>`
+
+`<H1>`
+
+`This is a header`
+
+`</H1>`
+
+`</BODY>`
+
+`</HTML>`
+>
+>  When done, hit esc button,  :w and then :q, or :wq together at the same time
+>
+> Checking it using the command: cat /var/www/html/index.html
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1cd39976-0661-4e5c-b70c-2831eb301407)
+>
+> Refresh the web page
 
 
+### Deliverable 4.  
+>
+> Provide a screenshot similar to the one below, displaying VM name and browse by hostname.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2110c812-b6d0-45f8-9d09-231eafb001d6)
 
 
-
-
+### PHP
+>
+> Static content is useful, but today's web applications are powered by dynamic data and rendered via scripting languages such as [PHP](https://en.wikipedia.org/wiki/PHP).  You will need to restart httpd after installing PHP.
+>
+>
+ 
 
 
 
