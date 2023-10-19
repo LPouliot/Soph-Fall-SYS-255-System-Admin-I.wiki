@@ -117,17 +117,81 @@
 >
 > Press :w to write and :q to quit OR :wq just to do both at the same time
 >
+> Use systemctl start sshd (It is red because I forgot to do sudo -i along with the command) 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5d846ed4-34b8-4ded-ab1a-c6f92f4258a3)
+>
 > Restart the file using the command below
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f40dff02-e95e-49d3-9ac1-f4501f695383)
 >
-> Use systemctl start sshd
+> Now checking workstation to see if PUTTY can access web01 remotely. Should be able to log in as lily
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5d846ed4-34b8-4ded-ab1a-c6f92f4258a3)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/410c5b74-f253-44db-8c2a-5ebd9eba8718)
 >
-> Then systemctl restart sshd
+> Should not be able to log in as root remotely 
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/0dbd2754-f353-45d7-8f25-43ae55ac4bac)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a256b1d2-533b-4cbe-8730-92f287243464)
+
+
+## Deliverable 1.  Using PuTTY or SSH from AD02 to Web01, provide a screenshot that shows: 
+>
+> * Your console login as a named sudo user and your elevation to root.  The hostname should already be set. This implies that wks01 has network connectivity, you have downloaded PuTTY (you may need to work your way around the DHCP outage), and that you have properly configured DNS for web01.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ecccfd90-6526-4857-a74c-47db3575b8d4)
+>
+> * nslookup to 10.0.5.4, grepping the hostname to target results.
+> * ping to champlain.edu, grepping the string ‘packet’ to target results.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e28e761b-1bb9-45fd-abe8-5590757bc560)
+
+
+### Running Apache
+>
+> Using yum, install the httpd package. [Some instructions](https://docs.oracle.com/en/operating-systems/oracle-linux/6/admin/install-apache.html)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/7bcc9d10-b74a-4ea4-8844-5b766da58ed1)
+>
+> Add ports 80/tcp & 443/tcp or HTTP and HTTPS defined services to your firewall permanently. [Some instructions](https://docs.oracle.com/en/operating-systems/oracle-linux/6/admin/install-apache.html)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/197b89f8-d787-450b-9b11-96c59d4ae392)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1ffbb5bc-10d8-4e9f-b040-f5160d2a9797)
+>
+> Doing a test to make sure things went well
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bd7dccb3-7734-41da-877b-5fbcb58c9362)
+>
+> example: iptables -I INPUT -p tcp -m state --state NEW -m tcp --dport 80 -j ACCEPT
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/62ad9579-1768-4109-b6b6-33cc769d913f)
+
+### Deliverable 2.  
+>
+> Provide the output of firewall-cmd --list-all
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/43d596ec-b0a8-40ba-a492-88d7ece620f3)
+
+### Use systemctl to enable and start httpd.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c94ca23a-58ca-4b57-afba-1af36b19e2b2)
+
+### Deliverable 3.  
+>
+> Provide a screenshot showing wks browsing to web01 by hostname>
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3c7e67e8-fe21-49e2-b513-adf4a95e71a8)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/7af363ad-7ae3-4b0b-b9c4-6d26d24c36a5)
+
+### Scroll down and take a look at the message to Administrators.
+>
+> Go ahead and remove the welcome.conf file referenced in the message, and add a new file to /var/www/html/ called index.html. Add a welcome message including your hostname. [Instructions](https://askubuntu.com/questions/749697/how-do-i-give-myself-access-to-var-www-to-create-and-edit-files-and-folders-in)  
+>
+
+
+
+
 
 
 
