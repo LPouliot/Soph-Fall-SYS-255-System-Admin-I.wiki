@@ -277,10 +277,51 @@
 >
 > [Another Website](https://www.pdq.com/blog/guide-to-loops-in-powershell/) This helps with understanding for-loops, since that's what this script is asking for.
 >
+> And it works!
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a1f97cde-2995-42f6-8e20-6ec930446239)
+
+### Linux Domain Join
+>
+> We are currently administering systems using multiple credential stores.  Each Linux system has their own Local credentials (/etc/passwd and /etc/shadow), while Windows has both Local accounts and centralized AD domain accounts.  We are going to leverage Windows ADDS to consolidate our future Linux accounts.
+
+### Install realmd
+>
+> The ability to easily join a Linux system to a Windows Active Directory Domain is a huge win for centralized account management and security.  We are going to join our web01 server to yourname.local domain.
+>
+> Completely copy the command: sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f0743abb-f48b-4b88-9ca6-624fa5251fe8)
+
+### Join the domain
+>
+> Note, if your time is not consistent across Windows and Linux, then you will likely have problems.  Time zones can sometimes be a problem. So best resolve this now.
+>
+> Enter the command: realm join --user=lily.pouliot-adm@lily.local lily.local
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f44e9869-87cb-4e52-ab90-d5f5b1b05d97)
+>
+> Then use the command: realm list
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/02e0e2ce-fd36-4de2-9ad2-0ddce92a3af0)
+>
+> Logout and login again as an AD Domain Named user.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/daee2897-53be-47b0-aaa8-c76074426dd3)
 
 
+### Deliverable 6.
+>
+> Deliverable 6. Provide a screenshot showing a domain login via PuTTY or SSH to web01.  Issue the id, whoami and pwd commands. 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5e3c255e-bd62-4961-9dcb-de9b6e82a652)
 
 
+### Deliverable 7.  
+>
+> The realm join operation should add web01 to Active Directory Users and Computers on the Domain Controller.  Provide a screenshot similar to the one below:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c2c3d5b9-077a-4e2f-a8b9-4ee802b20d79)
 
 
 
