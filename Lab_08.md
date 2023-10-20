@@ -244,7 +244,8 @@
 >
 > Provide a screenshot similar to the one below, displaying VM name and browse by hostname.
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2110c812-b6d0-45f8-9d09-231eafb001d6)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/62bd896e-053e-4c6e-8aaf-db2e70bc9401)
+
 
 
 ### PHP
@@ -264,7 +265,19 @@
 >
 > You can either use & modify the script shown below, or develop your own.  Provide a screenshot showing both the PHP code and how it is rendered similar to the screenshot below.  Make sure you access this site by hostname.
 >
-> 
+> The first thing I did was use the command: cd /var/www/html to enter the directory
+>
+> Then the command: vi /var/www/html/index/php  to enter the file and work with it
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ecfbd24b-3786-4b67-9322-e4ab07c26944)
+>
+> In chrome, I used: http://web01-lily/index.pfp to access it. 
+>
+> [Website used to help understand pfp](https://www.php.net/manual/en/function.echo.php)
+>
+> [Another Website](https://www.pdq.com/blog/guide-to-loops-in-powershell/) This helps with understanding for-loops, since that's what this script is asking for.
+>
+
 
 
 
