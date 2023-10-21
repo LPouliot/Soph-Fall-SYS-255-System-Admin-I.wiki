@@ -46,6 +46,8 @@
 >
 > [Apache Access Log: A Detailed Introduction](https://www.sentinelone.com/blog/detailed-introduction-apache-access-log/)
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/480351a2-21ad-44ca-9b41-b0fb1c787c1e)
+>
 > [Video Apache Web Server Access Log](https://www.youtube.com/watch?app=desktop&v=IsrjRtic5v8)
 >
 >
