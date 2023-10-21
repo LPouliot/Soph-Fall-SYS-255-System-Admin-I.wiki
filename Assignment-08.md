@@ -46,7 +46,7 @@
 >
 > [Apache Access Log: A Detailed Introduction](https://www.sentinelone.com/blog/detailed-introduction-apache-access-log/)
 >
-> [Video Apache Web Server Access Log](Apache Web Server Access Log)
+> [Video Apache Web Server Access Log](https://www.youtube.com/watch?app=desktop&v=IsrjRtic5v8)
 >
 >
 > We tried our best 
