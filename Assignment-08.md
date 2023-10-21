@@ -30,7 +30,7 @@
 >
 > Provide a similar screenshot to the one below:
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/dfd0b0fc-40c0-44fd-b8d7-3bf09cd83526)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8a6ef80c-e99f-483e-8597-ac0afe696087)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2b48d1a5-4206-4127-afbb-7126260ba39e)
 
 
