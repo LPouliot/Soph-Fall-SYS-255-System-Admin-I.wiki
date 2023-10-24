@@ -194,6 +194,8 @@
 ### Deliverable 2.  
 > Provide a screenshot of DHCP leases that include wks-assessment.
 >
+> Server Manager > DHCP > Right Click and hit DHCP Manager 
+>
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/75f07b6a-3302-47d2-940e-19a1ad15c77f)
 
 
