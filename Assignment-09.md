@@ -12,3 +12,14 @@
 > User workstation is unable to login to the domain.  Alice, the CIO, is very concerned and she needs it taken care of ASAP TODAY!!
 > 
 > Alice wants the DHCP deployed on a Windows member server, and it needs to work exactly the same way as the old DHCP server.
+
+### HINT
+>
+> Temporarily assign a static IP address. Server role on FS01. Remote Management feature to manage FS01. 
+>
+> Static IP Add: 10.0.5.8 
+
+
+
+
+
