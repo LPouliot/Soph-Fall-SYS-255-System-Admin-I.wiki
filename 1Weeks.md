@@ -74,7 +74,7 @@
 
 ## Week 9: Bash
 
-> Notes[(Lecture 09)]()
+> Notes[(Lecture 09)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-09)
 >
 > [Lab 09]()
 >
