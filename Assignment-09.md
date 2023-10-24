@@ -17,7 +17,7 @@
 >
 > Temporarily assign a static IP address. Server role on FS01. Remote Management feature to manage FS01. 
 >
-> Static IP Add: 10.0.5.8 
+> Static IP Add: 10.0.5.32 
 >
 > Gateway: 10.0.5.2
 >
