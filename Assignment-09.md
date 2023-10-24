@@ -49,7 +49,9 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/77fa62e8-b752-4336-97f3-644a67560eb8)
 >
-> Steps to create the new Role and Feature
+> **Steps to create the new Role and Feature**
+>
+> In Installation Type:
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c032654e-b728-4211-a3d6-0e767facd5fd)
 >
@@ -66,3 +68,35 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d5ec26fe-4097-4de9-9839-5ca93bcda848)
 >
+> In DCHP Server:
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/47d9702d-f8a0-4a4c-bb39-eda3ab1dd8a2)
+>
+> Confirm and Install:
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b4cea27b-8bd7-4f45-a2fb-ef78a7040246)
+>
+> Result:
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8238d616-2a3b-4195-a541-574da5687b38)
+
+
+### Post-Deployment Configuration
+>
+> Click the Flag that popped up in the right-hand corner
+>
+> click on "Post-deployment Configuration", and an installation wizard will come up
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e4ffbdf1-4eeb-4362-b780-fa934d53593b)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5c11a3b5-3533-4b2f-93ff-4c3ea97f0c49)
+>
+> Keep the credentials used to authorize the DHCP server in AD DS
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/db08e668-5d46-4141-bfac-19b25c82d72d)
+>
+> Summary:
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8449501f-651a-49b6-9f1d-bf93041c3284)
+
+
