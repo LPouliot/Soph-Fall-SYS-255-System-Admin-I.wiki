@@ -76,7 +76,9 @@
 
 > Notes[(Lecture 09)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-09)
 >
-> [Lab 09]()
+> [Lab 09-1](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_09%E2%80%901)
+>
+> [Lab 09-2]()
 >
 > [Assignment 09](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-09)
 
