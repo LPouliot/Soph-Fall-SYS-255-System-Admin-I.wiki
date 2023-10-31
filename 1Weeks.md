@@ -86,7 +86,7 @@
 
 ## Week 10: Powershell 
 
-> Notes[(Lecture 10)]()
+> Notes[(Lecture 10)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-10)
 >
 > [Lab 10]()
 >
