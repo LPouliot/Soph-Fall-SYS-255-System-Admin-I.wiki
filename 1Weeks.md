@@ -84,7 +84,7 @@
 
 *** 
 
-## Week 10: 
+## Week 10: Powershell 
 
 > Notes[(Lecture 10)]()
 >
