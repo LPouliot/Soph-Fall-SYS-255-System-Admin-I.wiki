@@ -90,6 +90,6 @@
 >
 > [Lab 10]()
 >
-> [Assignment 10](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-09)
+> [Assignment 10](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_09%E2%80%902)
 
 *** 
