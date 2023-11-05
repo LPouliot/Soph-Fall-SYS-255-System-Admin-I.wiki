@@ -20,3 +20,10 @@
 ## `Invoking Powershell`
 > 
 > * The easiest way to start Powershell is to launch it from the start menu.  You can also type Powershell at the command prompt.  The following shows starting Powershell as a limited user and also from the command prompt.  Try both.  We will be using an unprivileged account on WKS unless otherwise specified. 
+>
+> Note: if you are logged in as an unprivileged user and you attempt to "run as" Administrator, you may be tripped up by a notification that the Administrator has blocked the application.  This is ok.  But if you want to change this behavior, go to the end of the lab and there is a solution there.
+
+
+
+
+
