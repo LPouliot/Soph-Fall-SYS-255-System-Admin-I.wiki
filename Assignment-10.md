@@ -23,20 +23,39 @@
 
 ## Steps:
 
-### Step 1: Normal set-up like any host in the infrastructure 
+
+## `Step 1: Normal set-up like any host in the infrastructure`
 >
-> 
+> web01 requirements:
+> * IP: 10.0.5.9/24
+> * Hostname: blog01-yourname
+> * Named sudo user - Lily 
+> * If needed password: Gu!nea032204(ove
+> * Gateway: 10.0.5.2
+> * DNS Server: 10.0.5.6
+> * Search domains: lily.local
+
+### Now adding blog01 to the ad01 
+>
+> Go to ad01 and write DNS Manager > lily.local > New Host (A or AAAA)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/60e0cc36-feb7-4906-8796-5720e75daa14)
+>
+> Fill out the information, **don't forget to refresh!** Click Add Host
+> * Name: blog01-lily
+> * Fully domain name: blog1-lily.lily.local
+> * IP address: 10.0.5.9
+> Should then be in Reverse Lookup Zones
 
 
-
-
-
+### Step Two: After that, install HTTP server, and Blog with **AD ACCOUNT**
+>
 >
 > Picked [MediaWiki](https://en.wikipedia.org/wiki/MediaWiki) as the blogging or content management software installment.
 >
 > [There is a little installment page on this website.](https://www.mediawiki.org/wiki/MediaWiki) Make sure to be in the VM when this happens.
 >
-> 
+
 
 
 
