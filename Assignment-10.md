@@ -51,11 +51,7 @@
 ### Step Two: After that, install HTTP server, and Blog with **AD ACCOUNT**
 >
 >
-> Picked [MediaWiki](https://en.wikipedia.org/wiki/MediaWiki) as the blogging or content management software installment.
->
-> [There is a little installment page on this website.](https://www.mediawiki.org/wiki/MediaWiki) Make sure to be in the VM when this happens.
->
-
+> Picked WordPress  
 
 
 
