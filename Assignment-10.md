@@ -97,7 +97,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/97ad74c1-8453-44bc-912d-0e90c1fafd74)
 
 
-## Step Two: After that, install HTTP server, and Blog with **AD ACCOUNT**
+## `Step Two: After that, install HTTP server, and Blog with **AD ACCOUNT**`
 
 ### Installing HTTP | DONE IN THE AD ACCOUNT:
 >
