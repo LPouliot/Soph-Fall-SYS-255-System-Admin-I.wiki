@@ -49,9 +49,15 @@
 
 
 ### Step Two: After that, install HTTP server, and Blog with **AD ACCOUNT**
+
+### Installing HTTP:
 >
+> 
+
+
+> Picked WordPress.
 >
-> Picked WordPress  
+> [How to Install Wordpress](https://learn.wordpress.org/tutorial/how-to-install-wordpress/)
 
 
 
