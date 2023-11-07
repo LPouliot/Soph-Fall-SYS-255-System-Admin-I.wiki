@@ -159,7 +159,7 @@
 >
 > DB_NAME
 > * The name of the database you created for WordPress in Step 2.
-> * lilydatabase
+> * lilybase
 >
 > DB_USER
 > * The username you created for WordPress in Step 2.
