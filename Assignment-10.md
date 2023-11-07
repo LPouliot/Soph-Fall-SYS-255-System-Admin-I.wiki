@@ -27,7 +27,7 @@
 
 ## `Step 1: Normal set-up like any host in the infrastructure`
 
-### web01 requirements:
+### blog01 requirements:
 >
 > * IP: 10.0.5.10/24
 > * Hostname: blog01-yourname
