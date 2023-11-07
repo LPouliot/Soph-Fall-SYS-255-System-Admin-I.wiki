@@ -156,6 +156,28 @@
 ### After the set-up installments, now can install WordPress.
 >
 > [helpful site for setup](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
+>
+> DB_NAME
+> * The name of the database you created for WordPress in Step 2.
+> * wordpress
+>
+> DB_USER
+> * The username you created for WordPress in Step 2.
+> * lilyword
+>
+> DB_PASSWORD
+> * The password you chose for the WordPress username in Step 2.
+> * Gu!nea032204(ove
+>
+> DB_HOST
+> * The hostname you determined in Step 2 (usually localhost, but not always; see [some possible DB_HOST values](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/#set-database-host)). If a port, socket, or pipe is necessary, append a colon (:) and then the relevant information to the hostname.
+> * localhost
+>
+> DB_CHARSET
+> * The database character set, normally should not be changed (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)).
+>
+> DB_COLLATE
+> * The database collation should normally be left blank (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)).
 
 
 ### Go to http://your_ip/ and set up WordPress
@@ -164,32 +186,6 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1ee5d70c-6514-4961-a35c-2cd5f4c1df7c)
 
-
-### Other Information
->
-> [his has step-by-step instructions on WordPress too.](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)
->
-> DB_NAME
-> * The name of the database you created for WordPress in Step 2.
-> * lily_database
->
-> DB_USER
-> * The username you created for WordPress in Step 2.
-> * lily.pouliot
->
-> DB_PASSWORD
-> * The password you chose for the WordPress username in Step 2.
-> * Gu!nea032204(ove
->
-> DB_HOST
-> * The hostname you determined in Step 2 (usually localhost, but not always; see [some possible DB_HOST values](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/#set-database-host)). If a port, socket, or pipe is necessary, append a colon (:) and then the relevant information to the hostname.
-> * lily.local
->
-> DB_CHARSET
-> * The database character set, normally should not be changed (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)).
->
-> DB_COLLATE
-> * The database collation should normally be left blank (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)).
 
 
 
