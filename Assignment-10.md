@@ -198,7 +198,9 @@
 
 ### Go to http://your_ip/ and set up WordPress
 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/0a7b13ce-343d-4c6a-9b5c-723e87ce7cb1)
 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1ee5d70c-6514-4961-a35c-2cd5f4c1df7c)
 
 
 
