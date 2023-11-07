@@ -137,26 +137,6 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/41342b1c-2008-4be7-a2f6-ff15a3c2fc10)
 
 
-### Installing MariaDB (MYSQL) (need to be part of WordPress)
->
-> All of the commands below help install it: 
->
-> yum install mariadb-server
->
-> systemctl start mariadb
->
-> systemctl enable mariadb
-> 
-> mysql -u root -p
-> 
-> CREATE DATABASE Wordpress;
-> 
-> GRANT ALL ON wordpress.* to 'wordpressuser'@localhost IDENTIFIED BY 'password WITH GRANT OPTION;
-> 
-> FLUSH PRIVILEGES;
-> 
-> EXIT;
-
 ### Installing PHP 7 (need to be part of WordPress) 
 >
 > yum install -y yum-utils epel-release
@@ -167,41 +147,60 @@
 > 
 > yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysql –y
 
+
+
+### Installing MariaDB (MYSQL) (need to be part of WordPress)
+>
+> All of the commands below help install it: 
+>
+> yum install mariadb-server
+>
+> systemctl start mariadb
+>
+> systemctl enable mariadb
+
+
 ### After the set-up installments, now can install WordPress.
 >
 > [helpful site for setup](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
 >
-> Some important parts while installing:
-> 
-> yum install php-gd
+> yum install -y wget unzip nano
 >
-> systemctl restart httpd
+> wget https://wordpress.org/latest.zip
 >
-> cd ~
-> 
-> wget http://wordpress.org/latest.tar.gz
+> unzip latest.zip 
 >
-> tar xzvf latest.tar.gz
+> rm -r /var/www/html
+>
+> mv wordpress /var/www/html
+
+### Make MySQL Database
+>
+> mysql -u root
+> * CREATE DATABASE ;
+> * GRANT ALL ON .* to 'username'@localhost identified by 'apassword';
+> * FLUSH PRIVILEGES;
+> * exit;
+
+### End SQL
+>
+> =setenforce 0
+>
+> chown -R apache:apache /var/www/html
 > 
-> sudo rsync -avP ~/wordpress/ /var/www/html/
+> cp /var/www/wp-config-sample.php /var/www/wp-config.php
 > 
-> mkdir /var/www/html/wp-content/uploads
+> nano /var/www/html/wp-config.php
 > 
-> sudo chown -R apache:apache /var/www/html/*
-> 
-> cd /var/www/html
-> 
-> cp wp-config-sample.php wp-config.php
-> 
-> nano wp-config.php
-> 
-> change database name, user, password
-> 
-> systemctl restart httpd
-> 
-> try IP on workstation
-> 
-> will need to update PHP 
+> fill in SQL details (db name, user name, password) WHICH IS FOUND IN THE OTHER INFO BELOW
+>
+> systemctl restart httpd 
+
+### Go to http://your_ip/ and set up WordPress
+
+
+
+
 
 ### Other Information
 >
