@@ -23,7 +23,7 @@
 
 ## Steps:
 >
-> [I used Lab8 for for the set-up. Link just in case something happens](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-08#apache-logging)
+> [I used Lab8 for for the set-up. Link just in case something happens](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_08)
 
 ## `Step 1: Normal set-up like any host in the infrastructure`
 
