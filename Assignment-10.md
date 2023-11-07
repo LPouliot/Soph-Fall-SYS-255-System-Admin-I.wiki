@@ -129,23 +129,32 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e670f816-3f05-4505-bb80-b25510ecd94f)
 
 
-### Install Blog and Add it 
+### Install Blog and Add it (All of this could be wrong but I was trying my best to figure it out)
 >
 > Picked WordPress.
 >
 > [How to Install Wordpress. This has step-by-step instructions on what needs to be completed.](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)
 > 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ed093750-4ba2-414c-84e8-8d52f336e314)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5c835e2a-57bc-49fb-9b1d-48a4ab8120d1)
+>
+> In step two: [Creating Database for WordPress](https://developer.wordpress.org/advanced-administration/before-install/creating-database/)
+
 > Skip part 2 with phpMyAdmin
 >
 > DB_NAME
 > * The name of the database you created for WordPress in Step 2.
 > * lily_wordpress
+>
 > DB_USER
 > * The username you created for WordPress in Step 2.
 > * lily.pouliot
+>
 > DB_PASSWORD
 > * The password you chose for the WordPress username in Step 2.
 > * Gu!nea032204(ove
+>
 > DB_HOST
 > * The hostname you determined in Step 2 (usually localhost, but not always; see [some possible DB_HOST values](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/#set-database-host)). If a port, socket, or pipe is necessary, append a colon (:) and then the relevant information to the hostname.
 > * lily.local
