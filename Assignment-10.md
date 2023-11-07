@@ -163,7 +163,7 @@
 >
 > DB_USER
 > * The username you created for WordPress in Step 2.
-> * lilyword
+> * lilyuser
 >
 > DB_PASSWORD
 > * The password you chose for the WordPress username in Step 2.
