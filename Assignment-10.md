@@ -22,7 +22,8 @@
 
 
 ## Steps:
-
+>
+> [I used Lab8 for for the set-up. Link just in case something happens](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-08#apache-logging)
 
 ## `Step 1: Normal set-up like any host in the infrastructure`
 
@@ -132,7 +133,11 @@
 >
 > Picked WordPress.
 >
-> [How to Install Wordpress](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)
+> [How to Install Wordpress. This has step-by-step instructions on what needs to be completed.](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)
+> 
+> [More about phpMyAdmin](https://wordpress.org/documentation/article/phpmyadmin/)
+>
+> Once phpMyAdmin is installed point your browser to http://localhost/phpmyadmin 
 
 
 
