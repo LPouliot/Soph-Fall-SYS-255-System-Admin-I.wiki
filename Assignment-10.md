@@ -37,6 +37,12 @@
 > * DNS Server: 10.0.5.6
 > * Search domains: lily.local
 >
+> When first logging in: 
+> * User: Root
+> * Password: Ch@mpl@1n!22
+>
+> Use nmtui 
+>
 > Adding a privileged user. The commands: usermod -aG wheel lily
 >
 > This allows the member of the “[wheel](https://en.wikipedia.org/wiki/Wheel_(computing))” group (Linux’s local admin group on Centos)
@@ -46,6 +52,8 @@
 > Exiting and now testing the login as the new user. The new user and password are used here.
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e6e4b268-c6c1-44aa-82c7-214897b331e5)
+
+
 
 ### Now adding blog01 to the ad01 
 >
