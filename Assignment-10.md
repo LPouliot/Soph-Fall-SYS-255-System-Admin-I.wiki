@@ -135,9 +135,45 @@
 >
 > [How to Install Wordpress. This has step-by-step instructions on what needs to be completed.](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)
 > 
+> Skip part 2 with phpMyAdmin
+>
+> DB_NAME
+> * The name of the database you created for WordPress in Step 2.
+> * lily_wordpress
+> DB_USER
+> * The username you created for WordPress in Step 2.
+> * lily.pouliot
+> DB_PASSWORD
+> * The password you chose for the WordPress username in Step 2.
+> * Gu!nea032204(ove
+> DB_HOST
+> * The hostname you determined in Step 2 (usually localhost, but not always; see [some possible DB_HOST values](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/#set-database-host)). If a port, socket, or pipe is necessary, append a colon (:) and then the relevant information to the hostname.
+> * lily.local
+>
+> DB_CHARSET
+> * The database character set, normally should not be changed (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)).
+>
+> DB_COLLATE
+> * The database collation should normally be left blank (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)).
+> 
+
+
+
+
+> [First Steps with WordPress (Classic Editor) after installation](https://wordpress.org/documentation/article/first-steps-with-wordpress-classic/#:~:text=Visit%20your%20site's%20login%20page,in%20the%205%2Dminute%20install.)
+
+
+
+
+
+
+> How do I open WordPress after installation?
+> * First Steps with WordPress (Classic Editor) – Documentation
+> * Visit your site's login page by placing wp-admin after your domain name (e.g., http://example.com/wp-admin). Some themes provide a login link or form on the front end as well. Now log in to WordPress using the username and password you created in the 5-minute install
 > [More about phpMyAdmin](https://wordpress.org/documentation/article/phpmyadmin/)
 >
 > Once phpMyAdmin is installed point your browser to http://localhost/phpmyadmin 
-
+>
+>
 
 
