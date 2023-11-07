@@ -106,7 +106,7 @@
 > [A guide](https://molly-shapiro-portfolio.gitbook.io/home/class-documentation/systems-administration-i/linux-assessment)
 >
 
-### Installing LAMP Stack
+### Installing LAMP Stack (May not need since I am doing the same thing but separated, so leave here for now)
 >
 > [Helpful guide in installing LAMP Stack](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7)
 >
@@ -157,13 +157,15 @@
 > 
 > EXIT;
 
-### Installing PHP (need to be part of WordPress) 
+### Installing PHP 7 (need to be part of WordPress) 
 >
-> yum install php php-mysql
+> yum install -y yum-utils epel-release
 >
-> systemctl restart httpd
+> yum install -y http://rpms.remirepo.net/enterprise/remi-release-7.rpm
 >
-> After using those two commands, the Apache site should now be up.
+> yum-config-manager ––enable remi–php73
+> 
+> yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysql –y
 
 ### After the set-up installments, now can install WordPress.
 >
