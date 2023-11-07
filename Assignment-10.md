@@ -146,6 +146,11 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/41342b1c-2008-4be7-a2f6-ff15a3c2fc10)
 
 
+### Part of MYSQL User adding:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/632f6022-0415-4ccc-b42a-0038b420abe8)
+
+
 ### After the set-up installments, now can install WordPress.
 >
 > [helpful site for setup](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
