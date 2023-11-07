@@ -115,7 +115,7 @@
 > [A guide](https://molly-shapiro-portfolio.gitbook.io/home/class-documentation/systems-administration-i/linux-assessment)
 >
 
-### Installing LAMP Stack (May not need since I am doing the same thing but separated, so leave here for now)
+### Installing LAMP Stack 
 >
 > [Helpful guide in installing LAMP Stack](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7)
 >
@@ -157,7 +157,6 @@
 > yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysql –y
 
 
-
 ### Installing MariaDB (MYSQL) (need to be part of WordPress)
 >
 > yum install mariadb-server
@@ -188,6 +187,9 @@
 > * GRANT ALL ON .* to 'username'@localhost identified by 'apassword';
 > * FLUSH PRIVILEGES;
 > * exit;
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d6fb46b7-e0de-4a6e-83e9-c382bce92eb7)
+
 
 ### End SQL
 >
@@ -217,7 +219,7 @@
 >
 > DB_NAME
 > * The name of the database you created for WordPress in Step 2.
-> * lily_wordpress
+> * lily_database
 >
 > DB_USER
 > * The username you created for WordPress in Step 2.
