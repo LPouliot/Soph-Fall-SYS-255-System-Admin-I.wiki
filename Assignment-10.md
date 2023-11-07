@@ -149,6 +149,8 @@
 ### Part of MYSQL User adding:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/632f6022-0415-4ccc-b42a-0038b420abe8)
+>
+> root passwword: Gu!nea032204(ove
 
 
 ### After the set-up installments, now can install WordPress.
