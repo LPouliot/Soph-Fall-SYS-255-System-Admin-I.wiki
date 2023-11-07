@@ -98,9 +98,21 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/97ad74c1-8453-44bc-912d-0e90c1fafd74)
 
 
-## `Step Two: After that, install HTTP server, and Blog with **AD ACCOUNT**`
+## Step 2:  Install Blog and Add it (installing HTTP is part of the steps) 
+## PICKED: WordPress 
 
-### Installing HTTP | DONE IN THE AD ACCOUNT:
+### A helpful Guide
+>
+> [A guide](https://molly-shapiro-portfolio.gitbook.io/home/class-documentation/systems-administration-i/linux-assessment)
+
+### Installing LAMP Stack
+>
+> [Helpful guide in installing LAMP Stack](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7)
+>
+> Right afterword: use sudo yum update
+
+
+### Installing Appache:
 >
 > Using yum, install the httpd package. [Some instructions if needed](https://docs.oracle.com/en/operating-systems/oracle-linux/6/admin/install-apache.html)
 >
@@ -123,25 +135,75 @@
 > Reaload firewall using the command: firewall-cmd --reload
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/41342b1c-2008-4be7-a2f6-ff15a3c2fc10)
+
+
+### Installing MariaDB (need to be part of WordPress)
 >
-> Use systemctl to enable and start httpd.
+> All of the commands below help install it: 
+>
+> yum install mariadb-server
+>
+> systemctl start mariadb
+>
+> systemctl enable mariadb
 > 
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e670f816-3f05-4505-bb80-b25510ecd94f)
-
-
-### Install Blog and Add it (All of this could be wrong but I was trying my best to figure it out)
->
-> Picked WordPress.
->
-> [How to Install Wordpress. This has step-by-step instructions on what needs to be completed.](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)
+> mysql -u root -p
 > 
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ed093750-4ba2-414c-84e8-8d52f336e314)
->
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5c835e2a-57bc-49fb-9b1d-48a4ab8120d1)
->
-> In step two: [Creating Database for WordPress](https://developer.wordpress.org/advanced-administration/before-install/creating-database/)
+> CREATE DATABASE Wordpress;
+> 
+> GRANT ALL ON wordpress.* to 'wordpressuser'@localhost IDENTIFIED BY 'password WITH GRANT OPTION;
+> 
+> FLUSH PRIVILEGES;
+> 
+> EXIT;
 
-> Skip part 2 with phpMyAdmin
+### Installing PHP (need to be part of WordPress) 
+>
+> yum install php php-mysql
+>
+> systemctl restart httpd
+>
+> After using those two commands, the Apache site should now be up.
+
+### After the set-up installments, now can install WordPress.
+>
+> [helpful site for setup](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
+>
+> Some important parts while installing:
+> 
+> yum install php-gd
+>
+> systemctl restart httpd
+>
+> cd ~
+> 
+> wget http://wordpress.org/latest.tar.gz
+>
+> tar xzvf latest.tar.gz
+> 
+> sudo rsync -avP ~/wordpress/ /var/www/html/
+> 
+> mkdir /var/www/html/wp-content/uploads
+> 
+> sudo chown -R apache:apache /var/www/html/*
+> 
+> cd /var/www/html
+> 
+> cp wp-config-sample.php wp-config.php
+> 
+> nano wp-config.php
+> 
+> change database name, user, password
+> 
+> systemctl restart httpd
+> 
+> try IP on workstation
+> 
+> will need to update PHP 
+
+### Other Information
+>
+> [his has step-by-step instructions on WordPress too.](https://developer.wordpress.org/advanced-administration/before-install/howto-install/#step-1-download-and-extract)
 >
 > DB_NAME
 > * The name of the database you created for WordPress in Step 2.
@@ -164,25 +226,7 @@
 >
 > DB_COLLATE
 > * The database collation should normally be left blank (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)).
-> 
 
 
-
-
-> [First Steps with WordPress (Classic Editor) after installation](https://wordpress.org/documentation/article/first-steps-with-wordpress-classic/#:~:text=Visit%20your%20site's%20login%20page,in%20the%205%2Dminute%20install.)
-
-
-
-
-
-
-> How do I open WordPress after installation?
-> * First Steps with WordPress (Classic Editor) – Documentation
-> * Visit your site's login page by placing wp-admin after your domain name (e.g., http://example.com/wp-admin). Some themes provide a login link or form on the front end as well. Now log in to WordPress using the username and password you created in the 5-minute install
-> [More about phpMyAdmin](https://wordpress.org/documentation/article/phpmyadmin/)
->
-> Once phpMyAdmin is installed point your browser to http://localhost/phpmyadmin 
->
->
 
 
