@@ -146,71 +146,16 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/41342b1c-2008-4be7-a2f6-ff15a3c2fc10)
 
 
-### Installing PHP 7 (need to be part of WordPress) 
->
-> yum install -y yum-utils epel-release
->
-> yum install -y http://rpms.remirepo.net/enterprise/remi-release-7.rpm
->
-> yum-config-manager ––enable remi–php73
-> 
-> yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysql –y
-
-
-### Installing MariaDB (MYSQL) (need to be part of WordPress)
->
-> yum install mariadb-server
->
-> systemctl start mariadb
->
-> systemctl enable mariadb
-
-
 ### After the set-up installments, now can install WordPress.
 >
 > [helpful site for setup](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
->
-> yum install -y wget unzip nano
->
-> wget https://wordpress.org/latest.zip
->
-> unzip latest.zip 
->
-> rm -r /var/www/html
->
-> mv wordpress /var/www/html
 
-### Make MySQL Database
->
-> mysql -u root
-> * CREATE DATABASE ;
-> * GRANT ALL ON .* to 'username'@localhost identified by 'apassword';
-> * FLUSH PRIVILEGES;
-> * exit;
->
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/d6fb46b7-e0de-4a6e-83e9-c382bce92eb7)
-
-
-### End SQL
->
-> =setenforce 0
->
-> chown -R apache:apache /var/www/html
-> 
-> cp /var/www/wp-config-sample.php /var/www/wp-config.php
-> 
-> nano /var/www/html/wp-config.php
-> 
-> fill in SQL details (db name, user name, password) WHICH IS FOUND IN THE OTHER INFO BELOW
->
-> systemctl restart httpd 
 
 ### Go to http://your_ip/ and set up WordPress
 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/0a7b13ce-343d-4c6a-9b5c-723e87ce7cb1)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1ee5d70c-6514-4961-a35c-2cd5f4c1df7c)
-
 
 
 ### Other Information
