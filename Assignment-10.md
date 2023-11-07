@@ -29,7 +29,7 @@
 
 ### web01 requirements:
 >
-> * IP: 10.0.5.9/24
+> * IP: 10.0.5.10/24
 > * Hostname: blog01-yourname
 > * Named sudo user - Lily 
 > * If needed password: Gu!nea032204(ove
@@ -104,13 +104,13 @@
 ### A helpful Guide
 >
 > [A guide](https://molly-shapiro-portfolio.gitbook.io/home/class-documentation/systems-administration-i/linux-assessment)
+>
 
 ### Installing LAMP Stack
 >
 > [Helpful guide in installing LAMP Stack](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7)
 >
 > Right afterword: use sudo yum update
-
 
 ### Installing Appache:
 >
@@ -137,7 +137,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/41342b1c-2008-4be7-a2f6-ff15a3c2fc10)
 
 
-### Installing MariaDB (need to be part of WordPress)
+### Installing MariaDB (MYSQL) (need to be part of WordPress)
 >
 > All of the commands below help install it: 
 >
@@ -226,6 +226,7 @@
 >
 > DB_COLLATE
 > * The database collation should normally be left blank (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)).
+
 
 
 
