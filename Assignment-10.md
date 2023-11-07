@@ -160,8 +160,6 @@
 
 ### Installing MariaDB (MYSQL) (need to be part of WordPress)
 >
-> All of the commands below help install it: 
->
 > yum install mariadb-server
 >
 > systemctl start mariadb
