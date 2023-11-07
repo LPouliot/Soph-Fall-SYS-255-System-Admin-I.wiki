@@ -64,7 +64,7 @@
 > Fill out the information, **don't forget to refresh!** Click Add Host
 > * Name: blog01-lily
 > * Fully domain name: blog1-lily.lily.local
-> * IP address: 10.0.5.9
+> * IP address: 10.0.5.10
 > Should then be in Reverse Lookup Zones
 
 ### SSH Security | GO BACK TO BLOG01-LILY
