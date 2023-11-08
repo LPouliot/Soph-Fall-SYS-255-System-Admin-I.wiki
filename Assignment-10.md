@@ -157,6 +157,12 @@
 >
 > [helpful site for setup](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
 >
+> http://blog01-lily
+>
+> WordPress User: lily.pouliot
+>
+> Password: Gu!nea032204(ove
+>
 > DB_NAME
 > * The name of the database you created for WordPress in Step 2.
 > * lilybase
