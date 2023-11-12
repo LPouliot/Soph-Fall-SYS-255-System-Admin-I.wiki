@@ -98,11 +98,14 @@
 
 ## Week 11: Linux Assessment
 
-> Notes[(Lecture 11)]
+> Notes[(Lecture 11 - None )]
 >
 > [Lab 09-2, continue](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_09%E2%80%902)
 >
 > [Lab 11]()
+>
+> [Assignment 11](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-10)
+
 
 *** 
 
