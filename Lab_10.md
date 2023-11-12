@@ -22,8 +22,67 @@
 > * The easiest way to start Powershell is to launch it from the start menu.  You can also type Powershell at the command prompt.  The following shows starting Powershell as a limited user and also from the command prompt.  Try both.  We will be using an unprivileged account on WKS unless otherwise specified. 
 >
 > Note: if you are logged in as an unprivileged user and you attempt to "run as" Administrator, you may be tripped up by a notification that the Administrator has blocked the application.  This is ok.  But if you want to change this behavior, go to the end of the lab and there is a solution there.
+>
+> Be logged in as Alice through the workstation VM
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/143b089b-010e-45dc-85f7-d80484a459cc)
 
+## `Path, shortcuts, command completion, and history`
+>
+> You will find that many of your Linux bash shortcuts and commands will work in Powershell.  The Powershell designers have created "aliases" so that commands like ls, pwd, cd ~, history will all work on windows. Powershell is an object-oriented scripting language.  To access the path string from the environment object, note the first command in the illustration.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4de21c15-c73c-461a-b59f-556cbcd5282a)
+>
+> `Write-Host:` This cmdlet is used to write customized messages to the console. It's primarily used for producing output that is meant to be seen by the user.
+>
+> `$env:Path:` This is a way to access environment variables in PowerShell. The Path environment variable typically contains a semicolon-separated list of directories that the system uses to locate executable files.
+>
+> Write-Host cmdlet is used to display output to the console. The statement Write-Host $env:Path is displaying the value of the Path environment variable.
+>
+> `cd:`stands for "Change Directory," and it is used to change the current working directory in the PowerShell session.
+>
+> `pwd:` stands for "Print Working Directory," and it is used to display the current working directory in the PowerShell session.
 
+## `Looping`
+>
+> The following code sequence shows assignment of the $env:Path string to the $mypath variable, followed by the conversion of that path to an [array](https://docs.microsoft.com/en-us/powershell/scripting/learn/deep-dives/everything-about-arrays?view=powershell-7.1) using the [split](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_split?view=powershell-7.1) operator.  Once we have the array, we loop through it using the [Foreach](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_foreach?view=powershell-7.1) method.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1a777ade-0f48-4b44-818a-1a80ce06cbe5)
+>
+> the statement $mypath = $env:Path is assigning the value of the Path environment variable to a variable named $mypath
+>
+> foreach($item in $mypath.split(';')) is a loop construct that iterates over each element produced by splitting the string stored in the variable $mypath
 
+## `Aliasing and Get-ChildItem`
+>
+> The following screenshot further illustrates the object-oriented nature of Powershell.   The legacy dir and ls commands really point to a Powershell "[cmdlet](https://docs.microsoft.com/en-us/powershell/scripting/developer/cmdlet/cmdlet-overview?view=powershell-7.1)" called [Get-ChildItem](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem).  If the **object** contains **other objects**, it can be **enumerated** (To count or list one by one. For example, an enumerated data type defines a list of all possible values for a variable, and no other value can then be placed into it).
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/134fbe4b-ab05-4b39-b0ef-72bd92ce4b74)
+>
+> alias command is used to create aliases for cmdlets or other commands. An alias is essentially a shortcut or alternate name for a command. The statement alias dir is creating an alias for the Get-ChildItem cmdlet, which is used to retrieve the items in a specified location.
+>
+> alias | findstr Get-ChildItem is a command that retrieves information about aliases (using alias) and then filters the results to find aliases that contain the string "Get-ChildItem" (using findstr
+>
+> findstr command, which is similar to grep in Unix-like systems. It searches for lines that contain the specified string, in this case, "Get-ChildItem
+>
+> |: This is the pipeline operator, which passes the output of one command as input to another
+>
+> alias | findstr Get-ChildItem, you are looking for aliases that include the string "Get-ChildItem" in their definition. This can be useful if you want to see if there is an alias for the Get-ChildItem cmdlet or if you want to find aliases related to a specific cmdlet or command.
+>
+> ls Env: is a command that lists the environment variables. The ls command is an alias for Get-Item and is used to retrieve information about a specified item. In this case, Env: is a PowerShell drive that contains environment variables.
+
+## `Create your own Alias`
+>
+> Here's a common alias used in Windows by those who grew up with Linux. Note the error when the Linux admin types in ifconfig. Setting the alias this way only lasts for the current session.  If you want one to be persistent, you need to research Powershell profiles. 
+>
+> His showed up the red, but the photo below it is mine as it didn't show the red 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/416768d1-3d17-4841-9ea1-146857146fd8)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/17d61f2b-c969-4299-8fbc-e9c2a6fc2ee4)
+
+## `Deliverable 1.`  
+>
+> Create and demonstrate your own alias other than ifconfig.  Provide a screenshot of the alias creation syntax and execution.
 
 
