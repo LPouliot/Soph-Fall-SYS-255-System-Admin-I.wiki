@@ -84,5 +84,28 @@
 ## `Deliverable 1.`  
 >
 > Create and demonstrate your own alias other than ifconfig.  Provide a screenshot of the alias creation syntax and execution.
+>
+> [Where I got the command and other cool things about Alias](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/set-alias?view=powershell-7.3)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2e722efe-d4af-4789-a0cb-c9bc9034924f)
+>
+> Created a new alias that uses the name List and executes the Get-ChildItem command.
+
+## `Creating a Script`
+>
+> Take the list of servers (servers.txt), and Powershell file(servers.ps1), you may wish to have windows explorer show file extensions.You will notice right away when executing the script via ./servers.ps1 that there is an error.  You have to configure windows to allow Powershell scripting.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fafb5718-0f7f-4eee-8c0b-1fe6b0af1b8c)
+>
+> This image is supposed to show what is in the file. So I have mine and then what was in the lab
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e41aa99c-80d0-4581-b442-d614cb8f9dd9)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8f2cfe2f-17bb-406f-ac5c-5ef606c8c016)
+>
+> 
+
+
+
 
 
