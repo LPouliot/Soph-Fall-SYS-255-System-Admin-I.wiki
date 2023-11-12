@@ -100,11 +100,9 @@
 
 > Notes[(Lecture 11)]
 >
-> [Lab ]()
+> [Lab 09-2, continue](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_09%E2%80%902)
 >
-> [Lab ]()
->
-> [Assignment ]()
+> [Lab 11]()
 
 *** 
 
