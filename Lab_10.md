@@ -117,14 +117,12 @@
 >
 > Make a servers.ps1 file as well, the same of what was done above 
 > 
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c7579503-bc9d-4f18-bec3-8b1ba6a01f52)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/08010b32-7555-4ce6-b6d2-89a75acfed45)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/729222b0-41a5-496f-9385-145bac3d3feb)
->
-> Update the script so it works with ps1.
->
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f0cc2614-9f8d-414a-a832-3df57fdb2663)
->
+
+
+
+
 > Making sure that I can run scripts without getting an error 
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fc4eba38-abec-4b94-a5a5-4f3550c03e92)
