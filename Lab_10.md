@@ -75,7 +75,7 @@
 >
 > Here's a common alias used in Windows by those who grew up with Linux. Note the error when the Linux admin types in ifconfig. Setting the alias this way only lasts for the current session.  If you want one to be persistent, you need to research Powershell profiles. 
 >
-> His showed up the red, but the photo below it is mine as it didn't show the red 
+> **_His showed up the red, but the photo below it is mine as it didn't show the red_** 
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/416768d1-3d17-4841-9ea1-146857146fd8)
 >
@@ -97,13 +97,25 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fafb5718-0f7f-4eee-8c0b-1fe6b0af1b8c)
 >
-> This image is supposed to show what is in the file. So I have mine and then what was in the lab
+> mkdir scripting ; cd scripting ; notepad servers.txt performs a sequence of actions in the following order:
+> * `mkdir scripting:` This command creates a new directory (folder) named "scripting" in the current location.
+> * `cd scripting:` This command changes the current working directory to the "scripting" directory that was just created.
+> * `notepad servers.txt:` This command opens the Notepad text editor with a new or existing file named "servers.txt" in the "scripting" directory
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e41aa99c-80d0-4581-b442-d614cb8f9dd9)
+> **_This image below is supposed to show what is in the file._**
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8f2cfe2f-17bb-406f-ac5c-5ef606c8c016)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/369859b1-1413-4fcc-92a2-e6f377b7b90f)
 >
-> 
+> $servers = Get-Content .\servers.txt is assigning the content of the file "servers.txt" to a variable named $servers
+>
+> foreach($server in $servers) is the beginning of a foreach loop. This loop iterates over each item in the collection assigned to the variable $servers, and in each iteration, it temporarily assigns the current item to the variable $server
+> * `foreach:` This is the keyword that starts a foreach loop.
+> * `($server in $servers):` This part defines the loop. It says, "for each $server in the collection $servers, do the following."
+>
+>
+> The Set-Execution-Context command shown allows current users to run local scripts and digitally signed remote scripts.  This is analogous to chmod +x  on Linux for all the user's Powershell scripts.
+>
+
 
 
 
