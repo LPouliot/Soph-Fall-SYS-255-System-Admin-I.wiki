@@ -112,22 +112,5 @@
 > * `foreach:` This is the keyword that starts a foreach loop.
 > * `($server in $servers):` This part defines the loop. It says, "for each $server in the collection $servers, do the following."
 >
->
-> The Set-Execution-Context command shown allows current users to run local scripts and digitally signed remote scripts.  This is analogous to chmod +x  on Linux for all the user's Powershell scripts.
->
-> Make a servers.ps1 file as well, the same of what was done above 
-> 
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/08010b32-7555-4ce6-b6d2-89a75acfed45)
->
-
-
-
-
-> Making sure that I can run scripts without getting an error 
->
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fc4eba38-abec-4b94-a5a5-4f3550c03e92)
->
-> 
->
 
 
