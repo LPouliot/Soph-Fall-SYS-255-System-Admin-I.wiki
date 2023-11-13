@@ -123,5 +123,38 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ada49184-9075-430b-95a5-9b645b1051ae)
 
+## `Deliverable 2.`
+>
+> Extend this script to ping each server in the list one time. Provide a screenshot showing the syntax and output of your script.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f50313e1-045f-4ec8-8611-3dd8052fd332)
+
+
+## `Parameters`
+>
+> The script, as created, has a flaw in that the path and file name of the servers.txt file are "hard-coded", as opposed to being dynamically passed in as a parameter.  Take a look at the following program, and then extend servers.ps1 to accept a file path as a parameter.
+>
+> First, make the params.ps1
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e110f811-74d5-45b3-a4ce-bfaf6decfa50)
+> 
+> First write out the script, it's gonna take whatever it pulls and turn it into a string called $thing
+>
+> Then it shows the command pulling the -listofthings from the .\servers.txt
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5509c4ba-38fa-4ae2-9c6f-6b153005c7c8)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
