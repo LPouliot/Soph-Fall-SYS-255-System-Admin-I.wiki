@@ -112,10 +112,13 @@
 > * `foreach:` This is the keyword that starts a foreach loop.
 > * `($server in $servers):` This part defines the loop. It says, "for each $server in the collection $servers, do the following."
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/287efa8b-2375-41b5-9145-db7edd82b121)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/287efa8b-2375-41b5-9145-db7edd82b121)\
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ada49184-9075-430b-95a5-9b645b1051ae)
+> Adding script to the servers.ps1 notepad.
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f71204af-760a-4476-bad7-76a9237e78cf)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ada49184-9075-430b-95a5-9b645b1051ae)
+
 
 
