@@ -115,7 +115,11 @@
 >
 > The Set-Execution-Context command shown allows current users to run local scripts and digitally signed remote scripts.  This is analogous to chmod +x  on Linux for all the user's Powershell scripts.
 >
-
+> Make a servers.ps1 file as well, the same of what was done above 
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c7579503-bc9d-4f18-bec3-8b1ba6a01f52)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/729222b0-41a5-496f-9385-145bac3d3feb)
 
 
 
