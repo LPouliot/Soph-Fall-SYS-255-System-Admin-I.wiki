@@ -106,22 +106,7 @@
 >
 > [Assignment 11](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Assignment-10)
 
-
 *** 
-
-
-## Week 12: 
-
-> Notes[(Lecture 12)]
->
-> [Lab ]()
->
-> [Lab ]()
->
-> [Assignment ]()
-
-*** 
-
 
 ## Week 12: Automation
 >
