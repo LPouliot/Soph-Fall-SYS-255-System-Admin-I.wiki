@@ -112,7 +112,7 @@
 >
 > Notes[(Lecture 12)](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lecture-12)
 >
-> [Lab 12]()
+> [Lab 12](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_12)
 
 
 *** 
