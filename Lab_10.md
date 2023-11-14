@@ -249,6 +249,8 @@
 >
 > If you try the PS-Remoting commands against your workstation, it may fail due to firewall and other issues.  Research the problem and see if you can resolve them.  Take a screenshot of remote command invocation from AD to your workstation.
 >
+> ### Before Steps: Go back to WKS02 VM
+>
 > ### Check PowerShell Remoting Configuration:
 >
 > Ensure that PowerShell Remoting is enabled on the local machines. Can enable it by running the following commands in an elevated PowerShell session:
@@ -258,6 +260,8 @@
 >
 > Check to see if there are valid credentials and that the account and has the necessary permissions on the remote machine using the command:
 > * Enter-PSSession -ComputerName WKS02-LILY
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/7a544cfc-e9b1-455d-9a5e-87dae1523ea4)
 
 
 
