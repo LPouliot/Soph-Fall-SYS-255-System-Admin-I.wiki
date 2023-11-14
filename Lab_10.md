@@ -87,7 +87,7 @@
 >
 > [Where I got the command and other cool things about Alias](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/set-alias?view=powershell-7.3)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2e722efe-d4af-4789-a0cb-c9bc9034924f)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/316097c7-dff5-47a9-b0b8-46f551ea1c93)
 >
 > Created a new alias that uses the name List and executes the Get-ChildItem command.
 
