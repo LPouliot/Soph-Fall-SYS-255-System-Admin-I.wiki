@@ -123,8 +123,8 @@
 *** 
 
 
-## Week 12: 
-
+## Week 12: Automation
+>
 > Notes[(Lecture 12)]
 >
 > [Lab ]()
