@@ -127,7 +127,7 @@
 >
 > Extend this script to ping each server in the list one time. Provide a screenshot showing the syntax and output of your script.
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f50313e1-045f-4ec8-8611-3dd8052fd332)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b8632ef3-30ec-4b1a-9be5-eac2f0c77e21)
 
 
 ## `Parameters`
@@ -152,18 +152,98 @@
 ## `Deliverable 3.` 
 >
 > Write a script that takes two parameters that include the DNS response Type and a file with a list of hosts. Your output should look similar to the following.  You may need to conduct some research to see how to pass more than one parameter.  Provide a screenshot of your syntax and execution output.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b63c7d8c-e678-480a-9740-77dc9580dc2c)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/169d05ba-f121-4292-a081-b2c7b1fc46fb)
+
+> ## `Remote Powershell`
+>
+> Move over to your AD Server (Windows Server) and open up a Powershell prompt.  Though Windows does not natively support SSH for remote access, Powershell can be invoked remotely using PSSession.  Refer to the following screenshot.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2d5345ef-63fe-4a3b-b576-8255aea0146b)
+
+## `Deliverable 4.`  
+>
+> Provide a screenshot that shows a remote PS-Session and the command of your choice on FS01.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/459487f8-1b70-42ea-b6bb-dbe745d78f76)
 
 
+## `Deliverable 5.`  
+>
+> [Some stuff about ScriptBlocks](https://www.educba.com/powershell-scriptblock/)
+>
+> The following command shows how one can just launch a command remotely without having an interactive session.  Explore the -ScriptBlock Option and provide a screenshot showing your own command launched on FS01.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/481c8341-7aae-4797-bc23-4a2b5252091d)
 
-
-
-
-
-
-
-
-
-
+## `Deliverable 6.`
+>
+> Using Powershell on AD, figure out how to add a single user to Active Directory, and then how to add that user to a domain group that you create.  Provide a screenshot that shows the command syntax and execution w/ response.
+>
+> [New-ADUser](https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps)
+>
+> [How to Add User to Group in PowerShell with Add-ADGroupMember](https://lazyadmin.nl/powershell/add-user-to-group-add-adgroupmember/#:~:text=To%20add%20users%20to%20a,groups%20to%20an%20AD%20Group.)
+>
+> ### Before Steps: Run Powershell as Administrator 
+>
+> ### Step 1: Create a New User
+>
+> COMMAND:
+> * New-ADUser -SamAccountName "LilyAccount" -Name "Lily" 
+>
+> `SamAccountName:`  Specifies the User Login Name
+>
+> `Name:` Specifies the full name of the user
+>
+> `AccountPassword:` Specifies the password for the new user
+>
+> `Surname:` Specifies the surname (last name) of the user
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/37f9b07f-bd4c-4454-99b8-83ded4367089)
+>
+> ### Step 2: Create a New ADGroup
+>
+> COMMAND: 
+> * New-ADGroup -Name "LilyGroup -GroupScope "DomainLocal"
+>
+> `Name:` Specifics the common name of the group
+>
+> `GroupCatergory:` Specifies the category of the group
+>
+> `GroupScope:` Specifies the scope of the group
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/aaa3e3ca-fa08-4f83-b6a0-f820cd51c936)
+>
+> ### Step 3: Add New ADGroupMember
+>
+> COMMAND: 
+>* Add-ADGroupMember -Identity "LilyGroup" -Members "LilyAccount"
+>
+> `Identity:` Specifies the group to which you want to add members
+>
+> `Members:` Specifies the users (or groups) wanting to add to the group. Can provide multiple members by separating them with commas.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/bca3d099-17fd-4bd6-8a15-b6c13e3d3a77)
+>
+> ### Step 4: Varify Member 
+>
+> COMMAND:
+> * Get-ADGroupMember -Identity "LilyGroup"
+>
+> Varifies the group and displays:
+> * name
+> * ObjectClass
+> * ObjectGUID
+> * SamAccountName
+> * SID
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8c0807b2-ffda-4d04-b119-88ee7c49e144)
+>
+> ### The Entire Pic (Don't mind the red I spelled something wrong)
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/96a2e937-c376-4cad-9b26-c05f675238ef)
 
 
 
