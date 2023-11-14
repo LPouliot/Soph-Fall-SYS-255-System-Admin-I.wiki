@@ -143,6 +143,15 @@
 > Then it shows the command pulling the -listofthings from the .\servers.txt
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5509c4ba-38fa-4ae2-9c6f-6b153005c7c8)
+>
+> Consider the following set of DNS Resolution Commands:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ca4433eb-03ca-4690-8ad3-6881c269fb25)
+
+
+## `Deliverable 3.` 
+>
+> Write a script that takes two parameters that include the DNS response Type and a file with a list of hosts. Your output should look similar to the following.  You may need to conduct some research to see how to pass more than one parameter.  Provide a screenshot of your syntax and execution output.
 
 
 
