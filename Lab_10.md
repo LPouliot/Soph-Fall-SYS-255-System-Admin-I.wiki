@@ -233,17 +233,31 @@
 > * Get-ADGroupMember -Identity "LilyGroup"
 >
 > Varifies the group and displays:
-> * name
-> * ObjectClass
-> * ObjectGUID
-> * SamAccountName
-> * SID
+> * `name`
+> * `ObjectClass`
+> * `ObjectGUID`
+> * `SamAccountName`
+> * `SID`
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8c0807b2-ffda-4d04-b119-88ee7c49e144)
 >
 > ### The Entire Pic (Don't mind the red I spelled something wrong)
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/96a2e937-c376-4cad-9b26-c05f675238ef)
+
+## `Deliverable 7:`  
+>
+> If you try the PS-Remoting commands against your workstation, it may fail due to firewall and other issues.  Research the problem and see if you can resolve them.  Take a screenshot of remote command invocation from AD to your workstation.
+>
+> ### Check PowerShell Remoting Configuration:
+>
+> Ensure that PowerShell Remoting is enabled on the local machines. Can enable it by running the following commands in an elevated PowerShell session:
+> * Enable-PSRemoting -Force
+>
+> ### Credentials and Permissions:
+>
+> Check to see if there are valid credentials and that the account and has the necessary permissions on the remote machine using the command:
+> * Enter-PSSession -ComputerName WKS02-LILY
 
 
 
