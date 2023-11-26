@@ -30,6 +30,7 @@ Requirements:
 * DNS Server: 10.0.5.6
 * Search domains: lily.local
 >
+> `Don't forget to add it to the lily LAN network!`
 >
 > ### Clone 1:
 >
