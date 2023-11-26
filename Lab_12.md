@@ -19,8 +19,8 @@
 > `Used the [Lab-8](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_08) In order to follow the directions to make sure everything is properly installed. BUT IGNORED THE STEPS TO ADD TO THE AD DOMAIN`
 >
 Requirements:
-* IP: 10.0.5.4/24
-* Hostname: web01-yourname
+* IP: 
+* Hostname:
 * Named sudo user
 * Gateway: 10.0.5.2
 * DNS Server: 10.0.5.6
