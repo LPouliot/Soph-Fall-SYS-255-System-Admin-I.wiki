@@ -19,7 +19,7 @@
 > `Used the` [Lab-8](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Lab_08) `In order to follow the directions to make sure everything is properly installed. BUT IGNORED THE STEPS TO ADD TO THE AD DOMAIN`
 >
 To Login at the start:
-* User: Root
+* User: root
 * Password: Ch@mpl@1n!22
 >
 Requirements:
