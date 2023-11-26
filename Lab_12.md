@@ -44,7 +44,10 @@ Requirements:
 >
 > ### Clone 3:
 >
-
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/86a0c5ff-dee6-4334-bb62-aeea4a53c160)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/04ee737a-1aa6-4aa8-b96c-53521ec5bcb2)
+>
+>
 > Starting on AD, let’s do some testing via ssh into the clone1 to affirm connectivity and resolution across the clones. 
 
 ## `Deliverable 1. Perform multiple routine testing for connectivity and name resolution via 1-liners similar to the below screen:`
