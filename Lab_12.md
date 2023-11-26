@@ -4,5 +4,26 @@
 
 ## [Google Lab12](https://docs.google.com/document/d/10p24Kd_3ijueH72WaQTkndu6YQTa6J4M9Cv7G2oGyt4/edit#heading=h.jo3jmpw3l7xr)
 
-## Note:
-> 
+## Notes:
+>
+> This week we will explore more advanced Desktop virtualization concepts while exploring how systems administration can be conducted at scale using automation tools such as Ansible. You have three new Linux VMs, where one will be used to control the other two through various means.
+
+## Initial Setup:
+>
+> You have 3 new Linux hosts in your environment, so let’s configure them similarly as you’ve done with previous new Linux hosts. For each system, make your named sudo user with the exact same name and password on each. Also, these are stand-alone hosts, and thus do not need to be joined to your AD domain. 
+>
+* 10.0.5.70 (hostname: clone1)
+* 10.0.5.71 (hostname: clone2)
+* 10.0.5.72 (hostname: clone3)
+>
+> Starting on AD, let’s do some testing via ssh into the clone1 to affirm connectivity and resolution across the clones. 
+
+
+
+
+
+
+
+
+
+
