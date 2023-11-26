@@ -39,8 +39,11 @@ Requirements:
 >
 > ### Clone 2:
 >
-
-
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/12b58062-4c1c-4ab4-bd1b-bc65f8a5c917)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6283b134-74a8-4946-9cf4-d034644558de)
+>
+> ### Clone 3:
+>
 
 > Starting on AD, let’s do some testing via ssh into the clone1 to affirm connectivity and resolution across the clones. 
 
