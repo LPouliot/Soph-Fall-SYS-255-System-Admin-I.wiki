@@ -18,7 +18,9 @@
 >
 > Starting on AD, let’s do some testing via ssh into the clone1 to affirm connectivity and resolution across the clones. 
 
-
+## `Deliverable 1. Perform multiple routine testing for connectivity and name resolution via 1-liners similar to the below screen:`
+>
+  
 
 
 
