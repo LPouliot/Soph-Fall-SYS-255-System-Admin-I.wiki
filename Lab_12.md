@@ -30,7 +30,7 @@ Requirements:
 * DNS Server: 10.0.5.6
 * Search domains: lily.local
 * Username: clone
-* Password: clone
+* Password: Gu!nea032204(ove
 >
 > `Don't forget to add it to the lily LAN network!`
 >
