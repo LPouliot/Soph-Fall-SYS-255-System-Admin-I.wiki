@@ -249,11 +249,29 @@ Requirements:
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f06da9b4-480c-4d37-887f-9f82443b8bdf)
 >
 > Make the SYS-255 modifications shown below to that file:
+> * Note: the trailing '-' in the screenshot above is shown in vi, not the actual file.
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4b363487-c694-41bf-8d18-0968bfe4a137)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a24218c5-1029-47c3-bca6-8a750ae5f5b8)
+>
+> Created a new HTML file in the Nginx directory 
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3b87ec40-42c7-4836-82c9-0b140f32b1f9)
 
+
+## Running the Playbook
+>
+> Consider the following screenshot.  Your account’s 1-hour of ssh-agent time has expired, so the private key needed to be reloaded.  After executing the script, the curl command was used to validate that nginx was serving the index.html that was copied from the local directory.
+
+## `Deliverable 9.  Provide a screenshot that shows a successful playbook run followed by curls to the index page for clone2 and clone3.`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3679835e-e3c7-4806-9514-c41efd6b7751)
+>
+> Commands:
+* ansible-playbook nginx-centos7.yml -i ../hosts.txt
+* curl clone02-clone
+* curl clone03-clone
 
 
 
