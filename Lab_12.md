@@ -221,14 +221,28 @@ Requirements:
 
 ## `Deliverable 8.  Figure out how to add an arbitrary port to the firewall using Ansible. Show the commands used, their success, and then issue another command to list those ports as shown in the following screenshot (8080/tcp in the example).`
 >
+> [Refrences](https://docs.ansible.com/ansible/2.8/reference_appendices/YAMLSyntax.html)
+> 
+> Had help from Savannah and Hanne in class for this problem: 
+>
 > Checking out the /etc/ansible/hosts file:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9c897393-deba-4bd9-ada1-799225ab07aa)
 >
 > Modify the file to add the testers groups
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/0d498ed4-dba7-4ed2-8e25-58f11550bf89)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a6f23c2e-d839-43f0-8c72-f4f4c04c3891)
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/56252382-16c1-4fc2-b149-9cd6b927ef5f)
+>
+> Create a yml file for ansible to use 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4e1dde95-4d81-4cf6-abf4-94007c0361cc)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/12c4f902-47f8-4f5e-a980-0ab7da99c7dd)
+
+
+
 
 
 
