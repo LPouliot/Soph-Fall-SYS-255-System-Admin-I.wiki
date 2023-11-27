@@ -227,28 +227,13 @@ Requirements:
 >
 > Had help from Savannah and Hanne in class for this problem: 
 >
-> Command: ansible all -b -i hostfile.txt -a "firewall-cmd --add-port=8080/tcp
-
-
-
-
-*** 
-
-> Checking out the /etc/ansible/hosts file:
+> Command: ansible all -b -i host.txt -a "firewall-cmd --add-port=8080/tcp
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9c897393-deba-4bd9-ada1-799225ab07aa)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/78eaf78c-a01f-484c-b9da-0054853290a3)
 >
-> Modify the file to add the testers groups
+> This is used to show that the ports have been changed. Command: ansible all -b -i host.txt -a "firewall-cmd --list-all"
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a6f23c2e-d839-43f0-8c72-f4f4c04c3891)
->
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9f3354c9-cbae-4649-bab4-8542b9e384d5)
->
-> Create a yml file for ansible to use 
->
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4e1dde95-4d81-4cf6-abf4-94007c0361cc)
->
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2c1be4e9-fa6c-4f02-b240-859f01c22f1c)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ec78d2fd-b8b4-4278-a902-fbd72769a705)
 
 
 
