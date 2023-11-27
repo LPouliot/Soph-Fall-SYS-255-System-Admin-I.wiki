@@ -91,15 +91,106 @@ Requirements:
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b1fcca3b-51fb-44ef-b30f-26f280b0b890)
 
 
-
 ## `PSSH`
 >
 > Install both of the following yum packages on clone01 which assume ‘yes’ to any question prompted during installation:
 > * epel-release
+> * * Command: sudo yum install epel-release
 > * pssh
+> * * Command: sudo yum install pssh
 > 
-> We are going to use a different authentication technique for SSH.  We will create an [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) public and private key-pair, with the private key protected by a passphrase.  Make sure to use the default key names (id_rsa.pub and id_rsa).
+> We are going to use a different authentication technique for SSH.  We will create an [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) public and private key-pair, with the private key protected by a passphrase. Make sure to use the default key names (id_rsa.pub and id_rsa).
 >
+> `Passphrase is: Gu!nea032204(ove`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9a87f8d1-b86f-4186-9b81-fbd8ca7a4381)
+>
+> We are going to push the public component of this keypair (id_rsa.pub) to our accounts on clone2 and clone3.
+>
+> Copying the key to clone02-lily
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/21421239-3514-481f-80b8-c91c9c6806a4)
+>
+> Copying the key to clone03-lily
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/47a3e410-9a68-4d28-bfe0-63c8b073ce1b)
+>
+> When a public key is copied via ssh-copy-id, it shows up on the remote system here:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/329b46c3-c86f-4643-8715-c7867ba99527)
+>
+> Although protected by a passphrase, the private key if revealed will compromise the security of the associated account.  This becomes particularly important when that account is used for multiple servers. `The private key should always be protected!`
+
+
+## `Deliverable 2.  ssh into either clone2 or clone3 using your ssh key.  The passphrase you enter is only for unlocking your local private key on clone1, as opposed to logging into the remote system itself.  Provide a screenshot that shows the prompt for your passphrase as well as the login into clone2 or 3 that does not ask for a password.`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/cf0e9dd7-830e-4cde-8be8-2f62460c4ad5)
+
+
+## `ssh-agent`
+>
+> Far too many administrators create ssh keys that are not protected by a passphrase.  This is analogous to leaving the keys to your Porsche laying around.  They do this because they still need to type in a passphrase to unlock the keys if they are so protected.  We will balance the security provided with a passphrase against the convenience of a totally passwordless solution by "caching" the passphrase in memory for an hour using the ssh-agent program.
+>
+> The following screenshot shows how to load the ssh-agent if it is not already loaded (note the rarely used back-ticks, above Tab) followed by adding the private key for 1 hour.  The subsequent ssh into clone3 does not prompt for a password.  Logout of clone3 with exit and login to clone2.
+>
+* eval `ssh-agent` 
+* ssh-add -t 1h 
+* ssh clone02-lily
+* exit 
+* ssh clone03-lily
+
+
+## `Deliverable 3.  Provide a screenshot showing passwordless login to clone2 or 3 after having loaded the ssh-agent and private key.`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e17d7587-abba-41b8-b2a9-ec6287c9bc6a)
+
+
+## `/etc/sudoers`
+>
+> On both clone2 and clone3, adjust /etc/sudoers so that the highlighted line is uncommented:
+>
+> This allows elevation to root without retyping a password if the current user is in the wheel group and is a common configuration.
+>
+> `Do control X > y > and hit enter` 
+>
+> ### Clone 2:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5809c8fd-2942-4ca2-acc5-ce261effe894)
+>
+> ### Clone 3:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4c120012-4105-4f74-b396-708f026585b3)
+
+## `Deliverable 4.  Provide a screenshot similar to the one below that shows passwordless access to clone2 or clone3 and elevation to root without retyping a password.`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/dbbc06df-4832-4321-ac95-a0b7b3822aa7)
+
+## `Deliverable 5.  Review the man page for pssh and construct a pssh hosts file containing your clone2 and clone3. Then execute the following non-privileged and privileged commands displaying inline standard output & errors as each host completes.  Provide screenshots showing the command and [SUCCESS OUTPUT] for all four commands:
+`
+>
+* uptime
+* uname -a
+* sudo yum -y install tree
+* tree /etc/yum.repos.d/
+>
+> create a host file called hosts.txt and open the file in nano and put the hostnames in the file
+>
+> nano hosts.txt
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/84defc12-1b6d-409c-9917-f85914421c96)
+>
+> Due to having trouble, I turned to Hannelore's notes as a guide. She figured out how to get rid of the failures, which involved the two commands:
+>
+> * eval `ssh-agent` (`` in between ssh-agent)
+> * ssh-add -t 1h 
+>
+> In every used ssh, a new session is started. The ssh-agent is essentially what handles the pass key when speaking to the clones. pssh does not have the capacity to ask for a passphrase, so the ssh-agent needs to be enabled to be able to use pssh, since ssh-agent will handle authenticating and making sure I am who I say I am with the passphrase.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3cb97d56-990f-4176-944a-ffbddfd5e8a8)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1b40cbf7-3d71-4ef1-a831-bd1a3149a873)
+
+
 
 
 
