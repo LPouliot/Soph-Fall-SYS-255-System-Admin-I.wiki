@@ -256,7 +256,7 @@ Requirements:
 >
 > Created a new HTML file in the Nginx directory 
 > 
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3b87ec40-42c7-4836-82c9-0b140f32b1f9)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/57ce4776-68c6-46f0-b8cd-183d99dfb03a)
 
 
 ## Running the Playbook
