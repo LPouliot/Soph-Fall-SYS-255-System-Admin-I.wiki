@@ -235,6 +235,26 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ec78d2fd-b8b4-4278-a902-fbd72769a705)
 
+## `The Ansible Playbook`
+>
+> On clone01, create a directory called “Nginx”.
+> * Command: mkdir Nginx
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f8a60b11-0b12-4ed0-8a90-41b2777f9b74)
+>
+> Within that directory, wget the following file: wget https://gist.githubusercontent.com/icasimpan/803955c7d43e847ce12ff9422c1cbbc4/raw/c1753594e638590ac4d54e685dd3ae1ee1d9f40a/nginx-centos7.yml
+>
+> (If you are typing the link by hand, you might consider PuTTY from your CYBER.LOCAL workstation).
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f06da9b4-480c-4d37-887f-9f82443b8bdf)
+>
+> Make the SYS-255 modifications shown below to that file:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4b363487-c694-41bf-8d18-0968bfe4a137)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a24218c5-1029-47c3-bca6-8a750ae5f5b8)
+
+
 
 
 
