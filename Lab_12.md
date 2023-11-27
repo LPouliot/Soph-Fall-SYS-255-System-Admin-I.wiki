@@ -84,10 +84,11 @@ Requirements:
 >
 > ### Clone 2:
 >
-
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/80ea10fe-a908-4557-88d1-e30b591c0b50)
 >
 > ### Clone 3:
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b1fcca3b-51fb-44ef-b30f-26f280b0b890)
 
 
 
