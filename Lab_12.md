@@ -39,15 +39,21 @@ Requirements:
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/15c95a46-03e8-4b26-92b3-249fb9000317)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/968dbde9-656a-4662-9c11-2b7d72939bf4)
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/21621903-3444-4801-9934-9a80d3af148f)
+>
 > ### Clone 2:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/12b58062-4c1c-4ab4-bd1b-bc65f8a5c917)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6283b134-74a8-4946-9cf4-d034644558de)
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b48e5708-4e1b-45de-aed4-b8d354ce3dd4)
+>
 > ### Clone 3:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/86a0c5ff-dee6-4334-bb62-aeea4a53c160)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/04ee737a-1aa6-4aa8-b96c-53521ec5bcb2)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ec597793-4b86-4dbc-8ed7-7606bd355429)
 >
 >
 > Starting on AD, let’s do some testing via ssh into the clone1 to affirm connectivity and resolution across the clones. 
