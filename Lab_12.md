@@ -34,7 +34,7 @@ Requirements:
 >
 > `Don't forget to add it to the lily LAN network!`
 >
-> ### Clone 1:
+> ### **Clone 1:**
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/15c95a46-03e8-4b26-92b3-249fb9000317)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/968dbde9-656a-4662-9c11-2b7d72939bf4)
@@ -43,7 +43,7 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6d9f9fc3-749b-4aeb-8f68-9bc08d84c0cc)
 >
-> ### Clone 2:
+> ### **Clone 2:**
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/12b58062-4c1c-4ab4-bd1b-bc65f8a5c917)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6283b134-74a8-4946-9cf4-d034644558de)
@@ -52,7 +52,7 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fb830d0a-711f-47f1-9a6c-6e463d92f060)
 >
-> ### Clone 3:
+> ### **Clone 3:**
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/86a0c5ff-dee6-4334-bb62-aeea4a53c160)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/04ee737a-1aa6-4aa8-b96c-53521ec5bcb2)
