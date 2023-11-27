@@ -196,13 +196,31 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e6ffce14-ac14-4ed7-a53d-5e83007abbd9)
 >
-> Command: nano hosts.txt
->
-
+> Command: nano host.txt
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/985aff05-0d0f-4eb8-80c9-0e5bd3600062)
 >
+> I noticed it was not working, so I did a quick test and noticed that it needed to be refreshed once again with using the same commands as above
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/7545ce3e-ff52-47bd-b16f-0605708d5b62)
+>
 > Command: ansible all -i hosts.txt -m ping 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/880b61b2-088a-4507-aa85-8234ade8903c)
+
+
+## `Ansible and sudo`
+>
+> Consider the following screenshot.  As you should recall, the /etc/passwd file is readable by everyone and the /etc/shadow file (which contains hashed passwords) is only readable by root.  Notice the success on tailing the /etc/passwd file and subsequent failure on /etc/shadow.  This is resolved by telling Ansible that the user associated with the ssh public key at the other end of the connection is a sudoer user (-b).
+
+## `Deliverable 7.  Provide a screenshot similar to the one below.`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fce418a4-b905-40ff-bc56-06f3e4ed5452)
+
+## `Deliverable 8.  Figure out how to add an arbitrary port to the firewall using Ansible. Show the commands used, their success, and then issue another command to list those ports as shown in the following screenshot (8080/tcp in the example).`
+>
+
+
 
 
 
