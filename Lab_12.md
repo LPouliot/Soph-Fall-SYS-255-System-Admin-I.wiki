@@ -7,6 +7,8 @@
 ## Notes:
 >
 > This week we will explore more advanced Desktop virtualization concepts while exploring how systems administration can be conducted at scale using automation tools such as Ansible. You have three new Linux VMs, where one will be used to control the other two through various means.
+>
+> `Had to change the AD-02 password to J@adeGu!nea22& since the last one expired`
 
 ## Initial Setup:
 >
@@ -76,9 +78,27 @@ Requirements:
 > * ssh clone@clone01-lily 
 > * whoami; hostname; hostname -i; nslookup ad02-lily | grep -i name; ping -c1 ad02-lily | grep "packets transmitted" 
 >
+> ### Clone 1:
+>
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2f83d466-a60e-4d26-aa2e-da6a3bb2aa43)
+>
+> ### Clone 2:
+>
+
+>
+> ### Clone 3:
+>
 
 
+
+## `PSSH`
+>
+> Install both of the following yum packages on clone01 which assume ‘yes’ to any question prompted during installation:
+> * epel-release
+> * pssh
+> 
+> We are going to use a different authentication technique for SSH.  We will create an [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) public and private key-pair, with the private key protected by a passphrase.  Make sure to use the default key names (id_rsa.pub and id_rsa).
+>
 
 
 
