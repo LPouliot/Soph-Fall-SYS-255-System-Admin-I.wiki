@@ -233,13 +233,15 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a6f23c2e-d839-43f0-8c72-f4f4c04c3891)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/56252382-16c1-4fc2-b149-9cd6b927ef5f)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9f3354c9-cbae-4649-bab4-8542b9e384d5)
 >
 > Create a yml file for ansible to use 
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4e1dde95-4d81-4cf6-abf4-94007c0361cc)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/12c4f902-47f8-4f5e-a980-0ab7da99c7dd)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2c1be4e9-fa6c-4f02-b240-859f01c22f1c)
+
+
 
 
 
