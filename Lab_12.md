@@ -266,8 +266,9 @@ Requirements:
 ## `Deliverable 9.  Provide a screenshot that shows a successful playbook run followed by curls to the index page for clone2 and clone3.`
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3679835e-e3c7-4806-9514-c41efd6b7751)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/14605d62-7717-4ede-83d7-3c39f5a42e5a)
 >
-> Commands:
+Commands:
 * ansible-playbook nginx-centos7.yml -i ../hosts.txt
 * curl clone02-clone
 * curl clone03-clone
