@@ -223,8 +223,17 @@ Requirements:
 >
 > [Refrences](https://docs.ansible.com/ansible/2.8/reference_appendices/YAMLSyntax.html)
 > 
+> An arbitrary port (also an Ephemeral Port) means that the specific port number doesn't have a predefined or standardized use (such as HTTP - 80)
+>
 > Had help from Savannah and Hanne in class for this problem: 
 >
+> Command: ansible all -b -i hostfile.txt -a "firewall-cmd --add-port=8080/tcp
+
+
+
+
+*** 
+
 > Checking out the /etc/ansible/hosts file:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9c897393-deba-4bd9-ada1-799225ab07aa)
