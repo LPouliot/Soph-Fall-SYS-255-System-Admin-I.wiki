@@ -196,7 +196,13 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e6ffce14-ac14-4ed7-a53d-5e83007abbd9)
 >
+> Command: nano hosts.txt
+>
 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/985aff05-0d0f-4eb8-80c9-0e5bd3600062)
+>
+> Command: ansible all -i hosts.txt -m ping 
 
 
 
