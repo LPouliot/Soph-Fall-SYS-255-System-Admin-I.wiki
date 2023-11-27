@@ -212,12 +212,22 @@ Requirements:
 ## `Ansible and sudo`
 >
 > Consider the following screenshot.  As you should recall, the /etc/passwd file is readable by everyone and the /etc/shadow file (which contains hashed passwords) is only readable by root.  Notice the success on tailing the /etc/passwd file and subsequent failure on /etc/shadow.  This is resolved by telling Ansible that the user associated with the ssh public key at the other end of the connection is a sudoer user (-b).
+>
+> Command: sudo yum install ansible
 
 ## `Deliverable 7.  Provide a screenshot similar to the one below.`
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fce418a4-b905-40ff-bc56-06f3e4ed5452)
 
 ## `Deliverable 8.  Figure out how to add an arbitrary port to the firewall using Ansible. Show the commands used, their success, and then issue another command to list those ports as shown in the following screenshot (8080/tcp in the example).`
+>
+> Checking out the /etc/ansible/hosts file:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9c897393-deba-4bd9-ada1-799225ab07aa)
+>
+> Modify the file to add the testers groups
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/0d498ed4-dba7-4ed2-8e25-58f11550bf89)
 >
 
 
