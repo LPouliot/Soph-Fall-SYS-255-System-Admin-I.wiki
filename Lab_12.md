@@ -72,7 +72,11 @@ Requirements:
 
 ## `Deliverable 1. Perform multiple routine testing for connectivity and name resolution via 1-liners similar to the below screen:`
 >
-  
+> Commands: 
+> * ssh clone@clone01-lily 
+> * whoami; hostname; hostname -i; nslookup ad02-lily | grep -i name; ping -c1 ad02-lily | grep "packets transmitted" 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2f83d466-a60e-4d26-aa2e-da6a3bb2aa43)
 
 
 
