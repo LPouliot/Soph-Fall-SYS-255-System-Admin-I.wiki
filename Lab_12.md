@@ -41,6 +41,8 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/21621903-3444-4801-9934-9a80d3af148f)
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9915db6a-5d65-4c46-9983-8d28ac467897)
+>
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/6d9f9fc3-749b-4aeb-8f68-9bc08d84c0cc)
 >
 > ### **Clone 2:**
@@ -50,6 +52,8 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/b48e5708-4e1b-45de-aed4-b8d354ce3dd4)
 >
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/264fd40a-a8d9-4b86-a8f1-c0bbd9bb1526)
+>
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fb830d0a-711f-47f1-9a6c-6e463d92f060)
 >
 > ### **Clone 3:**
@@ -58,6 +62,8 @@ Requirements:
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/04ee737a-1aa6-4aa8-b96c-53521ec5bcb2)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ec597793-4b86-4dbc-8ed7-7606bd355429)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/297bf9c1-28d4-4e10-9e5f-21267392048b)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/8f006507-5889-4010-b259-64e8d4001021)
 >
