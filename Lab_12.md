@@ -188,7 +188,14 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/3cb97d56-990f-4176-944a-ffbddfd5e8a8)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/1b40cbf7-3d71-4ef1-a831-bd1a3149a873)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/ff33159a-e180-4632-95e7-e5dd00f0fbcd)
+
+## `Ansible`
+
+## `Deliverable 6.  Install the ansible package using yum on just clone1.  Once installed, conduct the following test that walks through all hosts in your hosts file, and runs a module called ping against them.  Take a screenshot similar to the one below that shows a ping and pong response from clone2 and clone3.`
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e6ffce14-ac14-4ed7-a53d-5e83007abbd9)
+>
 
 
 
