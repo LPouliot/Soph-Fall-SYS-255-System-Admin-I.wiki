@@ -252,7 +252,7 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c5d23b21-da76-4517-8ad1-ee5a62c2958f)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/07a3f75b-946a-428f-9627-6ac274b6895f)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/464200bc-8963-4089-8f70-a94778fe2e1d)
 >
 > Created a new HTML file in the Nginx directory 
 > 
@@ -269,12 +269,14 @@ Requirements:
 >
 Commands:
 * ansible-playbook nginx-centos7.yml -i ../hosts.txt
-* curl clone02-clone
-* curl clone03-clone
+* curl clone02-lily
+* curl clone03-lily
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/5a012822-44dd-48b8-b00e-d51f3f164000)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/adb302e9-1502-480f-bdc5-7d138cf7d346)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c90e0f8e-49b1-4163-ba7c-f0cc557fe21a)
 
 
 
