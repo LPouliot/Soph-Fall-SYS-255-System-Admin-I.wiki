@@ -252,7 +252,7 @@ Requirements:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4b363487-c694-41bf-8d18-0968bfe4a137)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a24218c5-1029-47c3-bca6-8a750ae5f5b8)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/58fbad69-e614-4add-a72b-ad79a75f6652)
 >
 > Created a new HTML file in the Nginx directory 
 > 
