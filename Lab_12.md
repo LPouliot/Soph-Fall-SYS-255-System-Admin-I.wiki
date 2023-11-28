@@ -250,13 +250,13 @@ Requirements:
 > Make the SYS-255 modifications shown below to that file:
 > * Note: the trailing '-' in the screenshot above is shown in vi, not the actual file.
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/4b363487-c694-41bf-8d18-0968bfe4a137)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/c5d23b21-da76-4517-8ad1-ee5a62c2958f)
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/58fbad69-e614-4add-a72b-ad79a75f6652)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/07a3f75b-946a-428f-9627-6ac274b6895f)
 >
 > Created a new HTML file in the Nginx directory 
 > 
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/57ce4776-68c6-46f0-b8cd-183d99dfb03a)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/a4940f7e-1e85-4e6e-9dfd-ae475a3c3fd6)
 
 
 ## Running the Playbook
