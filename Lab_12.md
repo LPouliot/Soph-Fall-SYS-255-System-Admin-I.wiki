@@ -245,7 +245,7 @@ Requirements:
 >
 > (If you are typing the link by hand, you might consider PuTTY from your CYBER.LOCAL workstation).
 >
-![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/f06da9b4-480c-4d37-887f-9f82443b8bdf)
+![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/33a6363e-7322-4ee6-b3d8-c133f03ef0d3)
 >
 > Make the SYS-255 modifications shown below to that file:
 > * Note: the trailing '-' in the screenshot above is shown in vi, not the actual file.
