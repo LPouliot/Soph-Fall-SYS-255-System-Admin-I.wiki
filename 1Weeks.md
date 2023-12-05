@@ -119,34 +119,17 @@
 
 ## Week 13: 
 
-> Notes[(Lecture 13)]
->
-> [Lab ]()
->
-> [Lab ]()
->
-> [Assignment ]()
+> [Working on the Final Project](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Final-Project)
+
 
 *** 
 
 ## Week 14: 
 
-> Notes[(Lecture 14)]
->
-> [Lab ]()
->
-> [Lab ]()
->
-> [Assignment ]()
+> [Working on the Final Project](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/wiki/Final-Project)
 
 *** 
 
 ## Week 15: 
 
-> Notes[(Lecture 15)]
->
-> [Lab ]()
->
-> [Lab ]()
->
-> [Assignment ]()
+> Final Project due!
