@@ -40,7 +40,6 @@
 >
 > You will be prompted to setup a username and password. This is the Local Administrator for this server (and not the AD Domain Admin, since it is not joined to your AD Domain yet). Note: be sure to document the userid and password you create.
 >
-> **Password:** Gu!nea032204(ove
 >
 >Set the IP address settings and the Server name using the command line: sconfig.  The following screenshot shows what your network configuration and sconfig status should look like.
 >
@@ -125,7 +124,7 @@
 >
 > * Create two users (Bob and Alice) as standard domain users, in the new SYS255\Users OU
 >
-> Password: Gu!nea032204(ove  | **Uncheck the password renewal when they log in**
+>  | **Uncheck the password renewal when they log in**
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/fb944f9a-5e23-4f94-b11a-db76da9e3723)
 >
@@ -218,9 +217,9 @@
 ### Test access for Bob and Alice. 
 ### Deliverable 4:  Test access to the \\fs01-yourname\Sales while alternately logged into WSK02 as Bob and as Alice.  Provide screenshots showing that Alice can write and read from \\fs01\Sales and that Bob cannot.
 >
-> User: Alice , Pass: Gu!nea032204(ove
+> User: Alice , Pass: 
 >
-> User: Bob , Pass: Gu!nea032204(ove 
+> User: Bob , Pass: 
 
 ### Alice Can Read and Write:
 >
