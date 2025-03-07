@@ -8,7 +8,7 @@
 >
 > This week we will explore more advanced Desktop virtualization concepts while exploring how systems administration can be conducted at scale using automation tools such as Ansible. You have three new Linux VMs, where one will be used to control the other two through various means.
 >
-> `Had to change the AD-02 password to J@adeGu!nea22& since the last one expired`
+> `Had to change the AD-02 password to since the last one expired`
 
 ## Initial Setup:
 >
@@ -100,7 +100,7 @@ Requirements:
 > 
 > We are going to use a different authentication technique for SSH.  We will create an [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) public and private key-pair, with the private key protected by a passphrase. Make sure to use the default key names (id_rsa.pub and id_rsa).
 >
-> `Passphrase is: Gu!nea032204(ove`
+> `Passphrase is:`
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/9a87f8d1-b86f-4186-9b81-fbd8ca7a4381)
 >
