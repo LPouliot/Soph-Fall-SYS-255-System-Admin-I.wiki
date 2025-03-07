@@ -58,7 +58,7 @@ Although the default installation of ADDS provides a structure for Users and Com
 >
 > Within the SYS255\Accounts OU, create users Alice, Bob and Charlie
 >
-> When creating accounts for other users, it is wise to allow them to create a new password at first login.  For purposes of the lab, you can clear this check mark. ALL THE PASSWORDS ARE J@adeGu!nea22&
+> When creating accounts for other users, it is wise to allow them to create a new password at first login.  For purposes of the lab, you can clear this check mark. ALL THE PASSWORDS ARE
 >
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/e41ab01c-bcfe-4a42-8b40-2448c289edb8)
@@ -246,7 +246,6 @@ Although the default installation of ADDS provides a structure for Users and Com
 >
 > USERNAME: LILY\Administrator 
 >
-> PASSWORD: Gu!nea032204(ove 
 > 
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/52e41a37-7b68-45d2-b03d-8438ec9a416a)
