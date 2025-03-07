@@ -166,7 +166,7 @@
 > This user (first.lastname-adm) will be a Domain Administrator and will have a distinct suffix (ADM) to show this.
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/968f96d2-bdf9-4ab2-8aac-a37cd563ecb4)
 
-> Uncheck Username and Password  (Dots used were Gu!nea032204(love)
+> Uncheck Username and Password  
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/49db9fd0-a7cf-475d-af9e-b06743dde58a)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/757cad4b-2cbe-4f6f-8bf6-1eaa57f7391f)
 
