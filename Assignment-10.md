@@ -32,7 +32,7 @@
 > * IP: 10.0.5.10/24
 > * Hostname: blog01-yourname
 > * Named sudo user - Lily 
-> * If needed password: Gu!nea032204(ove
+> * If needed password:
 > * Gateway: 10.0.5.2
 > * DNS Server: 10.0.5.6
 > * Search domains: lily.local
@@ -150,7 +150,7 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/632f6022-0415-4ccc-b42a-0038b420abe8)
 >
-> root passwword: Gu!nea032204(ove
+> root passwword: 
 
 
 ### After the set-up installments, now can install WordPress.
@@ -161,7 +161,7 @@
 >
 > WordPress User: lily.pouliot
 >
-> Password: Gu!nea032204(ove
+> Password: 
 >
 > DB_NAME
 > * The name of the database you created for WordPress in Step 2.
@@ -173,7 +173,7 @@
 >
 > DB_PASSWORD
 > * The password you chose for the WordPress username in Step 2.
-> * Gu!nea032204(ove
+> 
 >
 > DB_HOST
 > * The hostname you determined in Step 2 (usually localhost, but not always; see [some possible DB_HOST values](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/#set-database-host)). If a port, socket, or pipe is necessary, append a colon (:) and then the relevant information to the hostname.
