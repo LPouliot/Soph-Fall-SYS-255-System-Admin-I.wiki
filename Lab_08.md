@@ -67,7 +67,7 @@
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/adab7c93-d198-41c0-90cb-50d0436a0787)
 >
-> Adding a User. The username will be: Lily and the password will be: Gu!nea032204(ove
+> Adding a User. The username will be: Lily and the password 
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/0f16a908-ea24-4f8e-806f-f964c9217b92)
 >
