@@ -31,7 +31,7 @@
 > **Make sure that the Administrator password you provide for ad01's local administrator is a strong password, and that you remember it, otherwise you will need to change it later or do a reinstallation.**  
 
 > **This local password will end up being the Domain Administrator's password!** 
-> Gu!nea032204(ove 
+
 
 
 ### Host and Network Configuration
@@ -99,7 +99,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/25dc63a8-059b-4851-8dba-561825891ff9)
 ![image](https://github.com/LPouliot/Sophomore-Fall-SYS-255-02-Sysadmin-Net-Services-/assets/113251856/2fa34ec5-ed86-4eec-a60e-7592d7fd776f)
 
-> Enter a DSRM password.  This password is used to recover the directory in case of error.  You would use it in production if things went terribly wrong. **PASSWORD: Gu!nea032204(ove** 
+> Enter a DSRM password.  This password is used to recover the directory in case of error.  You would use it in production if things went terribly wrong. 
 
 ### DNS Error
 
